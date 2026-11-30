@@ -22,6 +22,9 @@ clínicas. El preview del procesador se ejecutó con `p_apply=false`.
 - El preview exacto y seguro reportó 0 elegibles de 3,770 filas; no procesó ni
   materializó registros. La política SQL requiere fuente aprobada, por lo que
   no se cambiaron fuentes ni se intentó forzar coincidencias.
+- La consulta de grupos ambiguos no mostró grupos. El tablero sí muestra dos
+  normalizaciones ambiguas en agregado; no se verificó aquí su tipo de entrada,
+  procedencia o candidato, así que no se cuentan como casos resueltos.
 
 Estos números son un corte de lectura y pueden cambiar después de la fecha del
 reporte. Una sugerencia del buscador, similitud textual o captura nueva no basta
@@ -55,3 +58,29 @@ Investigar los términos y permisos de uso de cada fuente; registrar evidencia y
 decisión separadas por fuente. Después, volver a generar el preview y procesar
 sólo filas exactas de fuentes cuya política haya sido aprobada. Mantener las
 ambigüedades y los no-match sin evidencia suficiente para revisión.
+
+## Revisión de condiciones públicas de uso
+
+Consulta de páginas oficiales el 29-nov-2026; esto es un inventario de evidencia,
+no una conclusión jurídica ni una licencia:
+
+- [Salud Digna: página de laboratorio](https://www.salud-digna.org/laboratorio)
+  explica sus servicios al público, pero la página revisada no concede permiso
+  para reutilizar o redistribuir su catálogo. Los términos de los portales
+  [Empresas](https://empresas.salud-digna.org/terminos-condiciones) y
+  [Médicos Aliados](https://medicos.salud-digna.org/medicos/TerminosCondiciones)
+  contienen restricciones expresas sobre el contenido de esos portales; su
+  alcance no se extrapola automáticamente al sitio público de pacientes.
+- [Chopo: términos del sitio](https://www.chopo.com.mx/terminosycondiciones)
+  indica que las fichas son informativas y que los estudios pueden no ofrecerse
+  en todas las sucursales. Esa advertencia ayuda a separar catálogo y oferta,
+  pero no es autorización explícita de reutilización. Los términos del programa
+  no se aplican automáticamente a la página pública del catálogo.
+- No se localizó una política oficial de SEMIN que conceda permiso para
+  reutilizar el catálogo. Los resultados no oficiales no se tomaron como base.
+
+Conclusión operativa: mantener estas fuentes en `review_required`. Una página
+pública prueba lo que el proveedor comunica, no por sí sola el permiso para
+copiar o publicar sus datos. Siguiente opción: obtener permiso escrito por
+fuente o identificar fuentes con licencia explícita; en paralelo, continuar la
+revisión clínica sin publicar filas sujetas a esa barrera.
