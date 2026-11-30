@@ -1,5 +1,13 @@
 # Estado y prioridades de Pruevia
 
+**29-nov: triage del backlog convertido en cola priorizada.** El algoritmo
+read-only agrupa investigación de términos por origen, conserva la revisión
+clínica por grupo y ordena por filas afectadas; nunca aprueba ni escribe
+decisiones. La cola se ejecutó con lectura completa: 707 tareas clínicas más
+ocho investigaciones por dominio; quedaron 19 grupos con 32 candidatos y 76
+candidatos rechazados con motivo. El snapshot productivo sigue reportando cero
+exactos elegibles y 707 grupos retenidos por política. [Ciclo, reporte y límites](NORMALIZATION_AUTOMATION_LOOP_20261129.md).
+
 **29-nov: corte productivo de cola y schedules.** Lectura de la misma base
 `pruevia-dev` usada por producción: 601 conceptos, 234 ofertas, 3,780 pendientes
 (3,778 no-match y 2 ambiguas), 946 cierres históricos y 3,770 filas de crawler.

@@ -346,6 +346,20 @@ El lote seguro sigue en cero: toda fuente permanece `review_required` y no hay
 coincidencias exactas únicas. Esto no autoriza activar el cron, cambiar la
 política de ninguna fuente ni publicar ofertas.
 
+**Cola de investigación priorizada — 29-nov-2026.** El triage agrega ahora
+`work_queue`: una tarea de investigación por origen web y una tarea clínica por
+grupo proveedor/etiqueta. La decisión se reconcilia después en cada registro de
+fuente. Ordena por filas afectadas, incluye acción, retenciones y candidatos
+rechazados, y marca cada tarea
+`safe_for_automatic_apply=false`. Esto reduce trabajo repetido y enfoca la
+investigación. Además se endureció la sugerencia fuzzy: exige compartir un
+término central; cuatro grupos de “ultrasonido” genérico dejaron de sugerir
+estudios 4D/renales específicos. El reporte pasa de 23 grupos sugeridos a 19
+(32 candidatos), con 76 descartes motivados. Esto no cambia el resolvedor ni
+aprueba estudios. El corte productivo disponible conserva 707 grupos, cero
+coincidencias exactas elegibles y fuentes en `review_required`. La cola se
+ejecutó en modo read-only; véase el [ciclo de automatización](NORMALIZATION_AUTOMATION_LOOP_20261129.md).
+
 ## Impacto, riesgos, alternativas y recuperación
 
 Agrupar baja el trabajo aparente a etiquetas accionables; no convierte 1,188

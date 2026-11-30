@@ -12,6 +12,7 @@ La conversación original no es lectura obligatoria para incorporarse.
 | [Guías de trabajo](WORK_GUIDE.md) | Procedimientos por tipo de cambio y traspaso. |
 | [Operación](OPERATIONS_GUIDE.md) | Directorios, comandos, comprobaciones y alcance de resultados. |
 | [Estado y prioridades](CURRENT_STATE.md) | Capacidades y pendientes con evidencia fechada. |
+| [Ciclo de automatización de normalización, 29-nov](NORMALIZATION_AUTOMATION_LOOP_20261129.md) | Cola local priorizada para procesar el backlog por fuente y grupos clínicos, con gates de evidencia intactos. |
 | [Glucosa capilar,11-nov](CATALOG_REVIEW_GLUCOSA_CAPILAR_20261112.md) | Ocho registros resueltos conservando la distinción de muestra y sin inferir modalidad. |
 | [Búsquedas públicas,11-nov](CATALOG_SEARCH_PUBLIC_PROBES_20261112.md) | Worker real: opciones ambiguas seleccionables y consultas `orina`/`sangre` aún sin propuestas. |
 | [Biotinidasa aplicada,12-nov](CATALOG_REVIEW_BIOTINIDASE_20261112.md) | Ocho filas Salud Digna resueltas sin inferir muestra; el estudio aparece en la API y no tiene ofertas asociadas. |

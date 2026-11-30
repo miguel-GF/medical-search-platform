@@ -270,6 +270,13 @@ no corrige truncaciones, no aprueba equivalencias, no revalida fuentes ni modifi
 el resolvedor público. Los números arábigos, `FVIII`, `D.` y listas de varios factores
 requieren investigación adicional. Véase [evidencia y límites](../docs/CATALOG_REVIEW_62_20261018.md).
 
+El CLI `pruevia-normalization-triage` también arma una cola local priorizada:
+agrupa la investigación de términos por origen web, mantiene una tarea clínica
+por proveedor/etiqueta y ordena por filas afectadas. El campo `queue_rank` sirve
+para decidir qué investigar primero; no mide certeza ni habilita aplicación.
+Produce sólo un reporte, y cada tarea declara que no es segura para aplicación
+automática. Comando y ciclo de evidencia: [automatización de la normalización](../docs/NORMALIZATION_AUTOMATION_LOOP_20261129.md).
+
 ## Contrato de un adapter
 
 Un adapter debe separar descubrimiento/recuperación de la persistencia:

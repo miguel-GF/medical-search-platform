@@ -472,7 +472,7 @@ def classify_group(group: dict[str, Any], catalog: tuple[CatalogTerm, ...]) -> d
             continue
         if (
             candidate.method != 'rules'
-            and core_lexical['core_lexical_coverage'] == 0
+            and core_lexical['core_lexical_coverage'] in {None, 0}
         ):
             rejected_candidates.append({
                 **detail,
@@ -570,6 +570,94 @@ def triage(groups: Iterable[dict[str, Any]], terms: Iterable[dict[str, Any]]) ->
     occurrence_counts: defaultdict[str, int] = defaultdict(int)
     for entry in entries:
         occurrence_counts[entry['outcome']] += entry['occurrences']
+
+    # Turn the snapshot into a work queue. Terms are researched once per web
+    # origin, while policy decisions are reconciled per source record and
+    # clinical evidence stays scoped to each provider/label cluster. This avoids
+    # repeating one origin review for hundreds of product URLs. Ranking is
+    # operational priority only, never match confidence.
+    work: dict[tuple[str, str], dict[str, Any]] = {}
+    source_work: dict[tuple[str, str, str], dict[str, Any]] = {}
+    for entry in entries:
+        source_key = str(entry.get('source_name') or entry.get('provider_brand_id') or 'unattributed')
+        source_url = str(entry.get('source_url') or '')
+        if 'source_policy_not_approved' in entry['holds']:
+            provider_id = str(entry.get('provider_brand_id') or '')
+            parsed_source = urlparse(source_url)
+            source_origin = (
+                f'{parsed_source.scheme}://{parsed_source.netloc}'
+                if parsed_source.scheme == 'https' and parsed_source.hostname else ''
+            )
+            # Terms commonly live at one origin while crawled labels have
+            # hundreds of distinct product/branch URLs. Research that origin
+            # once; preserve every encountered source/brand name for follow-up.
+            key = (source_origin, provider_id, '' if source_origin else source_key)
+            task = source_work.setdefault(key, {
+                'task_type': 'source_policy_research',
+                'source_origin': source_origin or None,
+                'source_names': set(),
+                'source_urls_seen': set(),
+                'provider_brand_ids': set(),
+                'group_count': 0,
+                'rows': 0,
+                'next_action': 'research_origin_terms_then_reconcile_source_records',
+                'safe_for_automatic_apply': False,
+            })
+            task['source_names'].add(source_key)
+            if source_url:
+                task['source_urls_seen'].add(source_url)
+            if provider_id:
+                task['provider_brand_ids'].add(provider_id)
+            task['group_count'] += 1
+            task['rows'] += entry['occurrences']
+
+        key = ('clinical_group_review', str(entry['review_cluster_key']))
+        task = {
+            'task_type': 'clinical_group_review',
+            'review_cluster_key': entry['review_cluster_key'],
+            'provider_brand_id': entry.get('provider_brand_id'),
+            'source_name': entry.get('source_name'),
+            'label': entry['label'],
+            'outcome': entry['outcome'],
+            'triage_review_action': entry['review_action'],
+            'rows': entry['occurrences'],
+            'holds': entry['holds'],
+            'suggested_item_ids': sorted({item['item_id'] for item in entry['suggestions']}),
+            'rejected_candidate_count': len(entry['rejected_candidates']),
+            'next_action': {
+                'exact_collision_review': 'research_exact_collision',
+                'deterministic_article_fold_preview': 'preview_article_fold_with_existing_guards',
+                'approved_term_reprocess_preview': 'preview_exact_reprocess_with_existing_guards',
+                'catalog_gap_with_suggestions': 'research_clinical_equivalence_from_primary_evidence',
+                'catalog_gap_after_rejecting_unsafe_candidates': 'research_qualifier_conflict_or_new_concept',
+                'catalog_gap': 'research_source_definition_and_possible_new_concept',
+            }.get(entry['outcome'], 'inspect_triage_outcome'),
+            'source_gate_action': (
+                'verify_source_terms_and_record_policy_decision'
+                if 'source_policy_not_approved' in entry['holds'] else None
+            ),
+            'safe_for_automatic_apply': False,
+        }
+        work[key] = task
+
+    tasks = list(source_work.values()) + list(work.values())
+    for task in source_work.values():
+        task['source_names'] = sorted(task['source_names'])
+        task['source_urls_seen'] = sorted(task['source_urls_seen'])
+        task['provider_brand_ids'] = sorted(task['provider_brand_ids'])
+    tasks.sort(key=lambda task: (
+        -int(task['rows']),
+        0 if task['task_type'] == 'source_policy_research' else 1,
+        str(task.get('source_origin') or ''),
+        '|'.join(task.get('provider_brand_ids', [])),
+        '|'.join(task.get('source_names', [])),
+        str(task.get('label') or ''),
+        str(task.get('review_cluster_key') or ''),
+    ))
+    for index, task in enumerate(tasks, start=1):
+        task['queue_rank'] = index
+    queue_counts = Counter(task['task_type'] for task in tasks)
+
     return {
         'mode': 'read_only_suggestions',
         'group_count': len(entries),
@@ -578,5 +666,9 @@ def triage(groups: Iterable[dict[str, Any]], terms: Iterable[dict[str, Any]]) ->
         'outcomes': dict(sorted(outcomes.items())),
         'represented_rows_by_outcome': dict(sorted(occurrence_counts.items())),
         'holds': dict(sorted(hold_counts.items())),
+        'work_queue_count': len(tasks),
+        'work_queue_by_type': dict(sorted(queue_counts.items())),
+        'work_queue_policy': 'priority_by_affected_rows; no task approves or writes a decision',
+        'work_queue': tasks,
         'groups': entries,
     }

@@ -71,7 +71,12 @@ def main() -> None:
     report = triage(groups, terms)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print(f"Read-only triage: {report['group_count']} groups, {report['represented_rows']} rows. Report: {args.output}")
+    print(
+        f"Read-only triage: {report['group_count']} groups, "
+        f"{report['represented_rows']} rows, "
+        f"{report['work_queue_count']} prioritized tasks "
+        f"({report['work_queue_by_type']}). Report: {args.output}"
+    )
 
 
 if __name__ == '__main__':
