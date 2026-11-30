@@ -1,5 +1,17 @@
 # Estado y prioridades de Pruevia
 
+**30-nov: auditoría de candidatos del triage.** Se investigaron los 19 grupos
+con sugerencias (32 candidatos, 91 filas) del informe local de solo lectura.
+CK-MB/CK total, isoenzimas/LDH total, colesterol sin fracción, composición de
+química y calificadores de imagen siguen retenidos por diferencias o falta de
+atributos. La densitometría Salud Digna columna/fémur corresponde probablemente
+al concepto columna/cadera, con antebrazo sólo como excepción de preparación;
+la asociación queda sin aplicar. La captura SEMIN respalda el nombre anti-HCV
+total para posible alias limitado al proveedor, pendiente del gate de fuente;
+TGO/AST conserva bloqueo del registro SEMIN por contradicción de muestra. No se
+aprobaron fuentes, aliases ni ofertas y no hubo cambios de base.
+[Decisiones y referencias](NORMALIZATION_CANDIDATES_AUDIT_20261130.md).
+
 **29-nov: triage del backlog convertido en cola priorizada.** El algoritmo
 read-only agrupa investigación de términos por origen, conserva la revisión
 clínica por grupo y ordena por filas afectadas; nunca aprueba ni escribe
