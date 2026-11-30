@@ -50,7 +50,8 @@ def prepare(client: httpx.Client, ref: str, *, definition: Path, snapshot: Path,
     if fixture.exists() or (artifacts / 'prepared.json').exists():
         raise ValueError('Preserve existing prepared reviews; inspect ledger before a new operation')
     document = json.loads(definition.read_text(encoding='utf-8'))
-    if set(document) != {'review_id', 'research_date', 'scope', 'definitions'}:
+    required_document = {'review_id', 'research_date', 'scope', 'definitions'}
+    if not required_document <= set(document) or set(document) - required_document - {'specimen_references'}:
         raise ValueError('Explicit review ID, research date, scope and definitions are required')
     rid = document['review_id']
     if not re.fullmatch(r'pruevia:evidence-review:[0-9]{8}:[0-9]{2}', rid):
@@ -65,6 +66,23 @@ def prepare(client: httpx.Client, ref: str, *, definition: Path, snapshot: Path,
     defs = document['definitions']
     if not isinstance(defs, list) or not 1 <= len(defs) <= 10:
         raise ValueError('Provide one to ten investigated concepts')
+    allowed_definition_fields = {
+        'existing_catalog_item_id', 'canonical_name', 'component', 'specimen_code',
+        'time_aspect', 'specimen_uncertainty', 'evidence_url', 'reason', 'aliases',
+        'reviewed_method',
+    }
+    for definition_row in defs:
+        if (not isinstance(definition_row, dict)
+                or set(definition_row) - allowed_definition_fields):
+            raise ValueError(
+                'Unsupported definition fields cannot be discarded; preserve method, '
+                'material and other clinical attributes in an isolated proposal'
+            )
+        if definition_row.get('existing_catalog_item_id') and 'reviewed_method' in definition_row:
+            raise ValueError(
+                'Reviewed methods are supported on new concepts only; '
+                'existing method evidence must be investigated separately, never discarded'
+            )
     report_bytes = report.read_bytes()
     if not report_bytes.strip():
         raise ValueError('A primary research report is required')
@@ -106,6 +124,8 @@ def prepare(client: httpx.Client, ref: str, *, definition: Path, snapshot: Path,
         'definition_sha256': hashlib.sha256(definition.read_bytes()).hexdigest(),
         'new_concepts': [], 'aliases': [],
     }
+    if 'specimen_references' in document:
+        review['specimen_references'] = document['specimen_references']
     chosen = set()
     reused = {}
     for d in defs:
@@ -131,6 +151,8 @@ def prepare(client: httpx.Client, ref: str, *, definition: Path, snapshot: Path,
             'identity_scope': 'specimen_order' if specimen else 'analyte_order',
             'evidence_url': d['evidence_url'], 'reason': reason,
         }
+        if 'reviewed_method' in d:
+            concept['reviewed_method'] = d['reviewed_method']
         if specimen is None:
             concept['specimen_uncertainty'] = d.get('specimen_uncertainty') or (
                 'Matriz exacta y duración desconocidas en esta orden. Los atributos explícitos '

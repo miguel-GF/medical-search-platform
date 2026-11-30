@@ -10,6 +10,14 @@ import 'api_client.dart';
 import 'provider_url_stub.dart'
     if (dart.library.js_interop) 'provider_url_web.dart';
 
+const _providerPrivacyController = String.fromEnvironment(
+  'PROVIDER_PRIVACY_CONTROLLER',
+);
+const _providerPrivacyAddress = String.fromEnvironment(
+  'PROVIDER_PRIVACY_ADDRESS',
+);
+const _providerPrivacyEmail = String.fromEnvironment('PROVIDER_PRIVACY_EMAIL');
+
 const claimLabels = {
   'draft': 'Borrador',
   'pending': 'Solicitud recibida',
@@ -97,9 +105,23 @@ class _ProviderPortalState extends State<ProviderPortal>
       position = TextEditingController(),
       company = TextEditingController(),
       workEmail = TextEditingController(),
-      message = TextEditingController();
+      message = TextEditingController(),
+      proposedAmount = TextEditingController(),
+      proposedPriceKey = TextEditingController(text: 'default'),
+      proposedConditions = TextEditingController(),
+      proposedSourceUrl = TextEditingController(),
+      proposedReason = TextEditingController(),
+      newPassword = TextEditingController(),
+      confirmNewPassword = TextEditingController();
   Map<String, dynamic>? info, detail, target, clickMetrics;
-  List<dynamic> rows = [], targets = [], privacy = [];
+  List<dynamic> rows = [],
+      targets = [],
+      privacy = [],
+      memberships = [],
+      profiles = [],
+      profileChanges = [],
+      priceScopes = [],
+      priceProposals = [];
   String error = '',
       notice = '',
       factor = '',
@@ -107,10 +129,14 @@ class _ProviderPortalState extends State<ProviderPortal>
       qr = '',
       scope = 'location',
       method = 'email',
-      privacyKind = 'access';
-  bool busy = false, ready = false, accepted = false;
+      privacyKind = 'access',
+      priceScopeId = '',
+      priceType = 'regular',
+      priceChannel = 'any';
+  bool busy = false, ready = false, accepted = false, passwordRecovery = false;
   int page = 0;
   Timer? timer;
+  StreamSubscription<AuthState>? authEvents;
   String? linkApplication, linkCode;
   @override
   void initState() {
@@ -131,6 +157,7 @@ class _ProviderPortalState extends State<ProviderPortal>
   @override
   void dispose() {
     timer?.cancel();
+    authEvents?.cancel();
     WidgetsBinding.instance.removeObserver(this);
     api.close();
     client?.dispose();
@@ -146,6 +173,13 @@ class _ProviderPortalState extends State<ProviderPortal>
       company,
       workEmail,
       message,
+      proposedAmount,
+      proposedPriceKey,
+      proposedConditions,
+      proposedSourceUrl,
+      proposedReason,
+      newPassword,
+      confirmNewPassword,
     ]) {
       c.dispose();
     }
@@ -178,6 +212,11 @@ class _ProviderPortalState extends State<ProviderPortal>
         httpClient: transport,
         authOptions: const AuthClientOptions(autoRefreshToken: true),
       );
+      authEvents = client!.auth.onAuthStateChange.listen((state) {
+        if (state.event == AuthChangeEvent.passwordRecovery && mounted) {
+          setState(() => passwordRecovery = true);
+        }
+      });
     });
   }
 
@@ -226,6 +265,37 @@ class _ProviderPortalState extends State<ProviderPortal>
     );
     password.clear();
     await prepareFactor();
+  }
+
+  Future<void> sendPasswordRecovery() async {
+    final accountEmail = email.text.trim();
+    if (accountEmail.isEmpty) {
+      throw const FormatException('Escribe el correo de tu cuenta.');
+    }
+    await client!.auth.resetPasswordForEmail(
+      accountEmail,
+      redirectTo: Uri.base.origin,
+    );
+    notice =
+        'Si existe una cuenta con ese correo y el correo está habilitado, recibirás un enlace para cambiar tu contraseña.';
+  }
+
+  Future<void> finishPasswordRecovery() async {
+    if (newPassword.text.length < 12) {
+      throw const FormatException(
+        'Usa una contraseña de al menos 12 caracteres.',
+      );
+    }
+    if (newPassword.text != confirmNewPassword.text) {
+      throw const FormatException('Las contraseñas no coinciden.');
+    }
+    await client!.auth.updateUser(UserAttributes(password: newPassword.text));
+    newPassword.clear();
+    confirmNewPassword.clear();
+    await client!.auth.signOut();
+    passwordRecovery = false;
+    ready = false;
+    notice = 'Contraseña actualizada. Ya puedes iniciar sesión.';
   }
 
   Future<void> signUp() async {
@@ -288,7 +358,192 @@ class _ProviderPortalState extends State<ProviderPortal>
   Future<void> refresh() async {
     rows = (await call('?offset=${page * 50}'))['items'] as List;
     if (detail != null) detail = await call('/${detail!['id']}');
-    await refreshClickMetrics();
+    final session = client?.auth.currentSession;
+    if (session != null && ready) {
+      final token = session.accessToken;
+      final results = await Future.wait([
+        api.providerCall('/api/v1/provider/memberships', token: token),
+        call('/profiles'),
+        call('/changes'),
+        api.providerCall('/api/v1/provider/price-scopes', token: token),
+        api.providerCall('/api/v1/provider/price-proposals', token: token),
+      ]);
+      memberships = results[0]['items'] as List? ?? [];
+      profiles = results[1]['items'] as List? ?? [];
+      profileChanges = results[2]['items'] as List? ?? [];
+      priceScopes = results[3]['items'] as List? ?? [];
+      priceProposals = results[4]['items'] as List? ?? [];
+      await refreshClickMetrics();
+    }
+  }
+
+  Future<void> submitPriceProposal() async {
+    if (priceScopeId.isEmpty) {
+      throw const FormatException('Elige un servicio y alcance autorizado.');
+    }
+    final amountText = proposedAmount.text.trim().replaceAll(',', '.');
+    final amountMatch = RegExp(
+      r'^(\d{1,8})(?:\.(\d{1,2}))?$',
+    ).firstMatch(amountText);
+    if (amountMatch == null) {
+      throw const FormatException(
+        'Escribe un precio positivo, con hasta dos decimales.',
+      );
+    }
+    final whole = int.parse(amountMatch.group(1)!);
+    final fraction = (amountMatch.group(2) ?? '').padRight(2, '0');
+    final amountMinor =
+        whole * 100 + (fraction.isEmpty ? 0 : int.parse(fraction));
+    if (amountMinor <= 0) {
+      throw const FormatException('El precio debe ser mayor que cero.');
+    }
+    final submitted = await api.providerCall(
+      '/api/v1/provider/price-proposals',
+      token: client!.auth.currentSession!.accessToken,
+      data: {
+        'offer_scope_id': priceScopeId,
+        'price_type': priceType,
+        'channel': priceChannel,
+        'price_key': proposedPriceKey.text.trim().isEmpty
+            ? 'default'
+            : proposedPriceKey.text.trim(),
+        'amount_minor': amountMinor,
+        'currency': 'MXN',
+        'conditions': proposedConditions.text.trim().isEmpty
+            ? <String, dynamic>{}
+            : {'description': proposedConditions.text.trim()},
+        'source_url': proposedSourceUrl.text.trim().isEmpty
+            ? null
+            : proposedSourceUrl.text.trim(),
+        'reason': proposedReason.text.trim(),
+      },
+    );
+    proposedAmount.clear();
+    proposedConditions.clear();
+    proposedSourceUrl.clear();
+    proposedReason.clear();
+    await refresh();
+    notice =
+        'Propuesta enviada (${submitted['id']}). La tarifa sólo cambiará si se aprueba.';
+  }
+
+  String _priceTypeLabel(Object? value) =>
+      const {
+        'regular': 'Regular',
+        'online': 'En línea',
+        'promo': 'Promoción',
+        'member': 'Membresía',
+        'cash': 'Efectivo',
+        'from': 'Desde',
+        'insurance': 'Seguro',
+        'other': 'Otra',
+      }[value] ??
+      'Tarifa';
+
+  String _priceChannelLabel(Object? value) =>
+      const {
+        'any': 'Cualquier canal',
+        'web': 'En línea',
+        'in_person': 'En sucursal',
+        'app': 'Aplicación',
+        'phone': 'Teléfono',
+        'whatsapp': 'WhatsApp',
+        'partner': 'Socio',
+      }[value] ??
+      'Canal';
+
+  Future<void> acceptMembership(String id) async {
+    await api.providerCall(
+      '/api/v1/provider/memberships/$id/accept',
+      token: client!.auth.currentSession!.accessToken,
+      data: const {},
+    );
+    await refresh();
+    notice = 'Acceso activado.';
+  }
+
+  Future<void> requestProfileChange(Map<String, dynamic> profile) async {
+    final fields = <String, String>{
+      'name': 'Nombre de la sucursal',
+      'address_line_1': 'Dirección',
+      'locality_text': 'Colonia o localidad',
+      'postal_code': 'Código postal',
+      'phone': 'Teléfono',
+      'whatsapp': 'WhatsApp',
+      'email': 'Correo público',
+      'website_url': 'Sitio web',
+    };
+    final controllers = <String, TextEditingController>{
+      for (final key in fields.keys)
+        key: TextEditingController(text: profile[key]?.toString() ?? ''),
+    };
+    try {
+      final changes = await showDialog<Map<String, String>>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          title: Text('Solicitar corrección · ${profile['name']}'),
+          content: SizedBox(
+            width: 520,
+            child: SingleChildScrollView(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Text('Los cambios se revisan antes de publicarse.'),
+                  ...fields.entries.map(
+                    (entry) => Padding(
+                      padding: const EdgeInsets.only(top: 10),
+                      child: TextField(
+                        controller: controllers[entry.key],
+                        maxLength: 500,
+                        decoration: InputDecoration(
+                          labelText: entry.value,
+                          counterText: '',
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext),
+              child: const Text('Volver'),
+            ),
+            FilledButton(
+              onPressed: () {
+                final proposed = <String, String>{};
+                for (final key in fields.keys) {
+                  final value = controllers[key]!.text.trim();
+                  if (value != (profile[key]?.toString() ?? '').trim()) {
+                    proposed[key] = value;
+                  }
+                }
+                Navigator.pop(dialogContext, proposed);
+              },
+              child: const Text('Enviar a revisión'),
+            ),
+          ],
+        ),
+      );
+      if (changes == null) return;
+      if (changes.isEmpty) {
+        throw const FormatException('No cambiaste ningún dato.');
+      }
+      await api.providerCall(
+        '/api/v1/provider/locations/${profile['id']}/profile',
+        token: client!.auth.currentSession!.accessToken,
+        method: 'PATCH',
+        data: {'claim_id': profile['claim_id'], 'changes': changes},
+      );
+      await refresh();
+      notice = 'Corrección enviada. Se publicará sólo después de revisarla.';
+    } finally {
+      for (final controller in controllers.values) {
+        controller.dispose();
+      }
+    }
   }
 
   Future<void> refreshClickMetrics() async {
@@ -559,13 +814,21 @@ class _ProviderPortalState extends State<ProviderPortal>
       child: Text(text),
     ),
   );
+  String privacyValue(String key, String fallback) {
+    final current = info?[key]?.toString().trim() ?? '';
+    if (current.isNotEmpty) return current;
+    return fallback.trim().isNotEmpty
+        ? fallback.trim()
+        : 'Pendiente de definir';
+  }
+
   Widget privacyNotice() => ExpansionTile(
     title: const Text('Aviso de privacidad de proveedores'),
     children: [
       Padding(
         padding: const EdgeInsets.all(16),
         child: Text(
-          'Responsable: ${info?['controller_name'] ?? 'Pendiente de definir'}. Domicilio: ${info?['controller_address'] ?? 'Pendiente de definir'}. Contacto: ${info?['privacy_email'] ?? 'Pendiente de definir'}.\n\n'
+          'Responsable: ${privacyValue('controller_name', _providerPrivacyController)}. Domicilio: ${privacyValue('controller_address', _providerPrivacyAddress)}. Contacto: ${privacyValue('privacy_email', _providerPrivacyEmail)}.\n\n'
           'Usamos tus datos de cuenta, nombre, cargo, organización, correo y evidencia para verificar tu representación, gestionar accesos, atender solicitudes y prevenir abuso. Los datos del representante y sus documentos son privados; los datos comerciales que propongas sólo se publican después de revisión.\n\n'
           'Utilizamos proveedores de alojamiento y correo para prestar el servicio. No vendemos tus documentos ni los usamos para publicidad o entrenamiento de IA. Solicitamos únicamente evidencia necesaria; oculta datos ajenos al trámite y no adjuntes información de pacientes.\n\n'
           'Puedes solicitar acceso, rectificación, cancelación, oposición y revocación del consentimiento desde tu cuenta o mediante el contacto indicado. La cancelación puede requerir bloqueo por obligaciones legales. Los plazos de conservación y los encargados del tratamiento deben quedar publicados en el aviso integral antes de abrir este registro.\n\n'
@@ -574,6 +837,392 @@ class _ProviderPortalState extends State<ProviderPortal>
       ),
     ],
   );
+
+  Widget providerOperations() => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      Card(
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                'Mis accesos',
+                style: Theme.of(context).textTheme.titleLarge,
+              ),
+              const SizedBox(height: 6),
+              const Text(
+                'Los permisos se limitan a la organización, marca o sucursal aprobada.',
+              ),
+              if (memberships.isEmpty)
+                const Padding(
+                  padding: EdgeInsets.only(top: 10),
+                  child: Text(
+                    'No hay accesos activos o invitaciones pendientes.',
+                  ),
+                ),
+              ...memberships.map((membership) {
+                final status = membership['status']?.toString() ?? '';
+                const roleLabels = {
+                  'organization_owner': 'Propietario de la organización',
+                  'organization_admin': 'Administrador de la organización',
+                  'brand_admin': 'Administrador de la marca',
+                  'location_manager': 'Responsable de sucursal',
+                  'editor': 'Editor',
+                  'read_only': 'Sólo consulta',
+                };
+                final scopeName =
+                    membership['provider_location_name'] ??
+                    membership['provider_name'] ??
+                    membership['organization_name'] ??
+                    'Proveedor';
+                return ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  title: Text('$scopeName'),
+                  subtitle: Text(
+                    '${roleLabels[membership['role']] ?? 'Acceso'} · ${status == 'invited'
+                        ? 'Invitación pendiente'
+                        : status == 'active'
+                        ? 'Activo'
+                        : status}',
+                  ),
+                  trailing: status == 'invited'
+                      ? TextButton(
+                          onPressed: busy
+                              ? null
+                              : () => run(
+                                  () => acceptMembership(
+                                    membership['membership_id'].toString(),
+                                  ),
+                                ),
+                          child: const Text('Aceptar acceso'),
+                        )
+                      : null,
+                );
+              }),
+            ],
+          ),
+        ),
+      ),
+      Card(
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                'Perfiles autorizados',
+                style: Theme.of(context).textTheme.titleLarge,
+              ),
+              const SizedBox(height: 6),
+              const Text(
+                'Puedes solicitar correcciones de contacto y dirección. El equipo las revisa antes de publicarlas.',
+              ),
+              if (profiles.isEmpty)
+                const Padding(
+                  padding: EdgeInsets.only(top: 10),
+                  child: Text(
+                    'Cuando aprueben un perfil para tu cuenta, aparecerá aquí.',
+                  ),
+                ),
+              ...profiles.map(
+                (profile) => ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  title: Text(profile['name']?.toString() ?? 'Sucursal'),
+                  subtitle: Text(
+                    [
+                          profile['address_line_1'],
+                          profile['phone'],
+                          profile['email'],
+                        ]
+                        .where(
+                          (value) =>
+                              value != null &&
+                              value.toString().trim().isNotEmpty,
+                        )
+                        .join(' · '),
+                  ),
+                  trailing: OutlinedButton(
+                    onPressed: busy
+                        ? null
+                        : () => run(
+                            () => requestProfileChange(
+                              Map<String, dynamic>.from(profile),
+                            ),
+                          ),
+                    child: const Text('Solicitar corrección'),
+                  ),
+                ),
+              ),
+              if (profileChanges.isNotEmpty) ...[
+                const Divider(),
+                const Text(
+                  'Correcciones enviadas',
+                  style: TextStyle(fontWeight: FontWeight.w700),
+                ),
+                ...profileChanges
+                    .take(10)
+                    .map(
+                      (change) => ListTile(
+                        dense: true,
+                        contentPadding: EdgeInsets.zero,
+                        title: Text(
+                          '${_profileChangeSummary(change['changes'])} · ${change['status'] == 'pending'
+                              ? 'En revisión'
+                              : change['status'] == 'approved'
+                              ? 'Aprobada'
+                              : change['status'] == 'rejected'
+                              ? 'No aprobada'
+                              : change['status']}',
+                        ),
+                        subtitle: Text(
+                          change['review_reason']?.toString().isNotEmpty == true
+                              ? change['review_reason'].toString()
+                              : '${change['created_at'] ?? ''}',
+                        ),
+                      ),
+                    ),
+              ],
+            ],
+          ),
+        ),
+      ),
+      priceProposalOperations(),
+    ],
+  );
+
+  Widget priceProposalOperations() => Card(
+    child: Padding(
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            'Proponer una tarifa',
+            style: Theme.of(context).textTheme.titleLarge,
+          ),
+          const SizedBox(height: 6),
+          const Text(
+            'Elige una oferta existente de tu alcance autorizado. El precio sólo se publica después de la revisión de Pruevia.',
+          ),
+          if (priceScopes.isEmpty)
+            const Padding(
+              padding: EdgeInsets.only(top: 10),
+              child: Text('No hay ofertas autorizadas para actualizar.'),
+            )
+          else ...[
+            DropdownButtonFormField<String>(
+              initialValue:
+                  priceScopes.any(
+                    (scope) => scope['offer_scope_id'] == priceScopeId,
+                  )
+                  ? priceScopeId
+                  : null,
+              decoration: const InputDecoration(
+                labelText: 'Servicio y alcance',
+              ),
+              items: priceScopes.map((scope) {
+                final label =
+                    [
+                          scope['service_name'],
+                          scope['provider_name'],
+                          scope['provider_location_name'],
+                        ]
+                        .where(
+                          (part) =>
+                              part != null && part.toString().trim().isNotEmpty,
+                        )
+                        .join(' · ');
+                return DropdownMenuItem<String>(
+                  value: scope['offer_scope_id'].toString(),
+                  child: Text(
+                    label,
+                    overflow: TextOverflow.ellipsis,
+                    maxLines: 1,
+                  ),
+                );
+              }).toList(),
+              onChanged: (value) => setState(() => priceScopeId = value ?? ''),
+            ),
+            Builder(
+              builder: (context) {
+                if (priceScopeId.isEmpty) return const SizedBox.shrink();
+                final selectedScope = priceScopes
+                    .cast<Map<String, dynamic>>()
+                    .firstWhere(
+                      (scope) => scope['offer_scope_id'] == priceScopeId,
+                      orElse: () => <String, dynamic>{},
+                    );
+                final currentPrices =
+                    selectedScope['current_prices'] as List? ?? const [];
+                if (currentPrices.isEmpty) {
+                  return const Padding(
+                    padding: EdgeInsets.only(top: 6),
+                    child: Text(
+                      'Esta oferta no tiene una tarifa actual publicada.',
+                    ),
+                  );
+                }
+                return Padding(
+                  padding: const EdgeInsets.only(top: 6),
+                  child: Text(
+                    'Tarifas actuales: ${currentPrices.map((price) => '${_priceTypeLabel(price['price_type'])} / ${_priceChannelLabel(price['channel'])}: ${(price['amount_minor'] as num) / 100} ${price['currency']}').join(' · ')}',
+                  ),
+                );
+              },
+            ),
+            LayoutBuilder(
+              builder: (context, constraints) => Wrap(
+                spacing: 12,
+                runSpacing: 8,
+                children: [
+                  SizedBox(
+                    width: constraints.maxWidth < 540
+                        ? constraints.maxWidth
+                        : 250,
+                    child: DropdownButtonFormField<String>(
+                      initialValue: priceType,
+                      decoration: const InputDecoration(
+                        labelText: 'Tipo de tarifa',
+                      ),
+                      items: const [
+                        DropdownMenuItem(
+                          value: 'regular',
+                          child: Text('Regular'),
+                        ),
+                        DropdownMenuItem(
+                          value: 'online',
+                          child: Text('En línea'),
+                        ),
+                        DropdownMenuItem(
+                          value: 'promo',
+                          child: Text('Promoción'),
+                        ),
+                        DropdownMenuItem(
+                          value: 'member',
+                          child: Text('Membresía'),
+                        ),
+                        DropdownMenuItem(
+                          value: 'cash',
+                          child: Text('Efectivo'),
+                        ),
+                        DropdownMenuItem(value: 'from', child: Text('Desde')),
+                        DropdownMenuItem(
+                          value: 'insurance',
+                          child: Text('Seguro'),
+                        ),
+                        DropdownMenuItem(value: 'other', child: Text('Otra')),
+                      ],
+                      onChanged: (value) =>
+                          setState(() => priceType = value ?? 'regular'),
+                    ),
+                  ),
+                  SizedBox(
+                    width: constraints.maxWidth < 540
+                        ? constraints.maxWidth
+                        : 250,
+                    child: DropdownButtonFormField<String>(
+                      initialValue: priceChannel,
+                      decoration: const InputDecoration(labelText: 'Canal'),
+                      items: const [
+                        DropdownMenuItem(
+                          value: 'any',
+                          child: Text('Cualquier canal'),
+                        ),
+                        DropdownMenuItem(value: 'web', child: Text('En línea')),
+                        DropdownMenuItem(
+                          value: 'in_person',
+                          child: Text('En sucursal'),
+                        ),
+                        DropdownMenuItem(
+                          value: 'app',
+                          child: Text('Aplicación'),
+                        ),
+                        DropdownMenuItem(
+                          value: 'phone',
+                          child: Text('Teléfono'),
+                        ),
+                        DropdownMenuItem(
+                          value: 'whatsapp',
+                          child: Text('WhatsApp'),
+                        ),
+                        DropdownMenuItem(
+                          value: 'partner',
+                          child: Text('Socio'),
+                        ),
+                      ],
+                      onChanged: (value) =>
+                          setState(() => priceChannel = value ?? 'any'),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            field('Precio en MXN', proposedAmount, max: 12),
+            field(
+              'Clave para distinguir esta tarifa',
+              proposedPriceKey,
+              max: 100,
+            ),
+            field(
+              'Condiciones (membresía, horario, etc.)',
+              proposedConditions,
+              max: 1000,
+            ),
+            field(
+              'Liga pública de respaldo (opcional)',
+              proposedSourceUrl,
+              max: 1000,
+            ),
+            field('Motivo o contexto', proposedReason, max: 1500),
+            button('Enviar para revisión', submitPriceProposal),
+          ],
+          if (priceProposals.isNotEmpty) ...[
+            const Divider(),
+            const Text(
+              'Mis propuestas',
+              style: TextStyle(fontWeight: FontWeight.w700),
+            ),
+            ...priceProposals
+                .take(20)
+                .map(
+                  (proposal) => ListTile(
+                    contentPadding: EdgeInsets.zero,
+                    title: Text(
+                      '${proposal['service_name']} · ${_priceTypeLabel(proposal['price_type'])} · ${proposal['status'] == 'pending'
+                          ? 'En revisión'
+                          : proposal['status'] == 'approved'
+                          ? 'Aprobada'
+                          : 'No aprobada'}',
+                    ),
+                    subtitle: Text(
+                      '${proposal['provider_location_name'] ?? proposal['provider_name']} · ${(proposal['amount_minor'] as num) / 100} ${proposal['currency']}${proposal['review_reason'] == null ? '' : ' · ${proposal['review_reason']}'}',
+                    ),
+                  ),
+                ),
+          ],
+        ],
+      ),
+    ),
+  );
+
+  String _profileChangeSummary(Object? value) {
+    if (value is! Map) return 'Datos de sucursal';
+    const labels = {
+      'name': 'nombre',
+      'address_line_1': 'dirección',
+      'address_line_2': 'complemento de dirección',
+      'locality_text': 'localidad',
+      'postal_code': 'código postal',
+      'phone': 'teléfono',
+      'whatsapp': 'WhatsApp',
+      'email': 'correo público',
+      'website_url': 'sitio web',
+    };
+    return value.keys.map((key) => labels[key] ?? 'dato').join(', ');
+  }
+
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('Pruevia · Proveedores')),
@@ -613,6 +1262,7 @@ class _ProviderPortalState extends State<ProviderPortal>
                 Wrap(
                   children: [
                     button('Iniciar sesión', signIn),
+                    button('Recuperar contraseña', sendPasswordRecovery),
                     if (info?['enabled'] == true)
                       button('Crear cuenta', signUp),
                   ],
@@ -640,6 +1290,27 @@ class _ProviderPortalState extends State<ProviderPortal>
                     }),
                   ],
                 ),
+            ] else if (passwordRecovery) ...[
+              const Text(
+                'Restablece tu contraseña',
+                style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
+              ),
+              const Text(
+                'Elige una contraseña nueva. Después inicia sesión y confirma tu segundo factor.',
+              ),
+              field(
+                'Nueva contraseña (12 caracteres o más)',
+                newPassword,
+                obscure: true,
+                max: 128,
+              ),
+              field(
+                'Confirma la nueva contraseña',
+                confirmNewPassword,
+                obscure: true,
+                max: 128,
+              ),
+              button('Guardar contraseña', finishPasswordRecovery),
             ] else if (!ready) ...[
               const Text(
                 'Confirma tu identidad',
@@ -659,6 +1330,7 @@ class _ProviderPortalState extends State<ProviderPortal>
               button('Entrar', verifyMfa),
             ] else ...[
               clickDashboard(),
+              providerOperations(),
               const Text(
                 'Mis solicitudes',
                 style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),

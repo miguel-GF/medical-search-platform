@@ -1,0 +1,281 @@
+{
+  "review_id": "pruevia:evidence-review:20261029:06",
+  "research_date": "2026-10-29",
+  "scope": "Cuatro órdenes SD de cultivos con secreción literal distinta y dos órdenes nominales genitales con material no completado. Método y fuente conservados, sin protocolos externos o equivalencia entre sitios.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "3f9474923d49cb73de59412ee507cc096b49247718769a96f7bda595ed64d36d",
+  "research_snapshot_sha256": "2b1473fb6945e36777ade1afba6e5c481efb453c3e3973eb2933410aae8b23bc",
+  "definition_sha256": "ea09d59e2f5b3c8c2f59f25a03dd214f9afac8e4b1f484d74f36a145b4e1c0ad",
+  "new_concepts": [
+    {
+      "item_id": "089263e4-a174-51c7-9821-853654338d2d",
+      "canonical_name": "Cultivo de secreción nasal",
+      "component": "Nasal secretion culture",
+      "specimen_code": "nasal_secretion",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE SECRECION NASAL declara esta orden y método cultivo. Matriz literal Secreción nasal conservada con código nasal_secretion. No equiparar con moco nasal, exudado nasofaríngeo o muestra de ambas narinas ni asignar lado. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO DE SECRECION NASAL declara esta orden y método cultivo. Matriz literal Secreción nasal conservada con código nasal_secretion. No equiparar con moco nasal, exudado nasofaríngeo o muestra de ambas narinas ni asignar lado. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo."
+      }
+    },
+    {
+      "item_id": "b043fd5c-d071-5c3f-be79-746a25257827",
+      "canonical_name": "Cultivo de secreción ocular",
+      "component": "Ocular secretion culture",
+      "specimen_code": "ocular_secretion",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE SECRECION OCULAR declara esta orden y método cultivo. Matriz literal Secreción ocular conservada con código ocular_secretion. No inferir conjuntiva, córnea, humor acuoso/vítreo ni ojo izquierdo/derecho o bilateralidad. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO DE SECRECION OCULAR declara esta orden y método cultivo. Matriz literal Secreción ocular conservada con código ocular_secretion. No inferir conjuntiva, córnea, humor acuoso/vítreo ni ojo izquierdo/derecho o bilateralidad. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo."
+      }
+    },
+    {
+      "item_id": "16e7ecc8-7cf3-5f78-b4c7-8cf2b3342525",
+      "canonical_name": "Cultivo de secreción ótica (oído)",
+      "component": "Otic secretion culture",
+      "specimen_code": "otic_secretion",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE SECRECION OTICA --OIDO-- declara esta orden y método cultivo. Matriz literal Secreción ótica conservada con código otic_secretion. Oído permanece como aclaración del título; no inferir oído externo, medio/interno ni lateralidad. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO DE SECRECION OTICA --OIDO-- declara esta orden y método cultivo. Matriz literal Secreción ótica conservada con código otic_secretion. Oído permanece como aclaración del título; no inferir oído externo, medio/interno ni lateralidad. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo."
+      }
+    },
+    {
+      "item_id": "b7438657-bbfa-5c38-8e66-954d5227ad38",
+      "canonical_name": "Cultivo de secreción uretral",
+      "component": "Urethral secretion culture",
+      "specimen_code": "urethral_secretion",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE SECRECION URETRAL declara esta orden y método cultivo. Matriz literal Secreción uretral conservada con código urethral_secretion. No equiparar con orina, secreción prostática, semen, muestra vaginal/cervical ni atribuir sexo. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO DE SECRECION URETRAL declara esta orden y método cultivo. Matriz literal Secreción uretral conservada con código urethral_secretion. No equiparar con orina, secreción prostática, semen, muestra vaginal/cervical ni atribuir sexo. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo."
+      }
+    },
+    {
+      "item_id": "2759a3cf-d46a-5f47-a966-03747368cbba",
+      "canonical_name": "Cultivo vaginal",
+      "component": "Cultivo vaginal, exact material and atmosphere unspecified",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO VAGINAL declara esta orden y método cultivo. Material exacto y forma de obtención no declarados. El ámbito vaginal se conserva sin completar secreción, exudado o hisopo ni otro sitio o duración. Identidad nominal de la orden vaginal; no equiparar vaginal/vulvar entre sí ni con endocervical/cervical, uretral o rectal. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO VAGINAL declara esta orden y método cultivo. Material exacto y forma de obtención no declarados. El ámbito vaginal se conserva sin completar secreción, exudado o hisopo ni otro sitio o duración. Identidad nominal de la orden vaginal; no equiparar vaginal/vulvar entre sí ni con endocervical/cervical, uretral o rectal. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo."
+      },
+      "specimen_uncertainty": "Material exacto y forma de obtención no declarados. El ámbito vaginal se conserva sin completar secreción, exudado o hisopo ni otro sitio o duración."
+    },
+    {
+      "item_id": "0029aded-ba82-5eb2-ac18-485142f84633",
+      "canonical_name": "Cultivo vulvar",
+      "component": "Cultivo vulvar, exact material and atmosphere unspecified",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO VULVAR declara esta orden y método cultivo. Material exacto y forma de obtención no declarados. El ámbito vulvar se conserva sin completar secreción, exudado o hisopo ni otro sitio o duración. Identidad nominal de la orden vulvar; no equiparar vaginal/vulvar entre sí ni con endocervical/cervical, uretral o rectal. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO VULVAR declara esta orden y método cultivo. Material exacto y forma de obtención no declarados. El ámbito vulvar se conserva sin completar secreción, exudado o hisopo ni otro sitio o duración. Identidad nominal de la orden vulvar; no equiparar vaginal/vulvar entre sí ni con endocervical/cervical, uretral o rectal. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo."
+      },
+      "specimen_uncertainty": "Material exacto y forma de obtención no declarados. El ámbito vulvar se conserva sin completar secreción, exudado o hisopo ni otro sitio o duración."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "cultivo de secrecion nasal",
+      "item_id": "089263e4-a174-51c7-9821-853654338d2d",
+      "canonical_name": "Cultivo de secreción nasal",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE SECRECION NASAL declara esta orden y método cultivo. Matriz literal Secreción nasal conservada con código nasal_secretion. No equiparar con moco nasal, exudado nasofaríngeo o muestra de ambas narinas ni asignar lado. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE SECRECION NASAL"
+      },
+      "source_attributes": {
+        "specimen_code": "nasal_secretion"
+      }
+    },
+    {
+      "alias": "cultivo de secrecion ocular",
+      "item_id": "b043fd5c-d071-5c3f-be79-746a25257827",
+      "canonical_name": "Cultivo de secreción ocular",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE SECRECION OCULAR declara esta orden y método cultivo. Matriz literal Secreción ocular conservada con código ocular_secretion. No inferir conjuntiva, córnea, humor acuoso/vítreo ni ojo izquierdo/derecho o bilateralidad. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE SECRECION OCULAR"
+      },
+      "source_attributes": {
+        "specimen_code": "ocular_secretion"
+      }
+    },
+    {
+      "alias": "cultivo de secrecion otica oido",
+      "item_id": "16e7ecc8-7cf3-5f78-b4c7-8cf2b3342525",
+      "canonical_name": "Cultivo de secreción ótica (oído)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE SECRECION OTICA --OIDO-- declara esta orden y método cultivo. Matriz literal Secreción ótica conservada con código otic_secretion. Oído permanece como aclaración del título; no inferir oído externo, medio/interno ni lateralidad. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE SECRECION OTICA --OIDO--"
+      },
+      "source_attributes": {
+        "specimen_code": "otic_secretion"
+      }
+    },
+    {
+      "alias": "cultivo de secrecion uretral",
+      "item_id": "b7438657-bbfa-5c38-8e66-954d5227ad38",
+      "canonical_name": "Cultivo de secreción uretral",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE SECRECION URETRAL declara esta orden y método cultivo. Matriz literal Secreción uretral conservada con código urethral_secretion. No equiparar con orina, secreción prostática, semen, muestra vaginal/cervical ni atribuir sexo. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE SECRECION URETRAL"
+      },
+      "source_attributes": {
+        "specimen_code": "urethral_secretion"
+      }
+    },
+    {
+      "alias": "cultivo vaginal",
+      "item_id": "2759a3cf-d46a-5f47-a966-03747368cbba",
+      "canonical_name": "Cultivo vaginal",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO VAGINAL declara esta orden y método cultivo. Material exacto y forma de obtención no declarados. El ámbito vaginal se conserva sin completar secreción, exudado o hisopo ni otro sitio o duración. Identidad nominal de la orden vaginal; no equiparar vaginal/vulvar entre sí ni con endocervical/cervical, uretral o rectal. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO VAGINAL"
+      }
+    },
+    {
+      "alias": "cultivo vulvar",
+      "item_id": "0029aded-ba82-5eb2-ac18-485142f84633",
+      "canonical_name": "Cultivo vulvar",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO VULVAR declara esta orden y método cultivo. Material exacto y forma de obtención no declarados. El ámbito vulvar se conserva sin completar secreción, exudado o hisopo ni otro sitio o duración. Identidad nominal de la orden vulvar; no equiparar vaginal/vulvar entre sí ni con endocervical/cervical, uretral o rectal. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, microorganismos, Gram, antibiograma, identificación, PCR, recuento, volumen, número de muestras, edad, embarazo, técnica de obtención o duración. La preparación se conserva íntegra como texto original del proveedor sin validar indicaciones farmacológicas ni convertirlas en instrucciones médicas de Pruevia. No transferir dispositivos, protocolos, inclusiones o exclusiones de instituciones externas. Sin ofertas, precios, toma por sucursal, disponibilidad, horarios o LOINC nuevos. Alias exclusivo de proveedor y guard de título completo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO VULVAR"
+      }
+    }
+  ],
+  "specimen_references": [
+    {
+      "id": "a7e71de3-94d5-5f34-aba1-cb38f46359ad",
+      "code": "nasal_secretion",
+      "name": "Secreción nasal",
+      "normalized_name": "secrecion nasal",
+      "source_note": "pruevia:evidence-review:20261029:06; literal Secreción nasal in own title CULTIVO DE SECRECION NASAL; https://www.salud-digna.org/puebla-municipio-libre; capture28-oct2026 SHA256 8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef. Specific source matrix, no inferred swab or anatomical subsite; no global query lexicon changes."
+    },
+    {
+      "id": "cd898a26-1099-535a-9493-645af06457ff",
+      "code": "ocular_secretion",
+      "name": "Secreción ocular",
+      "normalized_name": "secrecion ocular",
+      "source_note": "pruevia:evidence-review:20261029:06; literal Secreción ocular in own title CULTIVO DE SECRECION OCULAR; https://www.salud-digna.org/puebla-municipio-libre; capture28-oct2026 SHA256 8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef. Specific source matrix, no inferred swab or anatomical subsite; no global query lexicon changes."
+    },
+    {
+      "id": "722b74e3-1923-56a6-978b-fb4b8357e1f3",
+      "code": "otic_secretion",
+      "name": "Secreción ótica",
+      "normalized_name": "secrecion otica",
+      "source_note": "pruevia:evidence-review:20261029:06; literal Secreción ótica in own title CULTIVO DE SECRECION OTICA --OIDO--; https://www.salud-digna.org/puebla-municipio-libre; capture28-oct2026 SHA256 8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef. Specific source matrix, no inferred swab or anatomical subsite; no global query lexicon changes."
+    },
+    {
+      "id": "15738583-998a-56e8-a8f5-5c6a265222fb",
+      "code": "urethral_secretion",
+      "name": "Secreción uretral",
+      "normalized_name": "secrecion uretral",
+      "source_note": "pruevia:evidence-review:20261029:06; literal Secreción uretral in own title CULTIVO DE SECRECION URETRAL; https://www.salud-digna.org/puebla-municipio-libre; capture28-oct2026 SHA256 8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef. Specific source matrix, no inferred swab or anatomical subsite; no global query lexicon changes."
+    }
+  ]
+}

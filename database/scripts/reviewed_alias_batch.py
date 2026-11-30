@@ -25,6 +25,22 @@ except ImportError:
 
 FIXTURE = Path(__file__).resolve().parents[1] / "data/reviewed-aliases-20261009.json"
 
+# Literal source matrices, not interchangeable fluids or global query rules.
+REVIEWED_FLUID_SPECIMENS = {
+    'ascitic_fluid': ('Líquido ascítico', 'Ascitic fluid', 'ascitico'),
+    'pericardial_fluid': ('Líquido pericárdico', 'Pericardial fluid', 'pericardico'),
+    'pleural_fluid': ('Líquido pleural', 'Pleural fluid', 'pleural'),
+    'synovial_fluid': ('Líquido sinovial', 'Synovial fluid', 'sinovial'),
+    'cerebrospinal_fluid': ('Líquido cefalorraquídeo', 'Cerebrospinal fluid', 'cefalorraquideo'),
+}
+REVIEWED_SECRETION_SPECIMENS = {
+    'nasal_secretion': ('Secreción nasal', 'Nasal secretion', 'nasal'),
+    'ocular_secretion': ('Secreción ocular', 'Ocular secretion', 'ocular'),
+    'otic_secretion': ('Secreción ótica', 'Otic secretion', 'otica'),
+    'urethral_secretion': ('Secreción uretral', 'Urethral secretion', 'uretral'),
+}
+REVIEWED_LITERAL_SPECIMENS = {**REVIEWED_FLUID_SPECIMENS, **REVIEWED_SECRETION_SPECIMENS}
+
 
 def reviewed_title_specimen(row: dict, guard: dict, specimen: str) -> bool:
     """Accept a complete, provider-scoped laboratory title as specimen evidence.
@@ -98,6 +114,10 @@ def reviewed_targets(row: dict) -> list[dict]:
                     "stool": ("heces", "fecal", "fecales"),
                     "saliva": ("saliva", "salival"),
                     "nasal_mucus": ("moco nasal",),
+                    "sputum": ("esputo",),
+                    "blood": ("sangre",),
+                    **{code: ('liquido ' + values[2],) for code, values in REVIEWED_FLUID_SPECIMENS.items()},
+                    **{code: ('secrecion ' + values[2],) for code, values in REVIEWED_SECRETION_SPECIMENS.items()},
                 }.get(specimen)
                 original = unicodedata.normalize("NFKD", guard.get("value", "").casefold())
                 normalized = "".join(c for c in original if not unicodedata.combining(c))
@@ -108,6 +128,37 @@ def reviewed_targets(row: dict) -> list[dict]:
                     raise ValueError("Source specimen requires an explicit reviewed RAW specimen marker")
                 if specimen == "nasal_mucus" and not reviewed_title_specimen(row, guard, specimen):
                     raise ValueError("Nasal mucus requires a complete positive provider title with literal moco nasal")
+                if specimen == "sputum":
+                    title_words = re.sub(r"[^a-z0-9]+", " ", normalized).strip()
+                    if (row.get("alias_scope") != "provider"
+                            or row.get("service_type") != "lab_test"
+                            or guard.get("path") != ["raw_study", "Descripcion"]
+                            or title_words != row.get("alias")
+                            or not re.search(r"\ben esputo\b", title_words)
+                            or re.search(r"\b(?:sin|no|ni|excepto|o|u|orina|suero|plasma|heces|saliva|sangre|lcr|semen|lavado|aspirado|hisopo)\b", title_words)):
+                        raise ValueError("Sputum requires one complete positive provider title with literal en esputo")
+                if specimen == "blood":
+                    title_words = re.sub(r"[^a-z0-9]+", " ", normalized).strip()
+                    if (row.get("alias_scope") != "provider" or row.get("service_type") != "lab_test"
+                            or guard.get("path") != ["raw_study", "Descripcion"]
+                            or title_words != row.get("alias")
+                            or not re.search(r"\b(?:de|en) sangre\b", title_words)
+                            or re.search(r"\b(?:sin|no|ni|excepto|o|u|orina|suero|plasma|heces|saliva|lcr|semen|esputo|hisopo|tejido)\b", title_words)
+                            or re.search(r"\bsangre (?:total|completa|arterial|venosa|capilar|de cordon)\b", title_words)):
+                        raise ValueError("Blood requires one complete positive provider title with literal de/en sangre")
+                if specimen in REVIEWED_LITERAL_SPECIMENS:
+                    title_words = re.sub(r'[^a-z0-9]+', ' ', normalized).strip()
+                    suffix = REVIEWED_LITERAL_SPECIMENS[specimen][2]
+                    matrix_word = 'liquido' if specimen in REVIEWED_FLUID_SPECIMENS else 'secrecion'
+                    expected_title = 'cultivo de ' + matrix_word + ' ' + suffix
+                    if specimen == 'cerebrospinal_fluid':
+                        expected_title += ' p lumbar'
+                    if specimen == 'otic_secretion':
+                        expected_title += ' oido'
+                    if (row.get('alias_scope') != 'provider' or row.get('service_type') != 'lab_test'
+                            or guard.get('path') != ['raw_study', 'Descripcion']
+                            or row.get('alias') != title_words or title_words != expected_title):
+                        raise ValueError('Literal matrix requires its complete provider culture title and source qualifier')
             elif set(attributes) == {"specimen_family"} and attributes["specimen_family"] == "blood":
                 if (guard.get("path") not in [["raw_study", "Preparacion"], ["raw_study", "Descripcion"], ["sample_type"]]
                         or not re.search(r"\bsangre\b", guard.get("value", ""), re.IGNORECASE)):
@@ -121,6 +172,173 @@ def expected_rows(review: dict) -> int:
     return sum(target["expected_rows"] for row in review["aliases"] for target in reviewed_targets(row))
 
 
+def reviewed_specimen_references(review: dict) -> list[dict]:
+    """Validate explicit reference data only for researched literal culture matrices."""
+    references = review.get('specimen_references', [])
+    if not isinstance(references, list) or len(references) > len(REVIEWED_LITERAL_SPECIMENS):
+        raise ValueError('Expected a bounded list of literal specimen references')
+    seen = set()
+    for ref in references:
+        if (not isinstance(ref, dict) or set(ref) != {'id', 'code', 'name', 'normalized_name', 'source_note'}
+                or ref.get('code') not in REVIEWED_LITERAL_SPECIMENS or ref['code'] in seen):
+            raise ValueError('Unknown, duplicated or incomplete specimen reference')
+        seen.add(ref['code'])
+        expected_name = REVIEWED_LITERAL_SPECIMENS[ref['code']][0]
+        name = unicodedata.normalize('NFKD', expected_name.casefold())
+        normalized = ''.join(c for c in name if not unicodedata.combining(c))
+        if (ref['id'] != str(uuid5(NAMESPACE_URL, 'pruevia:specimen:' + ref['code']))
+                or ref['name'] != expected_name or ref['normalized_name'] != normalized
+                or not isinstance(ref['source_note'], str) or not ref['source_note'].strip()):
+            raise ValueError('Specimen reference identity or source note differs from its literal matrix')
+        concepts = [c for c in review.get('new_concepts', []) if c['specimen_code'] == ref['code']]
+        if not concepts:
+            raise ValueError('New reference data requires its own reviewed new concept')
+        for concept in concepts:
+            aliases = [a for a in review['aliases'] if a['item_id'] == concept['item_id']]
+            if not aliases or any(t.get('source_attributes') != {'specimen_code': ref['code']}
+                                  for a in aliases for t in reviewed_targets(a)):
+                raise ValueError('Every reference requires matching literal source specimen evidence')
+    return references
+
+
+def render_specimen_references(review: dict) -> tuple[str, str, str]:
+    refs = reviewed_specimen_references(review)
+    if not refs:
+        return '', '', ''
+    values = ','.join('(' + ','.join([q(r['id'])+'::uuid', q(r['code']), q(r['name']),
+        q(r['normalized_name']), q(json.dumps(r, ensure_ascii=False))+'::jsonb']) + ')' for r in refs)
+    rid = q(review['review_id'])
+    prefix = f"""
+create temporary table reviewed_specimen_references(id uuid,code text,name text,normalized_name text,evidence jsonb) on commit drop;
+insert into reviewed_specimen_references values {values};
+do $$ begin
+ if exists(select 1 from reviewed_specimen_references r join health.specimen_types s on s.id=r.id or s.code=r.code)
+ then raise exception 'Specimen reference exists or changed; inspect before reuse'; end if;
+end $$;
+insert into health.specimen_types(id,code,name,normalized_name,status)
+select id,code,name,normalized_name,'active' from reviewed_specimen_references;
+"""
+    concepts = f"""
+update audit.events e set metadata=e.metadata || jsonb_build_object('reviewed_specimen_reference',r.evidence)
+from reviewed_new_concepts c join reviewed_specimen_references r on r.code=c.specimen_code
+where e.request_id={rid} and e.action='catalog.concept_evidence_review' and e.entity_id=c.item_id;
+"""
+    decisions = f"""
+update ingest.normalization_decisions d set metadata=d.metadata || jsonb_build_object('reviewed_specimen_reference',r.evidence)
+from reviewed_new_concepts c join reviewed_specimen_references r on r.code=c.specimen_code
+where d.selected_item_id=c.item_id and d.metadata->>'terminology_review_id'={rid};
+do $$ begin
+ if exists(select 1 from reviewed_specimen_references r where not exists(select 1 from health.specimen_types s
+  where s.id=r.id and s.code=r.code and s.name=r.name and s.normalized_name=r.normalized_name and s.status='active'))
+ or exists(select 1 from reviewed_new_concepts c join reviewed_specimen_references r on r.code=c.specimen_code
+  where (select count(*) from ingest.normalization_decisions d where d.selected_item_id=c.item_id
+   and d.metadata->>'terminology_review_id'={rid} and d.metadata->'reviewed_specimen_reference'=r.evidence)
+   <> (select sum(expected_rows) from reviewed_aliases a where a.item_id=c.item_id))
+ then raise exception 'Literal specimen reference or decision evidence was lost'; end if;
+end $$;
+"""
+    return prefix, concepts, decisions
+
+
+def reviewed_method(concept: dict, aliases: list[dict]) -> dict | None:
+    """Validate a researched literal method; never infer one from arbitrary input."""
+    if 'reviewed_method' not in concept:
+        return None
+    method = concept['reviewed_method']
+    if (not isinstance(method, dict)
+            or set(method) != {'code', 'name', 'text', 'source_terms', 'evidence_note'}
+            or not isinstance(method['code'], str)
+            or not re.fullmatch(r'[a-z][a-z0-9_]{1,63}', method['code'])
+            or any(not isinstance(method[k], str) or not method[k].strip() or len(method[k]) > 2000
+                   for k in ('name', 'text', 'evidence_note'))
+            or not isinstance(method['source_terms'], list) or not method['source_terms']
+            or any(not isinstance(term, str) or not re.fullmatch(r'[a-z0-9]+(?: [a-z0-9]+)*', term)
+                   for term in method['source_terms'])):
+        raise ValueError('A reviewed method requires explicit code, names, source terms and evidence note')
+    targets = [a for a in aliases if a['item_id'] == concept['item_id']]
+    if not targets:
+        raise ValueError('A reviewed method requires its own provider title')
+    for alias in targets:
+        guard = alias.get('raw_guard', {})
+        value = unicodedata.normalize('NFKD', guard.get('value', '').casefold())
+        title = re.sub(r'[^a-z0-9]+', ' ', ''.join(c for c in value if not unicodedata.combining(c))).strip()
+        if (alias.get('alias_scope') != 'provider' or alias.get('additional_targets')
+                or guard.get('path') not in (["raw_study", "Descripcion"], ["provider_display_name"])
+                or title != alias['alias']
+                or re.search(r'\b(?:sin|no|ni|excepto)\b', title)
+                or not all(re.search(r'\b' + re.escape(term) + r'\b', title) for term in method['source_terms'])):
+            raise ValueError('Method requires full positive provider title and every literal source term')
+    return method
+
+
+def reviewed_method_evidence(review: dict, concept: dict) -> dict | None:
+    method = reviewed_method(concept, review['aliases'])
+    if method is None:
+        return None
+    aliases = [a for a in review['aliases'] if a['item_id'] == concept['item_id']]
+    return {'method': method, 'evidence_url': concept['evidence_url'],
+            'raw_guards': [a['raw_guard'] for a in aliases],
+            'review_id': review['review_id'], 'shared_functions_changed': False,
+            'global_lexicon_changed': False, 'preparation_is_not_pruevia_instruction': True}
+
+
+def render_reviewed_methods(review: dict) -> tuple[str, str]:
+    """Preserve optional reviewed methods and their evidence on new concepts only."""
+    values = []
+    for concept in review.get('new_concepts', []):
+        method = reviewed_method(concept, review['aliases'])
+        if method is None:
+            continue
+        evidence = reviewed_method_evidence(review, concept)
+        values.append('(' + ','.join([q(concept['item_id']) + '::uuid', q(method['code']),
+            q(method['name']), q(method['text']), q(json.dumps(evidence, ensure_ascii=False)) + '::jsonb']) + ')')
+    if not values:
+        return '', ''
+    rid = q(review['review_id'])
+    before = f"""
+create temporary table reviewed_methods(item_id uuid primary key,code text,name text,method_text text,evidence jsonb) on commit drop;
+insert into reviewed_methods values {','.join(values)};
+do $$ begin
+ if exists(select 1 from reviewed_methods m where not exists(select 1 from reviewed_new_concepts c where c.item_id=m.item_id)
+  or exists(select 1 from health.service_methods s where s.service_id=m.item_id)
+  or not exists(select 1 from health.lab_service_definitions d where d.service_id=m.item_id and d.method is null))
+ then raise exception 'Reviewed method target changed'; end if;
+end $$;
+update health.lab_service_definitions d set method=m.method_text,
+ source_note=d.source_note || '; Literal method preserved; evidence in review ' || {rid}
+from reviewed_methods m where d.service_id=m.item_id;
+insert into health.service_methods(service_id,method_code,method_name,normalized_method_name,is_primary,status,source_note)
+select item_id,code,name,core.normalized_text(name),true,'approved',
+ {rid} || '; ' || (evidence->>'evidence_url') || '; ' || (evidence->'method'->>'evidence_note') from reviewed_methods;
+update audit.events e set metadata=e.metadata || jsonb_build_object('reviewed_method',m.evidence)
+from reviewed_methods m where e.entity_id=m.item_id and e.request_id={rid} and e.action='catalog.concept_evidence_review';
+"""
+    after = f"""
+update audit.events e set metadata=e.metadata || jsonb_build_object('reviewed_method',m.evidence)
+from reviewed_methods m where e.metadata->>'item_id'=m.item_id::text and e.request_id={rid}
+ and e.action='catalog.alias_evidence_review';
+update ingest.normalization_decisions d set metadata=d.metadata || jsonb_build_object('reviewed_method',m.evidence)
+from reviewed_methods m where d.selected_item_id=m.item_id and d.metadata->>'terminology_review_id'={rid};
+do $$ begin
+ if exists(select 1 from reviewed_methods m where
+  not exists(select 1 from health.lab_service_definitions d where d.service_id=m.item_id and d.method=m.method_text)
+  or (select count(*) from health.service_methods s where s.service_id=m.item_id)<>1
+  or not exists(select 1 from health.service_methods s where s.service_id=m.item_id and s.method_code=m.code
+   and s.method_name=m.name and s.is_primary and s.status='approved')
+  or (select count(*) from ingest.normalization_decisions d where d.selected_item_id=m.item_id
+   and d.metadata->>'terminology_review_id'={rid} and d.metadata->'reviewed_method'=m.evidence)
+   <> (select sum(expected_rows) from reviewed_aliases a where a.item_id=m.item_id)
+  or (select count(*) from audit.events e where e.request_id={rid}
+   and ((e.action='catalog.concept_evidence_review' and e.entity_id=m.item_id)
+    or (e.action='catalog.alias_evidence_review' and e.metadata->>'item_id'=m.item_id::text))
+   and e.metadata->'reviewed_method'=m.evidence)
+   <> 1+(select count(distinct alias_id) from reviewed_aliases a where a.item_id=m.item_id))
+ then raise exception 'Reviewed method or source evidence was not preserved'; end if;
+end $$;
+"""
+    return before, after
+
+
 def render_new_concepts(review: dict, aliases: list[dict]) -> str:
     """Add researched orders without inferring analytical methods or LOINC mappings."""
     concepts = review.get("new_concepts", [])
@@ -131,11 +349,22 @@ def render_new_concepts(review: dict, aliases: list[dict]) -> str:
     seen = set()
     values = []
     for concept in concepts:
+        allowed_fields = {
+            "item_id", "canonical_name", "component", "specimen_code", "time_aspect",
+            "evidence_url", "reason", "identity_scope", "specimen_uncertainty",
+            "reviewed_method",
+        }
+        if not isinstance(concept, dict) or set(concept) - allowed_fields:
+            raise ValueError(
+                "Unsupported concept fields cannot be silently discarded; "
+                "preserve method, material and other clinical attributes in an isolated proposal"
+            )
         item_id = str(UUID(concept["item_id"]))
         if item_id in seen:
             raise ValueError("Duplicate researched concept")
         seen.add(item_id)
         targets = [row for row in aliases if row["item_id"] == item_id]
+        reviewed_method(concept, aliases)
         if not targets or any(row["canonical_name"] != concept["canonical_name"]
                               or row["service_type"] != "lab_test" for row in targets):
             raise ValueError("Each new concept must have a matching reviewed lab alias")
@@ -146,7 +375,7 @@ def render_new_concepts(review: dict, aliases: list[dict]) -> str:
             if (identity_scope != "analyte_order" or not isinstance(uncertainty, str)
                     or not uncertainty.strip() or concept.get("time_aspect") is not None):
                 raise ValueError("An analyte order without a specimen must record uncertainty and no duration")
-        elif specimen not in {"serum", "plasma", "urine", "stool", "saliva", "nasal_mucus"} or identity_scope != "specimen_order" or uncertainty:
+        elif specimen not in {"serum", "plasma", "urine", "stool", "saliva", "nasal_mucus", "sputum", "blood", *REVIEWED_LITERAL_SPECIMENS} or identity_scope != "specimen_order" or uncertainty:
             raise ValueError("Explicit specimens require the specimen_order identity scope")
         if specimen == "saliva" and any(
             target.get("source_attributes") != {"specimen_code": "saliva"}
@@ -158,6 +387,28 @@ def render_new_concepts(review: dict, aliases: list[dict]) -> str:
             for alias in targets for target in reviewed_targets(alias)
         ):
             raise ValueError("A nasal mucus concept requires literal reviewed nasal mucus on every source target")
+        if specimen == "sputum" and any(
+            target.get("source_attributes") != {"specimen_code": "sputum"}
+            or target.get("raw_guard", {}).get("path") != ["raw_study", "Descripcion"]
+            or alias.get("alias_scope") != "provider"
+            for alias in targets for target in reviewed_targets(alias)
+        ):
+            raise ValueError("Sputum requires a literal reviewed provider laboratory title on every target")
+        if specimen == "blood" and any(
+            target.get("source_attributes") != {"specimen_code": "blood"}
+            for alias in targets for target in reviewed_targets(alias)
+        ):
+            raise ValueError("Blood concepts require explicit reviewed blood on every provider title")
+        if specimen in REVIEWED_LITERAL_SPECIMENS and any(
+            target.get('source_attributes') != {'specimen_code': specimen}
+            for alias in targets for target in reviewed_targets(alias)
+        ):
+            raise ValueError('Literal matrix concepts require their own specimen on every provider title')
+        if specimen == 'cerebrospinal_fluid':
+            canonical = unicodedata.normalize('NFKD', concept['canonical_name'].casefold())
+            canonical = re.sub(r'[^a-z0-9]+', ' ', ''.join(c for c in canonical if not unicodedata.combining(c))).strip()
+            if not re.search(r'\b(?:p|puncion) lumbar\b', canonical):
+                raise ValueError('This source CSF culture requires retaining its literal lumbar qualifier')
         if concept.get("time_aspect") not in {None, "Pt", "24H"}:
             raise ValueError("Unsupported collection duration")
         if not concept.get("component") or not concept.get("reason"):
@@ -176,6 +427,13 @@ def render_new_concepts(review: dict, aliases: list[dict]) -> str:
     ) else ""
     if any(c["specimen_code"] == "nasal_mucus" for c in concepts):
         extra_system_case += " when 'nasal_mucus' then 'Nasal mucus'"
+    if any(c["specimen_code"] == "sputum" for c in concepts):
+        extra_system_case += " when 'sputum' then 'Sputum'"
+    if any(c["specimen_code"] == "blood" for c in concepts):
+        extra_system_case += " when 'blood' then 'Blood'"
+    for code, (_, system, _) in REVIEWED_LITERAL_SPECIMENS.items():
+        if any(c['specimen_code'] == code for c in concepts):
+            extra_system_case += ' when ' + q(code) + ' then ' + q(system)
     return f"""
 create temporary table reviewed_new_concepts(
  item_id uuid, canonical_name text, component text, specimen_code text,
@@ -286,6 +544,8 @@ def render(*, apply: bool = False, fixture: Path = FIXTURE) -> str:
         for row in expanded
     )
     new_concepts_sql = render_new_concepts(review, rows)
+    methods_before, methods_after = render_reviewed_methods(review)
+    references_before, references_concepts, references_after = render_specimen_references(review)
     metadata = {k: v for k, v in review.items() if k not in {"aliases", "new_concepts"}}
     return f"""begin;
 set local lock_timeout='5s';
@@ -300,7 +560,10 @@ insert into reviewed_aliases values {values};
 create temporary table before_policies on commit drop as
  select id,usage_policy_status from ingest.sources;
 create temporary table before_offers on commit drop as select count(*) as n from supply.offers;
+{references_before}
 {new_concepts_sql}
+{methods_before}
+{references_concepts}
 do $$ begin
  if exists(select 1 from reviewed_aliases r where core.normalized_text(r.alias) <> r.alias)
  then raise exception 'Fixture normalization changed'; end if;
@@ -388,6 +651,8 @@ from reviewed_matches m join ingest.normalization_runs nr on nr.id=m.normalizati
   and r.provider_brand_id=nr.provider_brand_id
 where nd.normalization_run_id=m.normalization_run_id
  and nd.metadata->>'request_id'={q(review['review_id'])};
+{methods_after}
+{references_after}
 select jsonb_build_object('review_id',{q(review['review_id'])},'aliases',
  (select count(distinct alias_id) from reviewed_aliases),'new_concepts',{len(review.get('new_concepts', []))},'resolved',
  (select count(*) from reviewed_matches m join ingest.normalization_runs nr on nr.id=m.normalization_run_id

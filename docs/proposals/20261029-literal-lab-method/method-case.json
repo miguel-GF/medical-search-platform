@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "review_id": "pruevia:evidence-review:20261029:01",
+  "fixture_file": "reviewed-aliases-20261029-01.json",
+  "fixture_sha256": "ed26353fb37f9e1eaebd9cb80298f053217265b9da54d75592db717caf6b4a79",
+  "item_id": "d16c0e65-5e3c-5acf-b5a1-bdcb2909c8c6",
+  "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+  "label": "baar en orina microscopia 3 muestras",
+  "method_code": "microscopy_unspecified",
+  "method_name": "Microscopía",
+  "method_text": "Microscopy",
+  "specimen_code": "urine",
+  "specimen_count": 3,
+  "source_title": "BAAR EN ORINA (MICROSCOPIA) 3 MUESTRAS",
+  "source_pin": {
+    "path": "collectors/artifacts/salud-digna-refresh-20261028/salud-digna-puebla/e0870341-fec3-411f-b3db-a976b6cbd44c/raw_records.jsonl",
+    "sha256": "8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef"
+  },
+  "raw_snapshot_sha256": "485f6395f8b7998a78a296ea12c295617230677fadaddc97b1534ec2fd7e9e0b",
+  "normalization_run_ids": [
+    "1096dbea-33ab-5cb9-9b7a-4019fdefdc2b",
+    "1b911649-bbca-5d55-b6a9-0d86caf4b688",
+    "5b85d6d1-081e-5858-954d-4b93641459fc",
+    "afcd576e-1157-5499-845a-6365b96032a5",
+    "b761f706-a6a7-5303-adb6-31d69e289e9f",
+    "cae7ef17-b0b1-52de-909e-53d033da6c73",
+    "da633c54-1ec2-51bc-b6f2-22494135d1ae",
+    "ef99b8bf-91fc-58cc-8e9d-21cd286b2cfb"
+  ],
+  "source_urls": [
+    "https://www.salud-digna.org/puebla",
+    "https://www.salud-digna.org/puebla-angelopolis",
+    "https://www.salud-digna.org/puebla-azaleas",
+    "https://www.salud-digna.org/puebla-capu",
+    "https://www.salud-digna.org/puebla-el-porvenir",
+    "https://www.salud-digna.org/puebla-municipio-libre",
+    "https://www.salud-digna.org/puebla-san-sebastian",
+    "https://www.salud-digna.org/puebla-xilotzingo"
+  ],
+  "unknown_attributes": [
+    "species",
+    "stain",
+    "scale",
+    "collection_timing"
+  ],
+  "source_preparation_discrepancy": "RECOLECTAR EN UN CONTENEDOR ESTERIL CON CIERRE HERMETICO. SE RECOMIENDA SERIE DE 3 A 5 MUESTRAS EN LA SECRECION DE ESPUTO Y DE 7 A 10 MUESTRAS EN EL CASO DE ORINA, PARA MAYOR SENSIBILIDAD ANALÍTICA.",
+  "global_lexicon_changes": false,
+  "function_changes": false,
+  "status": "isolated_preparation_not_applied"
+}

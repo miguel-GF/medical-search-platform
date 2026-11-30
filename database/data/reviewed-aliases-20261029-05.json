@@ -1,0 +1,252 @@
+{
+  "review_id": "pruevia:evidence-review:20261029:05",
+  "research_date": "2026-10-29",
+  "scope": "Cinco órdenes SD de cultivos con matriz explícita distinta; conservar P.LUMBAR y no inferir técnica de cultivo o prestación de la punción. Referencias de muestra literales sin léxico o funciones globales nuevos.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "4922d13597c019c63f3197791b91d41e23f4a4007815a4d6fdc48475ff103414",
+  "research_snapshot_sha256": "b987b26292411029d88f595f4f9c042b5e218290664dd0bccd5782c97d0e4c7c",
+  "definition_sha256": "5b5d4718eaf724139ec4bdc52bc4111d87e5e34149ca11f1daafbeb06dac8a40",
+  "new_concepts": [
+    {
+      "item_id": "7e359436-da16-59db-abc9-e831d02bb53b",
+      "canonical_name": "Cultivo de líquido ascítico",
+      "component": "Ascitic fluid culture",
+      "specimen_code": "ascitic_fluid",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE LIQUIDO ASCITICO declara cultivo y matriz Líquido ascítico; conservar código específico ascitic_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO DE LIQUIDO ASCITICO declara cultivo y matriz Líquido ascítico; conservar código específico ascitic_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro."
+      }
+    },
+    {
+      "item_id": "0170de41-0f8a-5b74-b5ba-71164dfeb7d5",
+      "canonical_name": "Cultivo de líquido pericárdico",
+      "component": "Pericardial fluid culture",
+      "specimen_code": "pericardial_fluid",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE LIQUIDO PERICARDICO declara cultivo y matriz Líquido pericárdico; conservar código específico pericardial_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO DE LIQUIDO PERICARDICO declara cultivo y matriz Líquido pericárdico; conservar código específico pericardial_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro."
+      }
+    },
+    {
+      "item_id": "968f5a50-40cb-544c-9505-453b42bda734",
+      "canonical_name": "Cultivo de líquido pleural",
+      "component": "Pleural fluid culture",
+      "specimen_code": "pleural_fluid",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE LIQUIDO PLEURAL declara cultivo y matriz Líquido pleural; conservar código específico pleural_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO DE LIQUIDO PLEURAL declara cultivo y matriz Líquido pleural; conservar código específico pleural_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro."
+      }
+    },
+    {
+      "item_id": "23d0a617-476f-5a88-a3d9-1b08efc89489",
+      "canonical_name": "Cultivo de líquido sinovial",
+      "component": "Synovial fluid culture",
+      "specimen_code": "synovial_fluid",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE LIQUIDO SINOVIAL declara cultivo y matriz Líquido sinovial; conservar código específico synovial_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO DE LIQUIDO SINOVIAL declara cultivo y matriz Líquido sinovial; conservar código específico synovial_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro."
+      }
+    },
+    {
+      "item_id": "342fe993-bbf9-5eda-9b25-0ea088723a65",
+      "canonical_name": "Cultivo de líquido cefalorraquídeo (P. lumbar)",
+      "component": "Cerebrospinal fluid culture; literal source qualifier P. lumbar",
+      "specimen_code": "cerebrospinal_fluid",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE LIQUIDO CEFALORRAQUIDEO -P.LUMBAR- declara cultivo y matriz Líquido cefalorraquídeo; conservar código específico cerebrospinal_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Se conserva literalmente el calificador P.LUMBAR como variante del nombre, sin inferir que SD realiza/incluye la punción en la oferta o su precio. No se equipara con muestra ventricular, cisternal o de derivación/drenaje ni se elimina el calificador de la orden. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "culture_unspecified",
+        "name": "Cultivo",
+        "text": "Culture",
+        "source_terms": [
+          "cultivo"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO DE LIQUIDO CEFALORRAQUIDEO -P.LUMBAR- declara cultivo y matriz Líquido cefalorraquídeo; conservar código específico cerebrospinal_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Se conserva literalmente el calificador P.LUMBAR como variante del nombre, sin inferir que SD realiza/incluye la punción en la oferta o su precio. No se equipara con muestra ventricular, cisternal o de derivación/drenaje ni se elimina el calificador de la orden. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro."
+      }
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "cultivo de liquido ascitico",
+      "item_id": "7e359436-da16-59db-abc9-e831d02bb53b",
+      "canonical_name": "Cultivo de líquido ascítico",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE LIQUIDO ASCITICO declara cultivo y matriz Líquido ascítico; conservar código específico ascitic_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE LIQUIDO ASCITICO "
+      },
+      "source_attributes": {
+        "specimen_code": "ascitic_fluid"
+      }
+    },
+    {
+      "alias": "cultivo de liquido pericardico",
+      "item_id": "0170de41-0f8a-5b74-b5ba-71164dfeb7d5",
+      "canonical_name": "Cultivo de líquido pericárdico",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE LIQUIDO PERICARDICO declara cultivo y matriz Líquido pericárdico; conservar código específico pericardial_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE LIQUIDO PERICARDICO "
+      },
+      "source_attributes": {
+        "specimen_code": "pericardial_fluid"
+      }
+    },
+    {
+      "alias": "cultivo de liquido pleural",
+      "item_id": "968f5a50-40cb-544c-9505-453b42bda734",
+      "canonical_name": "Cultivo de líquido pleural",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE LIQUIDO PLEURAL declara cultivo y matriz Líquido pleural; conservar código específico pleural_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE LIQUIDO PLEURAL"
+      },
+      "source_attributes": {
+        "specimen_code": "pleural_fluid"
+      }
+    },
+    {
+      "alias": "cultivo de liquido sinovial",
+      "item_id": "23d0a617-476f-5a88-a3d9-1b08efc89489",
+      "canonical_name": "Cultivo de líquido sinovial",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE LIQUIDO SINOVIAL declara cultivo y matriz Líquido sinovial; conservar código específico synovial_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE LIQUIDO SINOVIAL "
+      },
+      "source_attributes": {
+        "specimen_code": "synovial_fluid"
+      }
+    },
+    {
+      "alias": "cultivo de liquido cefalorraquideo p lumbar",
+      "item_id": "342fe993-bbf9-5eda-9b25-0ea088723a65",
+      "canonical_name": "Cultivo de líquido cefalorraquídeo (P. lumbar)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE LIQUIDO CEFALORRAQUIDEO -P.LUMBAR- declara cultivo y matriz Líquido cefalorraquídeo; conservar código específico cerebrospinal_fluid sin sustituir por otro líquido, sangre, orina, otra muestra o desconocida. Se conserva literalmente el calificador P.LUMBAR como variante del nombre, sin inferir que SD realiza/incluye la punción en la oferta o su precio. No se equipara con muestra ventricular, cisternal o de derivación/drenaje ni se elimina el calificador de la orden. Sólo identidad de orden y método literal Culture/Cultivo, atmósfera no especificada. No inferir aerobio/anaerobio/mixto, organismos, identificación, Gram, antibiograma, recuento, volumen, cantidad, lateralidad, anatomía adicional, técnica de obtención o incubación. Las referencias externas distinguen matrices/procedimientos y protocolos propios, no se transfieren esos protocolos a SD. La preparación se conserva como texto original del proveedor sin validar indicaciones farmacológicas ni convertirla en instrucciones médicas de Pruevia. No se acredita toma, capacidad por sucursal, disponibilidad, ofertas, precios o LOINC nuevos. Alias exclusivo de proveedor y guard de título íntegro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE LIQUIDO CEFALORRAQUIDEO -P.LUMBAR-"
+      },
+      "source_attributes": {
+        "specimen_code": "cerebrospinal_fluid"
+      }
+    }
+  ],
+  "specimen_references": [
+    {
+      "id": "3d4f3414-ebef-51cf-bb8c-e94ba08d59eb",
+      "code": "ascitic_fluid",
+      "name": "Líquido ascítico",
+      "normalized_name": "liquido ascitico",
+      "source_note": "pruevia:evidence-review:20261029:05; literal Líquido ascítico in own title CULTIVO DE LIQUIDO ASCITICO; https://www.salud-digna.org/puebla-municipio-libre; source capture28-oct2026 SHA256 8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef. Distinct matrix reference, no global query lexicon or clinical equivalence between fluids."
+    },
+    {
+      "id": "b80a5104-1f5e-52f1-abd6-346238253a85",
+      "code": "pericardial_fluid",
+      "name": "Líquido pericárdico",
+      "normalized_name": "liquido pericardico",
+      "source_note": "pruevia:evidence-review:20261029:05; literal Líquido pericárdico in own title CULTIVO DE LIQUIDO PERICARDICO; https://www.salud-digna.org/puebla-municipio-libre; source capture28-oct2026 SHA256 8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef. Distinct matrix reference, no global query lexicon or clinical equivalence between fluids."
+    },
+    {
+      "id": "af8a54f2-88b8-5fc2-a8a1-c9864b1f9ad7",
+      "code": "pleural_fluid",
+      "name": "Líquido pleural",
+      "normalized_name": "liquido pleural",
+      "source_note": "pruevia:evidence-review:20261029:05; literal Líquido pleural in own title CULTIVO DE LIQUIDO PLEURAL; https://www.salud-digna.org/puebla-municipio-libre; source capture28-oct2026 SHA256 8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef. Distinct matrix reference, no global query lexicon or clinical equivalence between fluids."
+    },
+    {
+      "id": "6839fb39-80da-587d-b638-51985a99d6de",
+      "code": "synovial_fluid",
+      "name": "Líquido sinovial",
+      "normalized_name": "liquido sinovial",
+      "source_note": "pruevia:evidence-review:20261029:05; literal Líquido sinovial in own title CULTIVO DE LIQUIDO SINOVIAL; https://www.salud-digna.org/puebla-municipio-libre; source capture28-oct2026 SHA256 8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef. Distinct matrix reference, no global query lexicon or clinical equivalence between fluids."
+    },
+    {
+      "id": "bfe574fc-c7e5-58d4-acd4-2c66f8f4a0ac",
+      "code": "cerebrospinal_fluid",
+      "name": "Líquido cefalorraquídeo",
+      "normalized_name": "liquido cefalorraquideo",
+      "source_note": "pruevia:evidence-review:20261029:05; literal Líquido cefalorraquídeo in own title CULTIVO DE LIQUIDO CEFALORRAQUIDEO -P.LUMBAR-; https://www.salud-digna.org/puebla-municipio-libre; source capture28-oct2026 SHA256 8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef. Distinct matrix reference, no global query lexicon or clinical equivalence between fluids."
+    }
+  ]
+}

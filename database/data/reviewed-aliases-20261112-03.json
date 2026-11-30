@@ -1,0 +1,46 @@
+{
+  "review_id": "pruevia:evidence-review:20261112:03",
+  "research_date": "2026-11-12",
+  "scope": "Orden BAAR EN ORINA 1 MUESTRA de ocho sucursales de Salud Digna. Preservar orina y una muestra; no inferir cultivo, PCR, horario ni volumen.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "bda1e309d41e3e9cc08289bff90c9795b7c5ec578585b8feb57c8753f187feac",
+  "research_snapshot_sha256": "aed2a2cfe3528577f2f3e1ed48aedcd8ecf52269d578fdd3cdfa94bb1fc08ce2",
+  "definition_sha256": "7bf8cd6d4b1bbb2866b3569c6145e13b9ff2562bb57649f78cecc54af0794cdb",
+  "new_concepts": [
+    {
+      "item_id": "35ea37ce-5ff8-55ac-a205-1c8009779e56",
+      "canonical_name": "BAAR en orina (1 muestra)",
+      "component": "Acid-fast bacilli",
+      "specimen_code": "urine",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio de Salud Digna especifica BAAR, orina y una muestra; su preparación solicita recolectar orina en un contenedor estéril y hermético. Se conserva la muestra única en el nombre y el código de espécimen urine. No inferir tinción/procedimiento, cultivo, PCR, especie, primera orina de la mañana, volumen o tiempo de recolección desde Mayo u otros laboratorios. No crear oferta, precio o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "baar en orina 1 muestra",
+      "item_id": "35ea37ce-5ff8-55ac-a205-1c8009779e56",
+      "canonical_name": "BAAR en orina (1 muestra)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio de Salud Digna especifica BAAR, orina y una muestra; su preparación solicita recolectar orina en un contenedor estéril y hermético. Se conserva la muestra única en el nombre y el código de espécimen urine. No inferir tinción/procedimiento, cultivo, PCR, especie, primera orina de la mañana, volumen o tiempo de recolección desde Mayo u otros laboratorios. No crear oferta, precio o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "BAAR EN ORINA 1 MUESTRA"
+      },
+      "source_attributes": {
+        "specimen_code": "urine"
+      }
+    }
+  ]
+}

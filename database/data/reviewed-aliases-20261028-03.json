@@ -1,0 +1,75 @@
+{
+  "review_id": "pruevia:evidence-review:20261028:03",
+  "research_date": "2026-10-28",
+  "scope": "Dos órdenes SEMIN5690/5691 de coproparasitoscópico seriado2 y3 muestras, sin equivalencia entre cantidades ni duración inferida. Muestra heces propia. Sin cambios de funciones compartidas/ofertas.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "afab70648caa5b173037a9dbab541ec27c9c39f654241b7d08ac53551c9a4d0d",
+  "research_snapshot_sha256": "a33caa6a4a7f8388eb8c9f0aae6b620163ab6eda5c6151c4b99cc04ab968e7a5",
+  "definition_sha256": "4907a72ddbab96c5084ea5ab8b03d4db3649f22bb394cfcd3942fc700a936576",
+  "new_concepts": [
+    {
+      "item_id": "b76fde80-1676-500c-bbcc-4ede7335c8a2",
+      "canonical_name": "Examen coproparasitoscópico seriado de 2 muestras de heces",
+      "component": "Stool parasite examination, 2 specimens",
+      "specimen_code": "stool",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://semindigital.com/semin-api/api/v3/catalog/informacion-catalogo/5690",
+      "reason": "El producto propio5690 declara coproparasitoscópico seriado 2 muestras y Heces / Frasco de plastico. Se conserva exactamente 2 muestras en nombre/componente, distintas de una muestra o de otra cantidad. El plazo de entrega no determina intervalo de recolección. No inferir días consecutivos/alternos, duración24H, concentración, tinción, método específico, organismos incluidos, sensibilidad, resultado, escala o LOINC. No convertir en coprocultivo, coprológico, panel molecular o antígeno individual. Original conservado. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "2ed52cab-5e59-5001-81fe-d6798142f24f",
+      "canonical_name": "Examen coproparasitoscópico seriado de 3 muestras de heces",
+      "component": "Stool parasite examination, 3 specimens",
+      "specimen_code": "stool",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://semindigital.com/semin-api/api/v3/catalog/informacion-catalogo/5691",
+      "reason": "El producto propio5691 declara coproparasitoscópico seriado 3 muestras y Heces / Frasco de plastico. Se conserva exactamente 3 muestras en nombre/componente, distintas de una muestra o de otra cantidad. El plazo de entrega no determina intervalo de recolección. No inferir días consecutivos/alternos, duración24H, concentración, tinción, método específico, organismos incluidos, sensibilidad, resultado, escala o LOINC. No convertir en coprocultivo, coprológico, panel molecular o antígeno individual. Original conservado. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "coproparasitoscopico seriado 2 muestras",
+      "item_id": "b76fde80-1676-500c-bbcc-4ede7335c8a2",
+      "canonical_name": "Examen coproparasitoscópico seriado de 2 muestras de heces",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/semin-api/api/v3/catalog/informacion-catalogo/5690",
+      "reason": "El producto propio5690 declara coproparasitoscópico seriado 2 muestras y Heces / Frasco de plastico. Se conserva exactamente 2 muestras en nombre/componente, distintas de una muestra o de otra cantidad. El plazo de entrega no determina intervalo de recolección. No inferir días consecutivos/alternos, duración24H, concentración, tinción, método específico, organismos incluidos, sensibilidad, resultado, escala o LOINC. No convertir en coprocultivo, coprológico, panel molecular o antígeno individual. Original conservado. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "sample_type"
+        ],
+        "value": "Heces / Frasco de plastico"
+      },
+      "source_attributes": {
+        "specimen_code": "stool"
+      }
+    },
+    {
+      "alias": "coproparasitoscopico seriado 3 muestras",
+      "item_id": "2ed52cab-5e59-5001-81fe-d6798142f24f",
+      "canonical_name": "Examen coproparasitoscópico seriado de 3 muestras de heces",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/semin-api/api/v3/catalog/informacion-catalogo/5691",
+      "reason": "El producto propio5691 declara coproparasitoscópico seriado 3 muestras y Heces / Frasco de plastico. Se conserva exactamente 3 muestras en nombre/componente, distintas de una muestra o de otra cantidad. El plazo de entrega no determina intervalo de recolección. No inferir días consecutivos/alternos, duración24H, concentración, tinción, método específico, organismos incluidos, sensibilidad, resultado, escala o LOINC. No convertir en coprocultivo, coprológico, panel molecular o antígeno individual. Original conservado. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "sample_type"
+        ],
+        "value": "Heces / Frasco de plastico"
+      },
+      "source_attributes": {
+        "specimen_code": "stool"
+      }
+    }
+  ]
+}

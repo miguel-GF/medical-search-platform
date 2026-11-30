@@ -1592,6 +1592,30 @@ async function adminResponse(request: Request, url: URL, env: Env, rpc: RpcClien
   if (request.method === 'GET' && url.pathname === '/api/v1/admin/provider-change-requests') {
     return json(sanitizePublicPayload(await rpc.call('api_admin_provider_change_requests', { p_status: url.searchParams.get('status'), p_limit: parseBoundedInt(url.searchParams.get('limit'), 100, 1, 200) }, { admin: true })), 200, origin);
   }
+  if (request.method === 'GET' && url.pathname === '/api/v1/admin/provider-price-proposals') {
+    return json(sanitizePublicPayload(await rpc.call('api_server_admin_provider_price_proposals', {
+      p_status: url.searchParams.get('status') ?? 'pending',
+      p_limit: parseBoundedInt(url.searchParams.get('limit'), 100, 1, 200),
+    }, { admin: true })), 200, origin);
+  }
+  const providerPriceReviewMatch = url.pathname.match(/^\/api\/v1\/admin\/provider-price-proposals\/([^/]+)\/review$/i);
+  if (providerPriceReviewMatch && request.method === 'POST') {
+    if (!isUuid(providerPriceReviewMatch[1])) return json({ error: { code: 'invalid_id', message: 'proposal id must be a UUID' } }, 400, origin);
+    const body = await readJsonObject(request, 16_384, origin);
+    if (body instanceof Response) return body;
+    if (body.decision !== 'approved' && body.decision !== 'rejected') {
+      return json({ error: { code: 'invalid_body', message: 'decision must be approved or rejected' } }, 400, origin);
+    }
+    if (typeof body.reason !== 'string' || body.reason.trim().length < 5 || body.reason.length > 2000) {
+      return json({ error: { code: 'invalid_body', message: 'a review reason between 5 and 2000 characters is required' } }, 400, origin);
+    }
+    return json(await rpc.call('api_server_admin_review_provider_price_proposal', {
+      p_proposal_id: providerPriceReviewMatch[1],
+      p_decision: body.decision,
+      p_reviewer_user_id: user.id,
+      p_reason: body.reason.trim(),
+    }, { admin: true }), 200, origin);
+  }
   const providerClaimDocumentsMatch = url.pathname.match(/^\/api\/v1\/admin\/provider-claims\/([^/]+)\/documents$/i);
   if (providerClaimDocumentsMatch && request.method === 'GET') {
     if (!isUuid(providerClaimDocumentsMatch[1])) return json({ error: { code: 'invalid_id', message: 'claim id must be a UUID' } }, 400, origin);
@@ -1790,18 +1814,69 @@ async function providerResponse(
   }
 
   if (url.pathname === '/api/v1/provider/claims' && request.method === 'GET') {
-    return json(await rpc.call('api_server_provider_my_claims', {
+    return json({ items: await rpc.call('api_server_provider_my_claims', {
       ...providerContext,
       p_status: url.searchParams.get('status'),
       p_limit: parseBoundedInt(url.searchParams.get('limit'), 50, 1, 100),
-    }, rpcOptions), 200, origin);
+    }, rpcOptions) }, 200, origin);
   }
   if (url.pathname === '/api/v1/provider/memberships' && request.method === 'GET') {
-    return json(await rpc.call('api_server_provider_my_memberships', {
+    return json({ items: await rpc.call('api_server_provider_my_memberships', {
       ...providerContext,
       p_status: url.searchParams.get('status'),
       p_limit: parseBoundedInt(url.searchParams.get('limit'), 100, 1, 200),
-    }, rpcOptions), 200, origin);
+    }, rpcOptions) }, 200, origin);
+  }
+  if (url.pathname === '/api/v1/provider/price-scopes' && request.method === 'GET') {
+    return json({ items: await rpc.call('api_server_provider_manageable_price_scopes', {
+      ...providerContext,
+      p_limit: parseBoundedInt(url.searchParams.get('limit'), 200, 1, 500),
+    }, rpcOptions) }, 200, origin);
+  }
+  if (url.pathname === '/api/v1/provider/price-proposals' && request.method === 'GET') {
+    return json({ items: await rpc.call('api_server_provider_my_price_proposals', {
+      ...providerContext,
+      p_limit: parseBoundedInt(url.searchParams.get('limit'), 100, 1, 200),
+    }, rpcOptions) }, 200, origin);
+  }
+  if (url.pathname === '/api/v1/provider/price-proposals' && request.method === 'POST') {
+    const body = await readJsonObject(request, 16_384, origin);
+    if (body instanceof Response) return body;
+    const priceTypes = ['regular', 'online', 'promo', 'member', 'cash', 'from', 'insurance', 'other'];
+    const channels = ['any', 'web', 'in_person', 'app', 'phone', 'whatsapp', 'partner'];
+    if (!isUuidValue(body.offer_scope_id)
+      || typeof body.price_type !== 'string' || !priceTypes.includes(body.price_type)
+      || typeof body.channel !== 'string' || !channels.includes(body.channel)
+      || typeof body.price_key !== 'string' || body.price_key.trim().length < 1 || body.price_key.length > 100
+      || !Number.isSafeInteger(body.amount_minor) || Number(body.amount_minor) <= 0
+      || typeof body.currency !== 'string' || !/^[A-Z]{3}$/.test(body.currency)
+      || (body.conditions !== undefined && !isRecord(body.conditions))
+      || typeof body.reason !== 'string' || body.reason.trim().length < 5 || body.reason.length > 1500) {
+      return json({ error: { code: 'invalid_body', message: 'Revisa servicio, tipo de precio, importe, moneda y motivo.' } }, 400, origin);
+    }
+    if (body.source_url !== undefined && body.source_url !== null && body.source_url !== '') {
+      if (typeof body.source_url !== 'string' || body.source_url.length > 1000) {
+        return json({ error: { code: 'invalid_body', message: 'La fuente debe ser una dirección HTTPS válida.' } }, 400, origin);
+      }
+      try {
+        const source = new URL(body.source_url);
+        if (source.protocol !== 'https:' || source.username || source.password) throw new Error();
+      } catch {
+        return json({ error: { code: 'invalid_body', message: 'La fuente debe ser una dirección HTTPS válida.' } }, 400, origin);
+      }
+    }
+    return json(await rpc.call('api_server_provider_create_price_proposal', {
+      ...providerContext,
+      p_offer_scope_id: body.offer_scope_id,
+      p_price_type: body.price_type,
+      p_channel: body.channel,
+      p_price_key: body.price_key.trim(),
+      p_amount_minor: body.amount_minor,
+      p_currency: body.currency,
+      p_conditions: isRecord(body.conditions) ? body.conditions : {},
+      p_source_url: typeof body.source_url === 'string' ? body.source_url : null,
+      p_reason: body.reason.trim(),
+    }, rpcOptions), 201, origin);
   }
 
   if (url.pathname === '/api/v1/provider/claims' && request.method === 'POST') {

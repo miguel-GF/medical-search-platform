@@ -1,0 +1,57 @@
+# Auditoría de cola y ejecución productiva — 29-nov-2026
+
+## Alcance
+
+Lecturas de sólo consulta al proyecto Supabase `ymtcmfgwuzdqtsbuvzqf`, que la
+configuración del repositorio identifica como `pruevia-dev` y que aquí también
+se usa como base productiva. No se aplicaron cambios, migraciones ni decisiones
+clínicas. El preview del procesador se ejecutó con `p_apply=false`.
+
+## Estado leído en producción
+
+- 601 conceptos activos y 234 ofertas activas.
+- 3,780 normalizaciones pendientes: 3,778 sin coincidencia y 2 ambiguas; 946
+  cierres históricos sin coincidencia.
+- 32 fuentes activas y 46 corridas registradas; 13 corridas fallidas o en
+  cuarentena. La corrida más reciente registrada era del 9-oct-2026.
+- Sin alertas, alertas críticas ni incidencias de calidad abiertas en la lectura.
+- La cola de crawler contiene 3,770 filas en 707 grupos. Todos los grupos están
+  en `no_match` y todas las fuentes consultadas tienen política
+  `review_required`: Salud Digna 570, Semin 72, Chopo 43, Family Labs 11,
+  Laboratorios Xonaca 5, Verkenlab 3, Lafer 2 y RIEX 1.
+- El preview exacto y seguro reportó 0 elegibles de 3,770 filas; no procesó ni
+  materializó registros. La política SQL requiere fuente aprobada, por lo que
+  no se cambiaron fuentes ni se intentó forzar coincidencias.
+
+Estos números son un corte de lectura y pueden cambiar después de la fecha del
+reporte. Una sugerencia del buscador, similitud textual o captura nueva no basta
+para aprobar una equivalencia clínica.
+
+## ¿Se ejecutan los Workers cada lunes?
+
+No se encontró una programación semanal de lunes:
+
+- El workflow de GitHub Actions para SEMIN tiene cron diario `17 14 * * *`, pero
+  depende de que `PRUEVIA_COLLECTOR_SCHEDULE_ENABLED` esté en `true`. Las cinco
+  corridas programadas más recientes (25–29-nov) terminaron como `skipped`.
+- La configuración versionada de la API declara un disparador de normalización
+  cada hora y una colecta DENUE mensual. Sus flags están en `false`.
+- No se pudo comprobar desde Cloudflare cuál es el cron actualmente desplegado:
+  no había sesión/token de lectura disponible. El archivo local por sí solo no
+  prueba que esa configuración esté publicada.
+- La última corrida que aparecía en la base leída fue del 9-oct; por tanto no hay
+  evidencia de una colecta semanal ejecutándose en producción.
+
+## Servicios públicos consultados
+
+El portal de proveedores, la PWA paciente y la comprobación de salud de la API
+respondieron HTTP 200. El endpoint público de ingreso de proveedores también
+respondió 200, pero informó `enabled=false`, `documents_enabled=false` y
+`mail_ready=false`.
+
+## Siguiente trabajo seguro
+
+Investigar los términos y permisos de uso de cada fuente; registrar evidencia y
+decisión separadas por fuente. Después, volver a generar el preview y procesar
+sólo filas exactas de fuentes cuya política haya sido aprobada. Mantener las
+ambigüedades y los no-match sin evidencia suficiente para revisión.

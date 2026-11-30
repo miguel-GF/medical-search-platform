@@ -1,0 +1,44 @@
+{
+  "review_id": "pruevia:evidence-review:20261112:08",
+  "research_date": "2026-11-12",
+  "scope": "ANTICUERPOS ANTI BRUCELLA IGG E IGM, ocho registros de laboratorio de Salud Digna Puebla. Conservar el organismo y ambos isotipos; la preparación fuente indica ayuno mínimo de cuatro horas, sin declarar matriz, método o confirmación.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "c37091347c6e89db0ef070c7c8bbead5794e3b96777d7f491b34fa469404f015",
+  "research_snapshot_sha256": "94b5d731805af23f40aca13a35e4f703f25b28eb3673306b268df423fe9652e4",
+  "definition_sha256": "9f48ba20ddc06d242dc11eb12681e3a8834a774477c7321e493f11314982ce63",
+  "new_concepts": [
+    {
+      "item_id": "63767f7b-22ba-5692-a1a7-ecad5fd8a943",
+      "canonical_name": "Anticuerpos anti-Brucella IgG e IgM",
+      "component": "Brucella IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título del proveedor especifica anticuerpos anti-Brucella y los isotipos IgG e IgM como un mismo pedido. Se conservan juntos; no se infiere especie de Brucella, técnica, prueba de tamiz, aglutinación, resultado confirmatorio ni matriz. La preparación explícita es ayuno mínimo de cuatro horas y permanece sólo como contexto RAW. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma, sangre, preparación distinta del ayuno explícito o tubo."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "anticuerpos anti brucella igg e igm",
+      "item_id": "63767f7b-22ba-5692-a1a7-ecad5fd8a943",
+      "canonical_name": "Anticuerpos anti-Brucella IgG e IgM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título del proveedor especifica anticuerpos anti-Brucella y los isotipos IgG e IgM como un mismo pedido. Se conservan juntos; no se infiere especie de Brucella, técnica, prueba de tamiz, aglutinación, resultado confirmatorio ni matriz. La preparación explícita es ayuno mínimo de cuatro horas y permanece sólo como contexto RAW. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI BRUCELLA IGG E IGM"
+      }
+    }
+  ]
+}

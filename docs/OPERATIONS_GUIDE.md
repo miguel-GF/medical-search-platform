@@ -3,6 +3,47 @@
 Tipo: procedimientos vigentes contrastados con scripts/configuración el 14-sep-2026.
 No es un registro de ejecución ni una autorización de despliegue.
 
+**8-nov: exportación completa independiente de memoria.**
+`python database/scripts/export_pending_catalog.py --project-ref <proyecto-enlazado> --output collectors/artifacts/<observacion-nueva>`
+consulta únicamente crawler público, pagina por UUID y guarda cada página. Exige
+conteos/IDs completos, baseline lógico sin cambios y hashes de cola/STOP; reserva
+el intento y no sobrescribe observaciones. Conserva tamaño físico antes/después
+sin exigir igualdad ante mantenimiento de PostgreSQL. No habilita ninguna cola.
+`describe_pending_imaging.py --input <pending-contexts.json> --output <nuevo.json>`
+prepara menciones literales con offsets, contextos y texto no interpretado. No
+crea equivalencias, protocolos completos, códigos externos, fixtures ejecutables
+u ofertas. [Resultado y límites del8-nov](CATALOG_FULL_AUDIT_20261108.md).
+
+**29-oct: referencias explícitas de líquidos.** `specimen_references` conserva
+cinco matrices fuente distintas, con creación acotada y comprobación de evidencia
+en ledger/memoria. Aplicación única de40registros;226consultas observadas.
+No sobrescribe tipos previos ni añade interpretación global. La forma LCR de
+esta ruta debe conservar P.LUMBAR en la identidad. Cola/STOP intactos.
+[Contrato, evidencia y alcance](FLUID_CULTURES_20261029.md).
+La extensión posterior admite cuatro secreciones literales mediante el mismo
+contrato; títulos completos y referencias separados de las órdenes nominales
+vaginal/vulvar. No trasladar referencias de otro concepto del lote a una orden
+sin matriz. [48registros,282controles y memoria observada](SECRETION_CULTURES_20261029.md).
+
+**29-oct: contrato reutilizable `reviewed_method`.** Preparador, renderer,
+ledger y memoria local conservan métodos investigados explícitos, con título
+propio positivo y guard de proveedor. Aplicado a ocho cultivos aerobios de sangre,
+con40controles y memoria de8contextos históricos. Cola/STOP intactos.
+No activa interpretación global ni convierte las fixtures BAAR antiguas al
+contrato nuevo. [Campos, evidencias y límites](REVIEWED_METHOD_IMPORT_20261029.md).
+El preparador rechaza método junto a `existing_catalog_item_id`: esa ruta no
+escribe ni revalida un método nuevo en una identidad reutilizada. No descartar
+el campo para sortear la guarda; investigar el contrato existente por separado.
+[Aplicación posterior a dos órdenes nominales y límites](CULTURE_ORDERS_20261029.md).
+
+**29-oct: muestra esputo y método literal.** El importador/ledger local conserva
+`sputum` / `Sputum` con título propio positivo y guard de proveedor; la base tiene
+el tipo de muestra explícito añadido en la revisión BAAR de dos/tres muestras.
+Los métodos de las revisiones BAAR se escribieron con extensiones aisladas:
+no reenviar ni añadir sus fixtures originales a la cola genérica: no declaran
+el contrato `reviewed_method` que ahora utiliza ese flujo.
+Cola y STOP siguen intactos. [Procedimiento observado y límites](BAAR_SPUTUM_20261029.md).
+
 Observación posterior: **16-oct12:25 UTC**, lotes prioritarios54–55 aplicados:
 542 conceptos,4,147 registros pendientes,114 marcas /198 ubicaciones,
 234 ofertas /112 migraciones. Cola48 entradas explícitas por hash;104 registros
@@ -229,7 +270,11 @@ sólo si el analito es inequívoco; conservar paneles, fracciones o analitos amb
 sin aprobar. Los conceptos con muestra explícita conservan su comportamiento.
 
 El estado y recibos viven en `collectors/artifacts/local-review-queue/`, sin tokens
-ni principal autorizante en los archivos. `status.json` incluye PID, última/próxima
+ni principal autorizante en los archivos. Desde el 28-oct el preparador y el
+renderer rechazan campos clínicos adicionales que no saben conservar; no
+retirarlos de una propuesta para hacerla ejecutable.
+[Alcance y límites de la guarda](CLINICAL_IMPORT_GUARDS_20261028.md).
+`status.json` incluye PID, última/próxima
 lectura y revisión activa. Corroborar el PID/comando vivo; el archivo o lock solos
 no acreditan ejecución. Un fallo escribe `stopped_error` y no reintenta por sí solo;
 inspeccionar cola/recibos/ledger antes de reiniciar, especialmente tras perder una

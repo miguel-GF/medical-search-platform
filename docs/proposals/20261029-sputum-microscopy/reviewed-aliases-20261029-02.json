@@ -1,0 +1,77 @@
+{
+  "review_id": "pruevia:evidence-review:20261029:02",
+  "research_date": "2026-10-29",
+  "scope": "Dos órdenes propias SD de microscopía en dos/tres muestras de esputo; preservar método, matriz y cantidades por separado, sin reglas globales.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "a19864ec4c2a2bec084951a06297b57c888a0a945ba1f29c0aa386e651ad1e9b",
+  "research_snapshot_sha256": "568c5ca371a9bd53f47d60e469ba1a421a784236717c48afcfdb5e17c4d8d062",
+  "definition_sha256": "17add1d052d4f287202f303edef462d1e9d39db78d89f23737c0bb764d498682",
+  "new_concepts": [
+    {
+      "item_id": "d4aa7405-cf12-526d-9dde-554cd9f208b2",
+      "canonical_name": "Búsqueda microscópica de bacilos ácido-alcohol resistentes en 2 muestras de esputo",
+      "component": "Acid-fast bacilli microscopy, 2 sputum specimens",
+      "specimen_code": "sputum",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "Orden propia Salud Digna BAAR EN ESPUTO -MICROSCOPIA- 2 MUESTRAS: búsqueda microscópica de bacilos ácido-alcohol resistentes en 2 muestras de esputo. Diana, método, muestra y cantidad literales; conservar microscopía como método y esputo como muestra explícita, no saliva/hisopo/otra/desconocida. No inferir especie M.tuberculosis, tinción Ziehl-Neelsen/auramina, fluorescencia, escala o duración de la orden. La preparación propia recomienda genéricamente tres muestras y días consecutivos; se conserva como texto del proveedor separado de la identidad de la orden y no como instrucciones médicas de Pruevia. Para el producto de dos muestras existe discrepancia de cantidad con esa recomendación genérica; no cambiar dos a tres. No transferir técnica al producto de una muestra. Alias exclusivo de proveedor; sin interpretación global nueva, ofertas, precios, disponibilidad o LOINC. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "d0b90d40-95f7-5fb3-ad17-c386a6b41605",
+      "canonical_name": "Búsqueda microscópica de bacilos ácido-alcohol resistentes en 3 muestras de esputo",
+      "component": "Acid-fast bacilli microscopy, 3 sputum specimens",
+      "specimen_code": "sputum",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "Orden propia Salud Digna BAAR EN ESPUTO -MICROSCOPIA- 3 MUESTRAS: búsqueda microscópica de bacilos ácido-alcohol resistentes en 3 muestras de esputo. Diana, método, muestra y cantidad literales; conservar microscopía como método y esputo como muestra explícita, no saliva/hisopo/otra/desconocida. No inferir especie M.tuberculosis, tinción Ziehl-Neelsen/auramina, fluorescencia, escala o duración de la orden. La preparación propia recomienda genéricamente tres muestras y días consecutivos; se conserva como texto del proveedor separado de la identidad de la orden y no como instrucciones médicas de Pruevia. Para el producto de dos muestras existe discrepancia de cantidad con esa recomendación genérica; no cambiar dos a tres. No transferir técnica al producto de una muestra. Alias exclusivo de proveedor; sin interpretación global nueva, ofertas, precios, disponibilidad o LOINC. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "baar en esputo microscopia 2 muestras",
+      "item_id": "d4aa7405-cf12-526d-9dde-554cd9f208b2",
+      "canonical_name": "Búsqueda microscópica de bacilos ácido-alcohol resistentes en 2 muestras de esputo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "Orden propia Salud Digna BAAR EN ESPUTO -MICROSCOPIA- 2 MUESTRAS: búsqueda microscópica de bacilos ácido-alcohol resistentes en 2 muestras de esputo. Diana, método, muestra y cantidad literales; conservar microscopía como método y esputo como muestra explícita, no saliva/hisopo/otra/desconocida. No inferir especie M.tuberculosis, tinción Ziehl-Neelsen/auramina, fluorescencia, escala o duración de la orden. La preparación propia recomienda genéricamente tres muestras y días consecutivos; se conserva como texto del proveedor separado de la identidad de la orden y no como instrucciones médicas de Pruevia. Para el producto de dos muestras existe discrepancia de cantidad con esa recomendación genérica; no cambiar dos a tres. No transferir técnica al producto de una muestra. Alias exclusivo de proveedor; sin interpretación global nueva, ofertas, precios, disponibilidad o LOINC. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "BAAR EN ESPUTO -MICROSCOPIA- 2 MUESTRAS "
+      },
+      "source_attributes": {
+        "specimen_code": "sputum"
+      }
+    },
+    {
+      "alias": "baar en esputo microscopia 3 muestras",
+      "item_id": "d0b90d40-95f7-5fb3-ad17-c386a6b41605",
+      "canonical_name": "Búsqueda microscópica de bacilos ácido-alcohol resistentes en 3 muestras de esputo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "Orden propia Salud Digna BAAR EN ESPUTO -MICROSCOPIA- 3 MUESTRAS: búsqueda microscópica de bacilos ácido-alcohol resistentes en 3 muestras de esputo. Diana, método, muestra y cantidad literales; conservar microscopía como método y esputo como muestra explícita, no saliva/hisopo/otra/desconocida. No inferir especie M.tuberculosis, tinción Ziehl-Neelsen/auramina, fluorescencia, escala o duración de la orden. La preparación propia recomienda genéricamente tres muestras y días consecutivos; se conserva como texto del proveedor separado de la identidad de la orden y no como instrucciones médicas de Pruevia. Para el producto de dos muestras existe discrepancia de cantidad con esa recomendación genérica; no cambiar dos a tres. No transferir técnica al producto de una muestra. Alias exclusivo de proveedor; sin interpretación global nueva, ofertas, precios, disponibilidad o LOINC. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "BAAR EN ESPUTO -MICROSCOPIA- 3 MUESTRAS"
+      },
+      "source_attributes": {
+        "specimen_code": "sputum"
+      }
+    }
+  ]
+}

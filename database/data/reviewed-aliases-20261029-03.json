@@ -1,0 +1,56 @@
+{
+  "review_id": "pruevia:evidence-review:20261029:03",
+  "research_date": "2026-10-29",
+  "scope": "Una orden literal SD de cultivo aerobio en sangre, con método y muestra explícitos, sin ampliar alcance o reglas globales.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "94eecde360eda541885e3e17f9fce1ec045d1aecb84e2ab6d612d0cd5da90d52",
+  "research_snapshot_sha256": "a049edc0986e6d9f6d86b3082de9045a75943e7a0fbf78c2e9896205336e9d3a",
+  "definition_sha256": "02d067e2939a0abdaed5242261819cd8824f8af42418ca6aee36660eb93364dd",
+  "new_concepts": [
+    {
+      "item_id": "0883ae9b-95b7-5673-91a4-2cab498e46ee",
+      "canonical_name": "Cultivo aerobio de sangre",
+      "component": "Aerobic blood culture",
+      "specimen_code": "blood",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE SANGRE AEROBIO declara cultivo, sangre y condición aerobia. Identidad de orden: cultivo aerobio de sangre, sin ampliar a anaerobio ni combinación aerobia/anaerobia, PCR o cultivo de otra matriz. Muestra literal sangre con código existente blood, sin inferir anticoagulante, fracción, vía de toma, volumen, número de frascos o series, edad, organismo, antibiograma o protocolo de incubación. Método explícito Aerobic culture / Cultivo aerobio conservado en definición y asociación; fuente completa y términos cultivo/aerobio registrados en auditoría y decisiones. La preparación contiene instrucciones sobre antimicrobianos; se conserva sólo como texto del proveedor sin validarla ni convertirla en instrucciones médicas de Pruevia. La referencia externa describe protocolos de su institución, no equivale automáticamente al producto SD ni aporta componentes ausentes. Sin ofertas, precios, disponibilidad o LOINC nuevos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "reviewed_method": {
+        "code": "aerobic_culture",
+        "name": "Cultivo aerobio",
+        "text": "Aerobic culture",
+        "source_terms": [
+          "cultivo",
+          "aerobio"
+        ],
+        "evidence_note": "El título propio Salud Digna CULTIVO DE SANGRE AEROBIO declara cultivo, sangre y condición aerobia. Identidad de orden: cultivo aerobio de sangre, sin ampliar a anaerobio ni combinación aerobia/anaerobia, PCR o cultivo de otra matriz. Muestra literal sangre con código existente blood, sin inferir anticoagulante, fracción, vía de toma, volumen, número de frascos o series, edad, organismo, antibiograma o protocolo de incubación. Método explícito Aerobic culture / Cultivo aerobio conservado en definición y asociación; fuente completa y términos cultivo/aerobio registrados en auditoría y decisiones. La preparación contiene instrucciones sobre antimicrobianos; se conserva sólo como texto del proveedor sin validarla ni convertirla en instrucciones médicas de Pruevia. La referencia externa describe protocolos de su institución, no equivale automáticamente al producto SD ni aporta componentes ausentes. Sin ofertas, precios, disponibilidad o LOINC nuevos."
+      }
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "cultivo de sangre aerobio",
+      "item_id": "0883ae9b-95b7-5673-91a4-2cab498e46ee",
+      "canonical_name": "Cultivo aerobio de sangre",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna CULTIVO DE SANGRE AEROBIO declara cultivo, sangre y condición aerobia. Identidad de orden: cultivo aerobio de sangre, sin ampliar a anaerobio ni combinación aerobia/anaerobia, PCR o cultivo de otra matriz. Muestra literal sangre con código existente blood, sin inferir anticoagulante, fracción, vía de toma, volumen, número de frascos o series, edad, organismo, antibiograma o protocolo de incubación. Método explícito Aerobic culture / Cultivo aerobio conservado en definición y asociación; fuente completa y términos cultivo/aerobio registrados en auditoría y decisiones. La preparación contiene instrucciones sobre antimicrobianos; se conserva sólo como texto del proveedor sin validarla ni convertirla en instrucciones médicas de Pruevia. La referencia externa describe protocolos de su institución, no equivale automáticamente al producto SD ni aporta componentes ausentes. Sin ofertas, precios, disponibilidad o LOINC nuevos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE SANGRE AEROBIO"
+      },
+      "source_attributes": {
+        "specimen_code": "blood"
+      }
+    }
+  ]
+}

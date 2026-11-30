@@ -1,0 +1,44 @@
+{
+  "review_id": "pruevia:evidence-review:20261112:07",
+  "research_date": "2026-11-12",
+  "scope": "ANTICUERPOS ANTI HTLV I/II, ocho registros de laboratorio de Salud Digna Puebla. Conservar ambos blancos virales y la clase de analito anticuerpos; no inferir matriz, isotipo, método, tamiz/reflejo o confirmación.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "0bda5c380648eb72ab0003452aa45562615664888203ca9845d9dffd9488adcd",
+  "research_snapshot_sha256": "190f9e889bbb8a85b97c0d658eaa97035ff39d5dccba8ec6a2c6007f6c9c50d8",
+  "definition_sha256": "f21c29bfd94125d0731fefada942708310e9f2638578e7057a45f0cd662b4a47",
+  "new_concepts": [
+    {
+      "item_id": "4fb202f2-0243-55bd-bad1-2951cb82a6c2",
+      "canonical_name": "Anticuerpos anti-HTLV I/II",
+      "component": "HTLV-I and HTLV-II antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-xilotzingo",
+      "reason": "El título literal especifica anticuerpos frente a HTLV I y II. Se preservan ambos blancos y la clase anticuerpos; no se transforma en PCR/ADN, cribado de donantes, confirmación, reflejo, IgG, método o matriz porque la fuente de Salud Digna no declara esos alcances. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La descripción de Salud Digna no declara matriz ni muestra. No inferir suero, plasma, LCR, sangre seca ni preparación."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "anticuerpos anti htlv i ii",
+      "item_id": "4fb202f2-0243-55bd-bad1-2951cb82a6c2",
+      "canonical_name": "Anticuerpos anti-HTLV I/II",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-xilotzingo",
+      "reason": "El título literal especifica anticuerpos frente a HTLV I y II. Se preservan ambos blancos y la clase anticuerpos; no se transforma en PCR/ADN, cribado de donantes, confirmación, reflejo, IgG, método o matriz porque la fuente de Salud Digna no declara esos alcances. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI HTLV I/II"
+      }
+    }
+  ]
+}

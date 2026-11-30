@@ -1,0 +1,26 @@
+{
+  "review_id": "pruevia:provider-identity-review:20261029:02",
+  "research_date": "2026-10-29",
+  "reviewed_by": "Codex; investigación de identidad física con discrepancias de nombre y cercanía revisadas",
+  "authorization": "D-021/D-022: identidad física candidata con evidencia; sin operador o cobertura inferidos.",
+  "source_key": "denue_puebla_bulk",
+  "source_run_id": "f406e330-28ad-47de-9bf4-77debaa55cff",
+  "scope": "Hospital Los Pilares como candidato independiente; preservar nombre CLUES diferente sin atribuir relación jurídica ni servicios.",
+  "providers": [
+    {
+      "provider_key": "denue_independent_hospital_3364230",
+      "name": "HOSPITAL LOS PILARES — Puebla",
+      "slug": "hospital-los-pilares-puebla-3364230",
+      "website_url": null,
+      "website_uncertainty": "Dominio DENUE sin sitio propio acreditado; no atribuir páginas de profesionales al hospital.",
+      "identity_evidence_url": "https://ginecologadianasanchez.com/",
+      "identity_activity_codes": [
+        "622111"
+      ],
+      "denue_record_ids": [
+        "3364230"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 bajo D-021/D-022. DENUE 3364230, publicación 20-may-2026 y captura 9-oct: HOSPITAL LOS PILARES, hospital general privado 622111, Calle 24 Sur 4312, Alseseca, CP72543, Puebla. Nombre, domicilio, coordenadas y clasificación DENUE conservados. Referencia histórica CLUES PLSMP002406 del XLSX de agosto previamente extraído: MÉDICOS MILITARES ESPECIALISTAS, S.A. DE C.V., mismo domicilio; no acredita operador actual ni relación jurídica entre denominaciones. Se reutilizó la pareja histórica fijada por hash, sin nueva extracción o descarga CLUES. Fuentes propias de profesionales consultadas el 29-oct: https://drpelayo.com/contacto/ y https://ginecologadianasanchez.com/ identifican Hospital Los Pilares en 24 Sur4312, Alseseca72543. Son declaraciones de lugar de consulta, no webs del hospital ni verificación de credenciales, servicios o convenios. Pelayo conserva un subtítulo Hospital Puebla dentro del apartado Los Pilares: inconsistencia retenida, sin fusionar hospitales. Las dos sedes cercanas existentes tienen domicilios diferentes (Papagayo5302 y BoulevardPilares2236); proximidad no es identidad. Sin binding ni nombre Pilares/Militar en marcas actuales. Dominio DENUE no acreditado: website NULL; un fallo de apertura no prueba cierre o caducidad. Agrupación verification_pending y sede pending. Sin operador o red jurídica asignados. Sin estudios, precios, horarios, ofertas, reservas, disponibilidad ni operación comercial actual inferidos."
+    }
+  ]
+}

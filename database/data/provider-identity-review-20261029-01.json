@@ -1,0 +1,176 @@
+{
+  "review_id": "pruevia:provider-identity-review:20261029:01",
+  "research_date": "2026-10-29",
+  "reviewed_by": "Codex; investigación individual de once centros/unidades rurales y sus diferencias nominales e institucionales",
+  "authorization": "D-021/D-022: identidades físicas candidatas con evidencia; sin operador o cobertura inferidos.",
+  "source_key": "denue_puebla_bulk",
+  "source_run_id": "f406e330-28ad-47de-9bf4-77debaa55cff",
+  "scope": "Once unidades públicas independientes con dirección explícita sin número y localidad corroboradas. Nombres DENUE/CLUES diferentes conservados sin homologar institución o servicios.",
+  "providers": [
+    {
+      "provider_key": "denue_independent_clinic_3502410",
+      "name": "CENTRO DE SALUD — Cuautempan",
+      "slug": "centro-de-salud-cuautempan-3502410",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3502410"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 3502410, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD; agrupación independiente desambiguada con municipio DENUE Cuautempan. CLUES PLIMB000486, fila 42155 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia CENTRO DE SALUD CUAUTEMPAN. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. DENUE dice CENTRO DE SALUD y CLUES CUAUTEMPAN; ambos sitúan la unidad en San Esteban Cuautempan. No homologar nombres de localidad/municipio ni atribuir operador. Coinciden entidad, municipio, localidad San Esteban Cuautempan, CP 73600, CALLE MIGUEL HIDALGO; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE COLONIA CENTRO; CLUES PUEBLO SAN ESTEBAN CUAUTEMPAN; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3494782",
+      "name": "CENTRO DE SALUD 1 NUCLEO BASICO GENERAL FELIPE ANGELES — General Felipe Ángeles",
+      "slug": "centro-de-salud-1-nucleo-basico-general-felipe-angeles-general-felipe-angeles-3494782",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3494782"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 3494782, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD 1 NUCLEO BASICO GENERAL FELIPE ANGELES; agrupación independiente desambiguada con municipio DENUE General Felipe Ángeles. CLUES PLIMB000981, fila 42205 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia CENTRO DE SALUD GENERAL FELIPE ÁNGELES. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. Ambos nombres identifican General Felipe Ángeles; DENUE añade un núcleo básico. Localidad literal San Pablo de las Tunas conservada, sin inferir composición de servicios. Coinciden entidad, municipio, localidad San Pablo de las Tunas, CP 75170, AVENIDA 16 DE SEPTIEMBRE; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE COLONIA SAN PABLO DE LAS TUNAS; CLUES PUEBLO SAN PABLO DE LAS TUNAS; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3293439",
+      "name": "CLINICA DE SALUD RURAL DE OCOTLAN — Tlatlauquitepec",
+      "slug": "clinica-de-salud-rural-de-ocotlan-tlatlauquitepec-3293439",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3293439"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 3293439, publicación 20-may-2026/captura 9-oct. Nombre literal CLINICA DE SALUD RURAL DE OCOTLAN; agrupación independiente desambiguada con municipio DENUE Tlatlauquitepec. CLUES PLIMB003035, fila 42410 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia CENTRO DE SALUD OCOTLAN. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. Ambos nombres identifican Ocotlán; DENUE usa clínica rural y CLUES centro de salud. Conservar localidad completa Ocotlán de Betancourt y ambos nombres fuente, sin corregirlos. Coinciden entidad, municipio, localidad Ocotlán de Betancourt, CP 73907, CALLE VENUSTIANO CARRANZA; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE LOCALIDAD OCOTLAN DE BETANCOURT; CLUES BARRIO OCOTLÁN; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_9541490",
+      "name": "UNIDAD DE SALUD IMSS BIENESTAR TEMEXTLA — Cuyoaco",
+      "slug": "unidad-de-salud-imss-bienestar-temextla-cuyoaco-9541490",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "9541490"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 9541490, publicación 20-may-2026/captura 9-oct. Nombre literal UNIDAD DE SALUD IMSS BIENESTAR TEMEXTLA; agrupación independiente desambiguada con municipio DENUE Cuyoaco. CLUES PLIMB003863, fila 42493 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia CENTRO DE SALUD TEMEXTLA. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. Unidad de salud y centro de salud de Temextla en domicilio completo coincidente. IMSS BIENESTAR permanece sólo como texto DENUE; no asignar operador actual. Coinciden entidad, municipio, localidad Temextla, CP 73983, CALLE 2 PONIENTE; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE LOCALIDAD TEMEXTLA; CLUES PUEBLO TEMEXTLA; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3437582",
+      "name": "CLINICA DE SALUD SSA — Tehuacán",
+      "slug": "clinica-de-salud-ssa-tehuacan-3437582",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3437582"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 3437582, publicación 20-may-2026/captura 9-oct. Nombre literal CLINICA DE SALUD SSA; agrupación independiente desambiguada con municipio DENUE Tehuacán. CLUES PLIMB003945, fila 42501 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia CENTRO DE SALUD SAN CRISTÓBAL TEPETEOPAN. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. Clínica pública genérica en San Cristóbal Tepeteopan; CLUES identifica el centro de esa localidad. SSA del nombre DENUE e IMB de referencia no acreditan sucesión u operador actual. Coinciden entidad, municipio, localidad San Cristóbal Tepeteopan, CP 75853, CALLE MIGUEL HIDALGO; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE COLONIA CENTRO; CLUES PUEBLO SAN CRISTÓBAL TEPETEOPAN; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3264559",
+      "name": "CENTRO DE SALUD — Acajete",
+      "slug": "centro-de-salud-acajete-3264559",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621112"
+      ],
+      "denue_record_ids": [
+        "3264559"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 3264559, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD; agrupación independiente desambiguada con municipio DENUE Acajete. CLUES PLIMB005362, fila 42643 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia CENTRO DE SALUD DE DOS NÚCLEOS BÁSICOS SAN JERÓNIMO OCOTITLÁN. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. Centro de salud genérico en San Jerónimo Ocotitlán; CLUES identifica la misma localidad y domicilio. Dos núcleos básicos del nombre CLUES no se transfieren como servicio. Coinciden entidad, municipio, localidad San Jerónimo Ocotitlán, CP 75119, AVENIDA REFORMA SUR; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE LOCALIDAD SAN JERONIMO OCOTITLAN; CLUES PUEBLO SAN JERÓNIMO OCOTITLÁN; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3528847",
+      "name": "UNIDAD MEDICA RURAL IMSS — Atlequizayan",
+      "slug": "unidad-medica-rural-imss-atlequizayan-3528847",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3528847"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 3528847, publicación 20-may-2026/captura 9-oct. Nombre literal UNIDAD MEDICA RURAL IMSS; agrupación independiente desambiguada con municipio DENUE Atlequizayan. CLUES PLIMS001916, fila 43406 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia ATLEQUIZAYAN. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. Unidad médica rural en Atlequizayan; referencia CLUES titulada ATLEQUIZAYAN y código institucional IMS. No agrupar bajo red jurídica actual ni actualizar institución. Coinciden entidad, municipio, localidad Atlequizayan, CP 73490, CALLE GUADALUPE VICTORIA; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE COLONIA CENTRO; CLUES PUEBLO ATLEQUIZAYAN; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3429692",
+      "name": "CLINICA UNIDAD MEDICA RURAL — Jopala",
+      "slug": "clinica-unidad-medica-rural-jopala-3429692",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621112"
+      ],
+      "denue_record_ids": [
+        "3429692"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 3429692, publicación 20-may-2026/captura 9-oct. Nombre literal CLINICA UNIDAD MEDICA RURAL; agrupación independiente desambiguada con municipio DENUE Jopala. CLUES PLIMS002126, fila 43427 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia JOPALA. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. Clínica/unidad médica rural en Jopala; referencia CLUES titulada JOPALA. Dirección, localidad y clasificación pública son corroboración física, no oferta. Coinciden entidad, municipio, localidad Jopala, CP 73260, CALLE VICENTE SUAREZ; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE COLONIA CENTRO; CLUES PUEBLO JOPALA; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3495833",
+      "name": "UNIDAD MEDICA RURAL SAN PEDRO YELOIXTLAHUACA — San Pedro Yeloixtlahuaca",
+      "slug": "unidad-medica-rural-san-pedro-yeloixtlahuaca-san-pedro-yeloixtlahuaca-3495833",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621112"
+      ],
+      "denue_record_ids": [
+        "3495833"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 3495833, publicación 20-may-2026/captura 9-oct. Nombre literal UNIDAD MEDICA RURAL SAN PEDRO YELOIXTLAHUACA; agrupación independiente desambiguada con municipio DENUE San Pedro Yeloixtlahuaca. CLUES PLIMS002645, fila 43479 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia SAN PEDRO YELOIXTLAHUACA. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. Nombre DENUE y referencia CLUES identifican San Pedro Yeloixtlahuaca; no se infieren servicios u operador desde la referencia institucional. Coinciden entidad, municipio, localidad San Pedro Yeloixtlahuaca, CP 74960, CALLE GUADALUPE VICTORIA; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE SECCION SEGUNDA; CLUES PUEBLO SAN PEDRO YELOIXTLAHUACAN; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3472990",
+      "name": "UNIDAD MEDICA RURAL — Soltepec",
+      "slug": "unidad-medica-rural-soltepec-3472990",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3472990"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 3472990, publicación 20-may-2026/captura 9-oct. Nombre literal UNIDAD MEDICA RURAL; agrupación independiente desambiguada con municipio DENUE Soltepec. CLUES PLIMS002715, fila 43486 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia SOLTEPEC. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. Unidad médica rural genérica en Soltepec; referencia CLUES titulada SOLTEPEC. Mantener agrupación independiente y domicilio DENUE. Coinciden entidad, municipio, localidad Soltepec, CP 75140, AVENIDA REFORMA; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE SECCION PRIMERA; CLUES PUEBLO SAN HIPÓLITO SOLTEPEC; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3278485",
+      "name": "UNIDAD MEDICA RURAL IMSS BIENESTAR TOCHIMILCO — Tochimilco",
+      "slug": "unidad-medica-rural-imss-bienestar-tochimilco-tochimilco-3278485",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no atribuir un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3278485"
+      ],
+      "identity_note": "Identidad física candidata investigada el 29-oct-2026 UTC bajo D-021/D-022. DENUE 3278485, publicación 20-may-2026/captura 9-oct. Nombre literal UNIDAD MEDICA RURAL IMSS BIENESTAR TOCHIMILCO; agrupación independiente desambiguada con municipio DENUE Tochimilco. CLUES PLIMS003292, fila 43544 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, nombre de referencia TOCHIMILCO. Se conservaron ambos nombres sin corregirlos o elegir una institución actual. Unidad médica rural de Tochimilco en ambas referencias de localidad/domicilio. La diferencia entre texto IMSS BIENESTAR y código histórico IMS queda documentada sin atribuir continuidad u operador. Coinciden entidad, municipio, localidad Tochimilco, CP 74330, CALLE LIBERTAD; DENUE declara exterior vacío/letra SN y CLUES SIN NÚMERO. No se completó un exterior desconocido ni interiores, vacíos en ambas fuentes. Asentamiento DENUE BARRIO XALOCHICA; CLUES PUEBLO TOCHIMILCO; no homologados. Una sola pareja en la clave completa de dirección investigada, sin binding previo ni sede en la zona de coordenadas revisada. Los textos institucionales se preservan como nombres históricos: no se asigna operador actual, red jurídica, sucesión o continuidad IMSS/IMSS-Bienestar/SSA. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no nueva fuente de ingesta ni prueba de operación actual, acceso o servicios. Identidad, domicilio, coordenadas y clase DENUE conservados. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    }
+  ]
+}

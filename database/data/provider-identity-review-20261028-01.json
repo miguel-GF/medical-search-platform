@@ -1,0 +1,176 @@
+{
+  "review_id": "pruevia:provider-identity-review:20261028:01",
+  "research_date": "2026-10-28",
+  "reviewed_by": "Codex; revisión individual de once centros, direcciones explícitas sin número y referencias CLUES completas",
+  "authorization": "D-021/D-022: identidades físicas candidatas investigadas; sin operador o cobertura comercial inferidos.",
+  "source_key": "denue_puebla_bulk",
+  "source_run_id": "f406e330-28ad-47de-9bf4-77debaa55cff",
+  "scope": "Once centros de salud independientes de Puebla con SN explícito y corroboración CLUES. Preservar nombre y dirección DENUE; no asignar red institucional o servicios.",
+  "providers": [
+    {
+      "provider_key": "denue_independent_clinic_3265925",
+      "name": "CENTRO DE SALUD CON 1 NUCLEO BASICO — Acajete",
+      "slug": "centro-de-salud-con-1-nucleo-basico-acajete-3265925",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621112"
+      ],
+      "denue_record_ids": [
+        "3265925"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 3265925, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD CON 1 NUCLEO BASICO; agrupación independiente desambiguada con municipio DENUE Acajete. CLUES PLIMB000013, fila 42108 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad Santa María Nenetzintla, CP 75116, AVENIDA INSURGENTES SUR. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE LOCALIDAD SANTA MARIA NENETZINTLA; CLUES PUEBLO SANTA MARÍA NENETZINTLA; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3516988",
+      "name": "CENTRO DE SALUD 1 NUCLEO BASICO SAN JUAN TEJUPA — Atzitzihuacán",
+      "slug": "centro-de-salud-1-nucleo-basico-san-juan-tejupa-atzitzihuacan-3516988",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3516988"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 3516988, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD 1 NUCLEO BASICO SAN JUAN TEJUPA; agrupación independiente desambiguada con municipio DENUE Atzitzihuacán. CLUES PLIMB000346, fila 42141 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad San Juan Tejupa, CP 74507, CALLE MELCHOR OCAMPO. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE PUEBLO SAN JUAN TEJUPA; CLUES PUEBLO SAN JUAN TEJUPA; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3499228",
+      "name": "CENTRO DE SALUD UN NUCLEO BASICO DEL MUNICIPIO DE CHIGMECATITLAN — Chigmecatitlán",
+      "slug": "centro-de-salud-un-nucleo-basico-del-municipio-de-chigmecatitlan-chigmecatitlan-3499228",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3499228"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 3499228, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD UN NUCLEO BASICO DEL MUNICIPIO DE CHIGMECATITLAN; agrupación independiente desambiguada con municipio DENUE Chigmecatitlán. CLUES PLIMB000800, fila 42187 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad Chigmecatitlán, CP 74670, AVENIDA GUADALUPE. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE LOCALIDAD CHIGMECATITLAN; CLUES PUEBLO CHIGMECATITLÁN; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3498825",
+      "name": "CENTRO DE SALUD CON UN NUCLEO BASICO Y CONSULTORIO DENTAL HUATLATLAUCA — Huatlatlauca",
+      "slug": "centro-de-salud-con-un-nucleo-basico-y-consultorio-dental-huatlatlauca-huatlatlauca-3498825",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3498825"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 3498825, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD CON UN NUCLEO BASICO Y CONSULTORIO DENTAL HUATLATLAUCA; agrupación independiente desambiguada con municipio DENUE Huatlatlauca. CLUES PLIMB001022, fila 42209 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad Huatlatlauca, CP 75380, CALLE REFORMA. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE BARRIO SAN FRANCISCO; CLUES PUEBLO HUATLATLAUCA; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_9703718",
+      "name": "CENTRO DE SALUD XALTEPEC HUAUCHINANGO — Huauchinango",
+      "slug": "centro-de-salud-xaltepec-huauchinango-huauchinango-9703718",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "9703718"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 9703718, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD XALTEPEC HUAUCHINANGO; agrupación independiente desambiguada con municipio DENUE Huauchinango. CLUES PLIMB001116, fila 42218 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad Xaltepec, CP 73160, CALLE AGUSTIN MELGAR. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE COLONIA CENTRO; CLUES PUEBLO XALTEPEC; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3533092",
+      "name": "CENTRO DE SALUD DOS NUCLEOS BASICOS SANTIAGO ALSESECA — Tecamachalco",
+      "slug": "centro-de-salud-dos-nucleos-basicos-santiago-alseseca-tecamachalco-3533092",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621112"
+      ],
+      "denue_record_ids": [
+        "3533092"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 3533092, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD DOS NUCLEOS BASICOS SANTIAGO ALSESECA; agrupación independiente desambiguada con municipio DENUE Tecamachalco. CLUES PLIMB002463, fila 42353 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad Santiago Alseseca, CP 75485, CALLE 2 PONIENTE. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE BARRIO GUADALUPE; CLUES PUEBLO SANTIAGO ALSESECA; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3495639",
+      "name": "CENTRO DE SALUD URBANO — Zacapoaxtla",
+      "slug": "centro-de-salud-urbano-zacapoaxtla-3495639",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3495639"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 3495639, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD URBANO; agrupación independiente desambiguada con municipio DENUE Zacapoaxtla. CLUES PLIMB003373, fila 42444 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad Las Lomas, CP 73681, CALLE VENUSTIANO CARRANZA. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE BARRIO LAS LOMAS; CLUES BARRIO LAS LOMAS; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3295701",
+      "name": "CENTRO DE SALUD NUCLEO BASICO 2 — Zacatlán",
+      "slug": "centro-de-salud-nucleo-basico-2-zacatlan-3295701",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3295701"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 3295701, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD NUCLEO BASICO 2; agrupación independiente desambiguada con municipio DENUE Zacatlán. CLUES PLIMB003460, fila 42453 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad Jicolapa, CP 73315, CALLE MOCTEZUMA. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE LOCALIDAD JICOLAPA; CLUES BARRIO JICOLAPA; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_8120033",
+      "name": "CENTRO DE SALUD RURAL DISPERSO — San Martín Texmelucan",
+      "slug": "centro-de-salud-rural-disperso-san-martin-texmelucan-8120033",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "8120033"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 8120033, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD RURAL DISPERSO; agrupación independiente desambiguada con municipio DENUE San Martín Texmelucan. CLUES PLIMB004196, fila 42526 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad San Francisco Tepeyecac, CP 74129, CALLE IZTACCIHUATL. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE LOCALIDAD SAN FRANCISCO TEPEYECAC; CLUES PUEBLO SAN FRANCISCO TEPEYAC; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3487868",
+      "name": "CENTRO DE SALUD SAN FRANCISCO SSA — Xiutetelco",
+      "slug": "centro-de-salud-san-francisco-ssa-xiutetelco-3487868",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621116"
+      ],
+      "denue_record_ids": [
+        "3487868"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 3487868, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD SAN FRANCISCO SSA; agrupación independiente desambiguada con municipio DENUE Xiutetelco. CLUES PLIMB006214, fila 42728 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad San Francisco, CP 73970, CALLE MIGUEL HIDALGO. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE LOCALIDAD SAN FRANCISCO; CLUES LOCALIDAD SAN FRANCISCO; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    },
+    {
+      "provider_key": "denue_independent_clinic_3307150",
+      "name": "CENTRO DE SALUD CON DOS NUCLEOS BASICOS CON DENTAL — Acatzingo",
+      "slug": "centro-de-salud-con-dos-nucleos-basicos-con-dental-acatzingo-3307150",
+      "website_url": null,
+      "website_uncertainty": "No se acreditó sitio propio de la unidad; no usar un directorio como web institucional.",
+      "identity_evidence_url": "https://gobi.salud.gob.mx/historico_clues/ESTABLECIMIENTO_SALUD_202608.xlsx?v=1.1",
+      "identity_activity_codes": [
+        "621112"
+      ],
+      "denue_record_ids": [
+        "3307150"
+      ],
+      "identity_note": "Identidad física candidata investigada el 28-oct-2026 bajo D-021/D-022. DENUE 3307150, publicación 20-may-2026/captura 9-oct. Nombre literal CENTRO DE SALUD CON DOS NUCLEOS BASICOS CON DENTAL; agrupación independiente desambiguada con municipio DENUE Acatzingo. CLUES PLIMB006943, fila 42801 de agosto 2026, XLSX SHA256 5a1cfbe7062b41d9e51249aa4b5fc8a1e623e935882e97fb5f0aac797165c95b, corrobora centro de salud de la misma entidad, municipio y localidad San Sebastián Villanueva, CP 75150, CALLE JALISCO. DENUE declara exterior vacío con letra SN y CLUES declara SIN NÚMERO: ambos expresan ausencia de número; se preservan los campos originales DENUE, sin completar un exterior. Interiores vacíos en ambas fuentes. Asentamiento DENUE COLONIA SAN JUAN MACUILA; CLUES PUEBLO SAN SEBASTIÁN VILLANUEVA; no homologados. Una sola pareja en la clave completa de dirección investigada; no existe binding DENUE ni sede registrada en el entorno revisado de coordenadas. El nombre CLUES referido a la localidad corrobora el centro; no se asigna operador actual o red legal IMSS, IMSS-Bienestar o SSA desde su institución o desde el nombre histórico. Agrupación verification_pending y sede pending. CLUES es corroboración histórica, no fuente nueva de ingesta ni prueba de operación actual, acceso o continuidad. Sólo identidad/domicilio/coordenadas DENUE. Website NULL sin sitio propio acreditado. Sin estudios, ofertas, precios, horarios o disponibilidad nuevos."
+    }
+  ]
+}

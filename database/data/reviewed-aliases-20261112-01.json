@@ -1,0 +1,44 @@
+{
+  "review_id": "pruevia:evidence-review:20261112:01",
+  "research_date": "2026-11-12",
+  "scope": "Orden literal GLUCOSA CAPILAR de ocho sucursales de Salud Digna. Conservar su nombre; no inferir tipo de tira, t?cnica, glucosa venosa/plasm?tica ni momento de toma.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "75ccf675fbf09f965f62aa3d7671287d8df99db7166988a5a1d098535e90f60c",
+  "research_snapshot_sha256": "6757a77d0648e499cc947f565f80bea4ba339784d78ce8f89bc755516997cf3f",
+  "definition_sha256": "8e3aee76bf1e68f4470c7989c354a5041076db447470495bdd4aff97d74064a1",
+  "new_concepts": [
+    {
+      "item_id": "9e699114-754b-572f-83b2-c8514290954a",
+      "canonical_name": "Glucosa capilar",
+      "component": "Glucose",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "La ficha vigente de Salud Digna registra el t?tulo propio GLUCOSA CAPILAR en ocho sucursales y lo clasifica como LABORATORIO. El nombre literal conserva la distinci?n frente a glucosa sin tipo de muestra o glucosa plasm?tica. No inferir m?todo, dispositivo, momento de toma, requisito de ayuno ni equivalencia con mediciones venosas. La taxonom?a vigente no tiene una matriz capilar espec?fica, por eso no se asigna sangre como esp?cimen estructurado. No crear oferta, precio o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "El t?tulo identifica condici?n capilar, pero no hay c?digo de esp?cimen capilar en el modelo actual. El tipo de muestra/material exactos, dispositivo, t?cnica y momento no est?n especificados."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "glucosa capilar",
+      "item_id": "9e699114-754b-572f-83b2-c8514290954a",
+      "canonical_name": "Glucosa capilar",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "La ficha vigente de Salud Digna registra el t?tulo propio GLUCOSA CAPILAR en ocho sucursales y lo clasifica como LABORATORIO. El nombre literal conserva la distinci?n frente a glucosa sin tipo de muestra o glucosa plasm?tica. No inferir m?todo, dispositivo, momento de toma, requisito de ayuno ni equivalencia con mediciones venosas. La taxonom?a vigente no tiene una matriz capilar espec?fica, por eso no se asigna sangre como esp?cimen estructurado. No crear oferta, precio o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "GLUCOSA CAPILAR"
+      }
+    }
+  ]
+}

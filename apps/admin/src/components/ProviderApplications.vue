@@ -5,8 +5,21 @@ import { formatDate } from '../api';
 const props = defineProps<{ api: AdminApi }>();
 const documentUrl=ref('');
 const changes=ref<Record<string,any>[]>([]);
+const priceProposals=ref<Record<string,any>[]>([]);
+function formatProposalPrice(item:Record<string,any>) { try { return new Intl.NumberFormat('es-MX',{style:'currency',currency:item.currency}).format(item.amount_minor/100); } catch { return `${item.amount_minor/100} ${item.currency}`; } }
+const priceTypeLabels:Record<string,string>={regular:'Regular',online:'En línea',promo:'Promoción',member:'Membresía',cash:'Efectivo',from:'Desde',insurance:'Seguro',other:'Otra'};
+const channelLabels:Record<string,string>={any:'Cualquier canal',web:'En línea',in_person:'En sucursal',app:'Aplicación',phone:'Teléfono',whatsapp:'WhatsApp',partner:'Socio'};
 async function loadChanges() { try { const value=await props.api.providerChanges();if(alive)changes.value=value; } catch { error.value='No se pudieron cargar las correcciones.'; } }
 async function reviewChange(item:Record<string,any>,decision:string) { if(!item.review_reason?.trim())return; try {await props.api.reviewProviderChange(item.request_id,decision,item.review_reason);await loadChanges();}catch{error.value='No se pudo guardar la decisión.';} }
+async function loadPriceProposals() { try { const value=await props.api.providerPriceProposals();if(alive)priceProposals.value=value; } catch { error.value='No se pudieron cargar las propuestas de precios.'; } }
+async function reviewPriceProposal(item:Record<string,any>,decision:'approved'|'rejected') {
+  if(item.review_reason?.trim().length<5)return;
+  if(decision==='approved'&&!window.confirm('El precio aprobado reemplazará la tarifa vigente para ese alcance y se mostrará a pacientes. ¿Continuar?'))return;
+  busy.value=true;
+  try { await props.api.reviewProviderPriceProposal(item.id,decision,item.review_reason.trim());await loadPriceProposals(); }
+  catch { error.value='No se pudo registrar la decisión sobre el precio.'; }
+  finally { busy.value=false; }
+}
 async function documentAction(id:string,decision?:string) {
   error.value='';documentUrl.value='';
   try {
@@ -49,6 +62,7 @@ onMounted(()=>load()); onUnmounted(()=>{alive=false;generation++;});
 <template>
   <main class="panel claims-panel">
     <h2>Solicitudes de proveedores</h2><p>Comprueba quién representa el negocio y el alcance que solicita.</p>
+    <details><summary @click="loadPriceProposals">Propuestas de precios pendientes</summary><article v-for="item in priceProposals" :key="item.id"><h3>{{ item.provider_name }} · {{ item.provider_location_name || 'Toda la marca' }}</h3><p><strong>{{ item.service_name }}</strong> · {{ priceTypeLabels[item.price_type] || 'Tarifa' }} · {{ channelLabels[item.channel] || 'Canal' }}</p><p>Vigente hoy: {{ item.current_amount_minor==null?'Sin tarifa vigente':formatProposalPrice({amount_minor:item.current_amount_minor,currency:item.current_currency}) }}<small v-if="item.current_last_seen_at"> · Último dato {{ formatDate(item.current_last_seen_at) }}</small></p><p>Propuesta: {{ formatProposalPrice(item) }} · {{ item.price_key }}</p><p>{{ item.reason }}</p><p>Condiciones: {{ JSON.stringify(item.conditions) }}</p><a v-if="item.source_url" :href="item.source_url" target="_blank" rel="noopener noreferrer">Abrir fuente proporcionada</a><label>Motivo de revisión<textarea v-model="item.review_reason" maxlength="2000" placeholder="Describe la comprobación realizada o el motivo del rechazo."></textarea></label><button :disabled="busy || (item.review_reason||'').trim().length<5" @click="reviewPriceProposal(item,'approved')">Aprobar y publicar nueva tarifa</button><button :disabled="busy || (item.review_reason||'').trim().length<5" @click="reviewPriceProposal(item,'rejected')">Rechazar propuesta</button></article><p v-if="!priceProposals.length">No hay propuestas pendientes.</p></details>
     <details><summary @click="loadChanges">Correcciones de perfiles propuestas</summary><article v-for="item in changes" :key="item.request_id"><h3>{{ item.provider_name }} · {{ item.provider_location_name }}</h3><dl><template v-for="(value,key) in item.changes" :key="key"><dt>{{ key }}</dt><dd>{{ value }}</dd></template></dl><label>Motivo<textarea v-model="item.review_reason" maxlength="2000"></textarea></label><button @click="reviewChange(item,'approved')">Aprobar corrección</button><button @click="reviewChange(item,'rejected')">Rechazar corrección</button></article></details>
     <form class="panel-tools" @submit.prevent="load(true)"><input v-model="q" aria-label="Buscar solicitudes" placeholder="Negocio, representante o empresa" maxlength="160"><button :disabled="busy">Buscar</button></form>
     <div class="claim-filters"><button v-for="[key,label] in [['','Todas'],['pending','Nuevas'],['under_review','En revisión'],['needs_information','Esperando respuesta'],['approved','Aprobadas'],['rejected','No aprobadas'],['cancelled','Canceladas'],['revoked','Revocadas']]" :key="key" :aria-pressed="status===key" @click="status=key;load(true)">{{ label }}</button></div>

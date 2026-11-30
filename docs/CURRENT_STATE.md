@@ -1,7 +1,109 @@
 # Estado y prioridades de Pruevia
 
-Tipo: punto de continuidad. Actualizado el 23-oct-2026 para operación y datos;
-el corte histórico de publicación de septiembre corresponde al árbol local, el
+**29-nov: corte productivo de cola y schedules.** Lectura de la misma base
+`pruevia-dev` usada por producción: 601 conceptos, 234 ofertas, 3,780 pendientes
+(3,778 no-match y 2 ambiguas), 946 cierres históricos y 3,770 filas de crawler.
+Los 707 grupos están en `review_required`; el preview exacto encontró cero
+elegibles y no escribió datos. El workflow SEMIN es diario, condicionado por un
+flag, y sus cinco últimas corridas programadas fueron `skipped`; la última
+corrida visible en la base era del 9-oct. La configuración versionada de API
+declara cron horario/mensual con flags apagados; el cron remoto de Cloudflare no
+se pudo verificar. [Conteos, schedules y límites](PRODUCTION_BACKLOG_AUDIT_20261129.md).
+
+**21-nov: operación del portal de proveedores ampliada y publicada.** Se
+incorporaron a `proveedores.pruevia.com.mx` la aceptación de invitaciones,
+consulta de sucursales autorizadas y solicitudes auditables de correcciones; API
+`ae11d63f-7d98-4150-804b-9f26334f358c`, portal
+`445a8f32-7790-4a50-9a59-d8ac0c812caa`. Compilación y análisis Dart,
+TypeScript y dry-runs pasaron. HTTP portal/API/intake 200, acceso anónimo 401,
+origen ajeno 403. Siguen cerrados registro general, documentos y correo saliente;
+no existe cuenta/membresía de prueba verificada. La propuesta de precios para
+ofertas existentes quedó preparada localmente con revisión Admin y procedencia,
+pero no se aplicó ni publicó: falta el token de acceso de Supabase para verificar
+orden/aplicar la migración. [Alcance, evidencia y pendientes](PROVIDER_PORTAL_RELEASE_REVIEW_20261120.md).
+
+**21-nov: portal de proveedores publicado en dominio aislado para prueba.**
+Worker `pruevia-providers` versión `dcbd5f9d-e04d-464b-8ba3-1ed8fec1a608`; API
+`pruevia-api` versión `fa2964ac-6dca-41c8-bbae-7db3c1c5d4ac` permite CORS sólo
+desde `https://proveedores.pruevia.com.mx`. Portal, landing, PWA paciente y API
+responden 200; origen ajeno 403. Registro público y documentos siguen cerrados.
+No se creó cuenta ni membresía de prueba: TCP del pooler responde, pero falta
+la contraseña PostgreSQL y el token administrativo de Supabase para escribir en
+`identity` (`psql` devuelve `fe_sendauth: no password supplied`). El alias de
+privacidad del landing reenvía a un destino verificado; envío saliente de
+Cloudflare desactivado, SMTP de Supabase pendiente de verificar. El endpoint de
+prueba Android confirma **1/20 registradas**, **0 activas**. [Evidencia y siguiente
+paso](PROVIDER_PORTAL_RELEASE_REVIEW_20261120.md).
+
+**13-nov: portal de proveedores aún sin publicar.** El usuario pidió un dominio
+separado, sin enlaces desde landing o PWA paciente. En producción el dominio
+`proveedores` no resuelve, CORS devuelve403, el registro está apagado y faltan
+configuración legal y de correo; no se modificó producción. El Admin sigue siendo
+privado e independiente. [Comprobaciones y requisitos](PROVIDER_PORTAL_PRODUCTION_READINESS_20261113.md).
+
+**11-nov,21:01 Puebla: tres serologías combinadas ya buscables.** Anticuerpos
+anti-HTLV I/II, Brucella IgG/IgM y Borrelia burgdorferi IgG/IgM: 3 conceptos y
+24 filas aplicadas con transacción de reversión y ledger `applied_verified`.
+Los títulos completos se resuelven en la API real; pares parciales por un solo
+isotipo permanecen ambiguos y `HTLV PCR` no se confunde con anticuerpos. Sin
+ofertas o precios creados. **601 conceptos, 3,618 filas resueltas, 3,770
+pendientes**, 946 no-match terminales, 234 ofertas, 230 marcas, 316 sedes y 117
+migraciones. [HTLV](CATALOG_REVIEW_HTLV_20261112.md),
+[Brucella](CATALOG_REVIEW_BRUCELLA_20261112.md),
+[Borrelia](CATALOG_REVIEW_BORRELIA_20261112.md).
+
+**11-nov,20:55 Puebla: biotinidasa disponible por nombre en producción.**
+Salud Digna: 8 filas nominales aplicadas sin atribuir matriz; búsqueda pública
+HTTP 200, una identidad resuelta y cero ofertas. **598 conceptos activos, 3,594
+resueltas, 3,794 pendientes**, 946 no-match terminales, 234 ofertas, 230 marcas,
+316 sedes y 117 migraciones. La pausa del 21-oct se levantó sólo para esta
+revisión aislada por nueva instrucción; no hay worker continuo. [Recibo y límites](CATALOG_REVIEW_BIOTINIDASE_20261112.md).
+
+**11-nov,20:47 Puebla: brecha pública por palabra de muestra verificada.** El
+Worker devuelve cero opciones para `orina` y `sangre`, aunque el modelo tiene
+53/2 servicios con esas muestras explícitas. `biometria`, `hematica`, ECG y dos
+nombres de estudio abreviados sí devuelven opciones; la selección API responde
+`user_confirmed`. Se necesita explorar estudios por muestra sin autoelegir uno.
+[Respuestas reales y propuesta](CATALOG_SEARCH_PUBLIC_PROBES_20261112.md).
+
+**11-nov,20:43 Puebla: tres órdenes literales más disponibles.** Glucosa
+capilar, BAAR en orina (1 muestra) y frotis de sangre periférica: 3 conceptos /24
+filas incorporadas; **597 conceptos,3,586 resueltas,3,802 pendientes**. Los tres
+títulos completos dieron HTTP200 en el Worker; BAAR/frotis abreviados mostraron
+la opción y su selección explícita respondió `user_confirmed`. Sin nuevas ofertas,
+precios, fuentes, funciones, permisos o migraciones. [BAAR](CATALOG_REVIEW_BAAR_URINE_20261112.md),
+[frotis](CATALOG_REVIEW_PERIPHERAL_BLOOD_SMEAR_20261112.md),
+[glucosa](CATALOG_REVIEW_GLUCOSA_CAPILAR_20261112.md).
+El paquete D-006 de imagen sigue sin aprobación ni ejecución; su addendum registra
+que la línea base y los conteos originales ya quedaron obsoletos.
+
+**11-nov,20:30 Puebla: sangre oculta en heces retenida por diferencia de alcance.** Salud
+Digna deja ocho filas con título y dieta, pero no declara blanco ni método;
+SEMIN ya posee el mismo alias limitado a hemoglobina humana cualitativa. No se
+extendió ni duplicó el concepto. [Motivo y fuentes](CATALOG_HOLD_OCCULT_BLOOD_20261112.md).
+
+**11-nov,20:24 Puebla: glucosa capilar aplicada y verificada.** Una identidad
+nominal Salud Digna/8 filas; se conserva “capilar” sin asignar blood/serum/plasma
+porque falta un código capilar. Catorce consultas del resolver SQL (7 en rollback,
+7 posterior) pasaron; “glucosa” conserva su concepto genérico, calificadores no
+seleccionan el nuevo concepto. **595 conceptos,3,570 resueltos,3,818 pendientes,
+234 ofertas,117 migraciones,230 marcas,316 sedes.** Sin cambios de funciones,
+permisos, fuentes, ofertas o precios; HTTP Worker no observado.
+[Detalle y recibo](CATALOG_REVIEW_GLUCOSA_CAPILAR_20261112.md).
+
+**11-nov,20:11 Puebla: nueve órdenes nominales aplicadas y corte fresco.**
+Salud Digna: cortisol salival, siete factores de coagulación individuales y
+fibrinógeno; 9 conceptos/72 filas verificadas, sin ofertas ni cambios de
+funciones/permisos/fuentes/cola. Controles SQL: 161 positivos/negativos y
+585 conceptos previos conservados; no se probó HTTP Worker. Exportación actual
+de sólo lectura: **594 conceptos activos, 3,826 pendientes/714 grupos**; baseline
+lógico y cola estables. [Evidencia y límites](NOMINAL_LAB_REVIEW_20261108.md).
+El paquete de imagen de 138 órdenes sigue sin publicar y requiere aprobación
+específica D-006.
+
+Tipo: punto de continuidad. Catálogo reanudado el 28-oct-2026; publicaciones
+contrastadas en los cortes del 23-oct. El corte histórico de publicación de
+septiembre corresponde al árbol local, el
 ledger Supabase y los Workers de producción. El proyecto enlazado se llama
 `pruevia-dev`, pero también es la base inicial de producción: las migraciones
 aplicadas allí afectan el catálogo público. Landing, PWA, API y Admin privado se
@@ -20,6 +122,230 @@ base inicial de producción. Una escritura o migración allí afecta datos que
 podría consultar el sitio público; el nombre DEV no ofrece aislamiento.
 
 ## Cómo leer el estado
+
+**8-nov,16:45UTC: fuente SD ampliada a13sedes y diferencia de precio localizada.**
+Tres capturas terminadas:10,551registros válidos/10,538filas de catálogo,
+sin publicación. Las13sedes ya existían, no se suman al contador316.
+Comparador productivo de234ofertas/691ámbitos:15comparables con estas capturas,
+14importes iguales y Mastografía Municipio Libre285→250MXN en fuente;
+676sin unión de fuente, sin concluir precio incorrecto. Política comercial y
+precios productivos intactos. [Evidencia y límites](SALUD_DIGNA_REFRESH_20261108.md).
+
+**8-nov,16:37–16:40UTC: fronteras locales y fuentes renovadas.**
+690elecciones/552recetas diagnósticas comprobadas; tres cambios de evidencia
+congelada rechazados por SQL, protocolos inmutables y138identidades suspendidas
+con966decisiones conservadas. Reversión de28tablas y servidor detenido; cadena
+HTTP/OCR real y recuperación de funciones/Worker aún no observadas. Mismo
+candidato sometido a aprobación, sin activación. [Alcance y límites](proposals/20261108-imaging-import/BOUNDARY_OBSERVATION.md).
+Captura de ocho sucursales SD:6,932registros válidos,966/966contextos de la
+propuesta coincidentes con fuente actual. Municipio Libre: dos títulos nuevos,
+dos preparaciones cambiadas y ANCA con C/P explícitos; bloque separado, sin
+ingerir. Directorio oficial16entradas/13sedes canónicas existentes; tres
+candidatos sin ficha física no incorporados. [Evidencia y siguiente acción](SALUD_DIGNA_REFRESH_20261108.md).
+
+**8-nov,16:24–16:26UTC: 138 órdenes/966 registros observados localmente.**
+El importador real creó las966decisiones previstas sobre una copia de28tablas;
+filas previas, fuentes y ofertas conservadas y ROLLBACK con28huellas iguales.
+414consultas del buscador comprobadas tras importar. Observación separada del
+núcleo:276positivas con ID correcto,276negativas sin resolver,585/585nombres
+previos conservados y dos controles legacy sin confirmación indebida. Incluye
+ocho grupos de muñeca; la fuente contiene Ñ correcta, no datos dañados.
+Servidores locales detenidos. La cadena pública y recuperación completa aún
+requieren evaluación. Lectura posterior de producción:585conceptos,
+3,490favorables/3,898pendientes,230agrupaciones/316sedes y234ofertas; cero cierres
+nuevos en producción. Usuario pidió publicar; alcance clínico D-006 concreto
+preparado para aprobación en [revisión de publicación](proposals/20261108-imaging-import/RELEASE_REVIEW.md).
+
+**8-nov,15:37UTC: núcleo de imagen observado en PostgreSQL17.6 aislado.**
+Catálogo actual de16tablas y siete funciones reales. Las130órdenes propuestas
+seleccionan su ID en260/260consultas literales;260consultas con INR/x2 añadidos
+quedan sin coincidencia. Una regresión legacy se detectó y corrigió localmente:
+585/585nombres anteriores conservados, sin confirmar AP/x2 añadidos al legacy.
+Rollback local con16huellas iguales, servidor detenido y contraseña retirada.
+No se ejecutaron importador ingest completo, RPC públicos, precios o JWT.
+**Cero cierres productivos; último corte3,898pendientes.**
+[Evidencia, candidato v5 y límites](proposals/20261108-imaging-import/LOCAL_OBSERVATION.md).
+
+**8-nov: guarda de imagen/selección/receta/OCR preparada, sin activar.**
+Captura real de121funciones; candidato de seis sustituciones y núcleo v6 intacto,
+contratos fuente inmutables y control de la consulta original en elección manual
+y tras corrección OCR. Tres diffs API aislados, TypeScript src termina0; SQL no
+ejecutado ni imports aplicados. Impacto identificado: una radiografía legacy con
+una oferta activa quedaría en aclaración;82imágenes con modalidad NULL/92ofertas
+son una brecha aparte, sin inferir su modalidad. Falta evaluación conjunta,
+recuperación y aprobación crítica D-006. **Siguen3,898pendientes.**
+[Candidato, hashes y límites](proposals/20261108-imaging-import/INTEGRATION.md).
+
+**8-nov: importador de imagen preparado localmente, sin activación.**
+Nuevo generador aislado conserva contexto completo y procedencia, anatomía,
+proyecciones/posición/costado/cantidad separados; reutiliza las guardas del
+importador de aliases. Seis contratos/130grupos/910registros preparados en SQL
+con ROLLBACK, no ejecutados. Otros91grupos/636registros de la categoría SD
+RAYOS X conservan sus calificadores pendientes. No habilitar con el piloto
+torácico anterior: faltan la guarda multirregión, evaluación y aprobación D-006.
+**Siguen3,898pendientes.** [Implementación, hashes, límites y siguiente acción](proposals/20261108-imaging-import/README.md).
+
+**8-nov,14:30–14:32UTC: inventario remoto completo y brecha principal.**
+3,898pendientes/723grupos y1,393términos consultados; cero coincidencias exactas
+por etiqueta y ámbito. Dos exportaciones completas con baseline estable; memoria
+completa interrumpida por HTTP544, sin reutilizar un snapshot vencido. Imagen
+concentra2,263registros/422grupos: se prepararon descriptores literales locales,
+sin importación o equivalencia aprobada. Esquema actual sin representación de
+proyecciones/protocolos; importador actual sólo laboratorio. Exportador directo
+por UUID nuevo permite separar evidencia de verificación histórica de memoria.
+**Cero cierres nuevos.** [Hallazgos, fuentes y siguiente acción](CATALOG_FULL_AUDIT_20261108.md).
+
+**8-nov-2026,14:24:15UTC: Supabase reactivado y lectura real verificada.**
+Solicitud única autorizada por el usuario; proyecto original `ACTIVE_HEALTHY`,
+consulta mínima y baseline completados. **230agrupaciones/316sedes/585conceptos/
+3,490favorables/3,898pendientes/234ofertas/117migraciones.** Sin migración,
+equivalencia u oferta nueva. Recibo `supabase-reactivation-20261108/verified.json`
+en artefactos; alcance en D-030. El bloqueo de consulta de14:16UTC quedó resuelto.
+
+**8-nov: inventario local completo recuperado.** Los723grupos/3,898registros
+del29-oct tienen contextos históricos del28-oct con conteos completos e ID
+representativo conservado en todos los grupos. La categoría de origen RAYOS X
+concentra1,546registros/221grupos, LABORATORIO1,495/188. Estos datos priorizan
+el trabajo de representación de imagen; no son equivalencias aprobadas ni
+contadores remotos actuales. [Cruce, evidencia y límites](CATALOG_FULL_AUDIT_20261108.md).
+El usuario autorizó reactivar el mismo proyecto: solicitud aceptada14:18:26UTC,
+`COMING_UP` y posteriormente `RESTORING`. Consultar D-030 y los recibos de
+`collectors/artifacts/supabase-reactivation-20261108/` para el resultado posterior.
+
+**8-nov-2026,14:16UTC: actualización del inventario interrumpida por entorno.**
+La API de administración responde HTTP400 incluso a `select 1`; la lectura del
+proyecto devuelve estado `INACTIVE`. No se ejecutaron escrituras ni cierres.
+El corte de3,898 pendientes/723grupos del29-oct sigue siendo histórico, no una
+consulta actual. Diagnóstico sin credenciales ni cuerpo de error guardado en
+`collectors/artifacts/catalog-full-audit-20261108/connection-diagnostic.json`.
+Se ordenaron localmente los723grupos por cantidad de registros y familias de
+denominación en `name-routing.json` del mismo directorio; esa clasificación sólo
+enruta investigación, no determina causa clínica ni aprueba equivalencias.
+La actualización completa de memoria/contextos sigue pendiente. Siguiente acción:
+investigar la inactividad y continuar el análisis con evidencia local; no repetir
+aplicaciones anteriores ni declarar automatización completa.
+
+**Secreciones y órdenes genitales,29-oct13:57:35UTC /07:57 Puebla:** cuarenta y
+ocho registros SD identificados: cuatro matrices de secreción explícitas y dos
+órdenes vaginal/vulvar nominales sin muestra completada. 282/282 consultas y
+579nombres anteriores conservados; reversión, un envío y lectura independiente.
+Memoria de48contextos conserva32matrices y16incertidumbres sin herencia.
+**585conceptos /3,490favorables /3,898pendientes /230agrupaciones /316sedes /
+234ofertas /117migraciones.** Inventario completo13:59:38UTC: **723grupos**.
+[Evidencia, referencias y límites](SECRETION_CULTURES_20261029.md).
+
+**Cultivos de líquidos,29-oct13:39:47UTC /07:39 Puebla:** cuarenta registros SD
+identificados en cinco matrices distintas, con método explícito y calificador
+P.LUMBAR conservado. Cinco referencias de muestra añadidas como datos, sin
+léxico, funciones, permisos o esquema nuevos. 226/226 consultas y574nombres
+anteriores observados con reversión; un envío y lectura independiente.
+Memoria de este lote conserva40contextos exactos con matriz propia.
+**579conceptos /3,442favorables /3,946pendientes /230agrupaciones /316sedes /
+234ofertas /117migraciones.** Inventario completo13:42:35UTC: **729grupos**.
+[Evidencia, contrato de referencias y límites](FLUID_CULTURES_20261029.md).
+
+**Cultivos nominales,29-oct13:20:28UTC /07:20 Puebla:** dieciséis registros SD
+identificados como órdenes de cultivo anal/de abscesos, conservando método y
+material/atmósfera desconocidos; no se eligió un protocolo más específico.
+85/85 consultas y572nombres anteriores observados con reversión; un envío y
+lectura independiente. Memoria de este lote conserva16contextos exactos.
+**574conceptos /3,402favorables /3,986pendientes /230agrupaciones /316sedes /
+234ofertas /117migraciones.** Inventario completo13:23:12UTC: **734grupos**.
+[Evidencia y pendientes KOH, profundidad y semen](CULTURE_ORDERS_20261029.md).
+
+**Cultivo aerobio y método reutilizable,29-oct13:08:26UTC /07:08 Puebla:** ocho
+registros SD resueltos, muestra sangre y método explícitos. Preparador, renderer,
+ledger y memoria local conservan `reviewed_method`; 40/40 consultas y571nombres
+anteriores observados con reversión. Un envío y lectura independiente; memoria
+de esta revisión conserva método en8/8contextos históricos exactos. **572conceptos /
+3,386favorables /4,002pendientes /230agrupaciones /316sedes /234ofertas /117migraciones.**
+Sin funciones o léxico global nuevos, despliegue, ofertas o reinicio de cola.
+Inventario completo a las13:10:21UTC: **736grupos /4,002pendientes**.
+[Evidencia y alcance del soporte reutilizable](REVIEWED_METHOD_IMPORT_20261029.md).
+
+**BAAR esputo, 29-oct 12:55:43UTC / 06:55 Puebla:** dieciséis registros SD
+resueltos en dos identidades separadas de dos/tres muestras, con método y esputo
+explícitos. Código de referencia `sputum` añadido sin léxico o funciones globales
+nuevos. 67/67 controles y 569 nombres anteriores conservados; reversión, un envío
+y verificación independiente a las12:56:01UTC. **571 conceptos / 3,378 favorables /
+4,010 pendientes / 230 agrupaciones / 316 sedes / 234 ofertas / 117 migraciones.**
+Una muestra sigue retenida; preparación original separada de la identidad.
+[Evidencia, soporte local y límites](BAAR_SPUTUM_20261029.md).
+Inventario completo posterior,12:57:46UTC: **737 grupos / 4,010 pendientes**,
+cuatro páginas y agregado estable antes/después. Memoria no reconstruida;
+recibos en `collectors/artifacts/catalog-after-sputum-20261029/`.
+
+**Identidad47, 29-oct 12:49:34UTC / 06:49 Puebla:** Hospital Los Pilares
+incorporado como agrupación independiente en verificación y sede pendiente.
+Dirección DENUE corroborada; diferencia de nombre CLUES y subtítulo de fuente
+profesional conservados, sin operador actual ni ofertas inferidos. Reversión,
+un envío definitivo y observador independiente. **230 agrupaciones / 316 sedes /
+569 conceptos / 3,362 favorables / 4,026 pendientes / 234 ofertas / 117 migraciones.**
+[Evidencia y límites](PUEBLA_IDENTITY_47_20261029.md).
+
+**BAAR, 29-oct 12:40:21 UTC / 06:40 Puebla:** ocho registros SD de tres muestras
+de orina por microscopía resueltos, con método y discrepancia de preparación
+conservados. 42/42 controles y 568 nombres anteriores observados con reversión;
+un envío definitivo y verificación independiente completada a las12:42:22UTC.
+**569 conceptos / 3,362 favorables / 4,026 pendientes / 229 agrupaciones /
+315 sedes / 234 ofertas / 117 migraciones.** Alias exclusivo de proveedor;
+sin cambio de motor, léxico global o cola/STOP. Una muestra sigue retenida.
+[Evidencia, corrección del verificador y límites](BAAR_METHOD_SUPPORT_20261029.md).
+Inventario completo de grupos reconsultado a las12:44:06UTC: **739 grupos /
+4,026 pendientes**, paginación completa y estado agregado estable antes/después.
+No se reconstruyó memoria ni se reinició la cola. Recibos:
+`collectors/artifacts/catalog-next-20261029/`.
+
+**Identidad46, 29-oct 04:25:01 UTC / 28-oct 22:25 Puebla:** once centros y unidades
+rurales incorporados como agrupaciones independientes en verificación y sedes
+pendientes. Dirección explícita sin número, localidad y nombres investigados
+individualmente; diferencias SSA/IMB/IMS conservadas sin asignar operador actual.
+Tres sedes office y ocho clinic según DENUE. ROLLBACK recuperado, un commit y
+verificación independiente; anteriores identidades, catálogo, ofertas y permisos
+intactos. **229 agrupaciones / 315 sedes / 568 conceptos / 4,034 pendientes /
+234 ofertas.** [Evidencia y límites](PUEBLA_IDENTITIES_46_20261029.md).
+
+**Métodos, 29-oct 04:21 UTC:** lectura actual confirma sólo electromiografía en
+los métodos/léxico aprobados. BAAR requiere conservar microscopía también en
+las guardas de resolución; ampliar sólo el importador no demuestra la solución.
+No se activaron reglas ni se cerraron los 16 registros retenidos.
+[Dependencia y siguiente implementación](BAAR_METHOD_SUPPORT_20261029.md).
+La definición aislada de tres muestras se aplicó después, según el corte de
+12:40UTC anterior. No inferir técnica para una muestra. Prioridad clínica
+siguiente: seleccionar otro grupo pendiente por frecuencia y evidencia propia.
+El agente delegado terminó por límite de uso; no hay investigación delegada
+ejecutándose en segundo plano. Continúa el agente principal.
+Hospital Los Pilares fue incorporado después bajo identidad47; web institucional
+sin acreditar y sin ofertas nuevas. [Investigación previa](PUEBLA_PRIVATE_DISCOVERY_20261029.md).
+
+**Catálogo reanudado, 28-oct 13:55:29 UTC:** tres revisiones ordinarias aplicadas
+una vez cada una: cultivo de Vibrio cholerae en heces y coproparasitoscópicos
+de una, dos y tres muestras, con aliases exclusivos de su proveedor. Once RAW
+cerrados; 568 conceptos / 3,354 favorables / 4,034 pendientes y 234 ofertas.
+Observación con reversión por lote: 24 o 30 consultas públicas SQL y del núcleo;
+recuperación comprobada antes de cada envío. Verificación independiente del
+ledger, candidatos exactos nuevos y conservación de RAW, candidatos ajenos,
+funciones y permisos. Cantidades SEMIN separadas, sin intervalo de colección inferido.
+STOP/cola global conservados; continúa investigación de grupos independientes.
+[Corte, evidencia y siguientes casos](CATALOG_RESUME_20261028.md).
+
+**Identidad45, 28-oct 14:02:45 UTC:** once centros de salud incorporados como
+agrupaciones independientes en verificación y sedes pendientes. DENUE y CLUES
+corroboran localidad y dirección explícita sin número; interiores y asentamientos
+conservados, sin asignar operador actual. Tres sedes tipo office y ocho clinic
+según DENUE. Observación con reversión, un commit y lectura independiente;
+anteriores marcas/sedes, datos clínicos y permisos íntegros. **218 agrupaciones /
+304 sedes / 568 conceptos / 4,034 pendientes / 234 ofertas.** Una identidad retenida
+por parejas competidoras. [Evidencia y límites](PUEBLA_IDENTITIES_45_20261028.md).
+
+**Preparación local, 28-oct:** preparador y renderer rechazan claves clínicas que
+antes podían perderse al generar una fixture; no se habilitaron nuevas muestras
+o métodos ni se modificó el motor remoto.
+[Guarda y límites](CLINICAL_IMPORT_GUARDS_20261028.md).
+La herramienta nueva de indicaciones Chopo conserva SKU/laboratorio y recibos,
+pero detiene el AJAX actual por `Disallow: /*?`; se corrigió la comprobación
+incompleta de comodines. Cero cierres por esa captura.
+[Observación real y restricción](CHOPO_ENRICHED_EVIDENCE_20261028.md).
 
 **Direcciones de sucursal,23-oct22:53local/24-oct04:53UTC:** API y Patient publicados.
 Dirección comercial existente añadida por ID a búsquedas y soluciones, mostrada

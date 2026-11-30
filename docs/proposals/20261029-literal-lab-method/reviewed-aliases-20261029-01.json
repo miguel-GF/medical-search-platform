@@ -1,0 +1,46 @@
+{
+  "review_id": "pruevia:evidence-review:20261029:01",
+  "research_date": "2026-10-29",
+  "scope": "Una identidad propia SD de BAAR por microscopía en tres muestras de orina, con método conservado; sin cambios globales ni transferencia a una muestra.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "2b6e3456c5beea49ef4cfe471fba50f807e9fd65822d697d850b4d4de80d9fc7",
+  "research_snapshot_sha256": "485f6395f8b7998a78a296ea12c295617230677fadaddc97b1534ec2fd7e9e0b",
+  "definition_sha256": "ed3b5cff1915fbc5bcafc7a2d063be89dd8312226bc0fd9295d65f270ec40098",
+  "new_concepts": [
+    {
+      "item_id": "d16c0e65-5e3c-5acf-b5a1-bdcb2909c8c6",
+      "canonical_name": "Búsqueda microscópica de bacilos ácido-alcohol resistentes en 3 muestras de orina",
+      "component": "Acid-fast bacilli microscopy, 3 urine specimens",
+      "specimen_code": "urine",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna declara BAAR EN ORINA (MICROSCOPIA) 3 MUESTRAS. Identidad de orden: búsqueda microscópica de bacilos ácido-alcohol resistentes en tres muestras de orina; muestra y cantidad explícitas, técnica Microscopía conservada en una extensión de datos auditada para esta identidad nueva. No se modifica el léxico ni funciones globales. BAAR no demuestra especie M. tuberculosis; no inferir tinción, fluorescencia, escala, resultado, duración o días de recolección. No equivale a PCR, cultivo, otra muestra o cantidad. La preparación genérica recomienda otras cantidades (3–5 para esputo y 7–10 para orina); se conserva literalmente como discrepancia de fuente, sin convertirla en cantidad de la orden ni instrucciones médicas de Pruevia. La técnica no se transfiere al producto separado BAAR de una muestra. Sin ofertas, precios, disponibilidad o mapping LOINC nuevos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "baar en orina microscopia 3 muestras",
+      "item_id": "d16c0e65-5e3c-5acf-b5a1-bdcb2909c8c6",
+      "canonical_name": "Búsqueda microscópica de bacilos ácido-alcohol resistentes en 3 muestras de orina",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio Salud Digna declara BAAR EN ORINA (MICROSCOPIA) 3 MUESTRAS. Identidad de orden: búsqueda microscópica de bacilos ácido-alcohol resistentes en tres muestras de orina; muestra y cantidad explícitas, técnica Microscopía conservada en una extensión de datos auditada para esta identidad nueva. No se modifica el léxico ni funciones globales. BAAR no demuestra especie M. tuberculosis; no inferir tinción, fluorescencia, escala, resultado, duración o días de recolección. No equivale a PCR, cultivo, otra muestra o cantidad. La preparación genérica recomienda otras cantidades (3–5 para esputo y 7–10 para orina); se conserva literalmente como discrepancia de fuente, sin convertirla en cantidad de la orden ni instrucciones médicas de Pruevia. La técnica no se transfiere al producto separado BAAR de una muestra. Sin ofertas, precios, disponibilidad o mapping LOINC nuevos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "BAAR EN ORINA (MICROSCOPIA) 3 MUESTRAS"
+      },
+      "source_attributes": {
+        "specimen_code": "urine"
+      }
+    }
+  ]
+}

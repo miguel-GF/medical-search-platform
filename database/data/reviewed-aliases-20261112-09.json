@@ -1,0 +1,44 @@
+{
+  "review_id": "pruevia:evidence-review:20261112:09",
+  "research_date": "2026-11-12",
+  "scope": "ANTICUERPOS ANTI BORRELIA BURGDORFERI IGG E IGM, ocho registros de laboratorio de Salud Digna Puebla. Conservar organismo e isotipos juntos; la preparación fuente indica ayuno de cuatro horas, sin declarar matriz, método o algoritmo/reflejo.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "61a06a3e7b8912a12a1412c882d4aa62df3462773bfebeb340a42bc1c1001111",
+  "research_snapshot_sha256": "c3694b88a52cdca5e1f0969b3f51c464ce3fc6feb6315d3c82f449c7a5220c87",
+  "definition_sha256": "8cd61b22b2ee8dc297c4543b00788e4b8462170781bdbbdeae99f3d5e453f4fb",
+  "new_concepts": [
+    {
+      "item_id": "5e43cfae-6e06-50a1-b799-200d63d382dd",
+      "canonical_name": "Anticuerpos anti-Borrelia burgdorferi IgG e IgM",
+      "component": "Borrelia burgdorferi IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título del proveedor identifica anticuerpos contra Borrelia burgdorferi de ambos isotipos IgG e IgM en un mismo pedido. Se preservan juntos; no se infiere prueba de cribado, confirmación, reflejo, inmunoblot, técnica, matriz o interpretación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma, sangre, tubo ni preparación distinta del ayuno explícito."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "anticuerpos anti borrelia burgdorferi igg e igm",
+      "item_id": "5e43cfae-6e06-50a1-b799-200d63d382dd",
+      "canonical_name": "Anticuerpos anti-Borrelia burgdorferi IgG e IgM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título del proveedor identifica anticuerpos contra Borrelia burgdorferi de ambos isotipos IgG e IgM en un mismo pedido. Se preservan juntos; no se infiere prueba de cribado, confirmación, reflejo, inmunoblot, técnica, matriz o interpretación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI BORRELIA BURGDORFERI IGG E IGM"
+      }
+    }
+  ]
+}

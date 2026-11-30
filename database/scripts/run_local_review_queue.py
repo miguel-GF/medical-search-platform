@@ -24,7 +24,7 @@ from dotenv import dotenv_values
 
 from publish_denue_bulk_linked import management_token
 from render_ingest_artifact import q
-from reviewed_alias_batch import expected_rows, render, reviewed_targets
+from reviewed_alias_batch import expected_rows, render, reviewed_targets, reviewed_method_evidence, reviewed_specimen_references, REVIEWED_LITERAL_SPECIMENS
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -162,6 +162,13 @@ def ledger(client: httpx.Client, ref: str, review: dict) -> str:
         ) else ""
         if any(c["specimen_code"] == "nasal_mucus" for c in review["new_concepts"]):
             extra_system_case += " when 'nasal_mucus' then 'Nasal mucus'"
+        if any(c["specimen_code"] == "sputum" for c in review["new_concepts"]):
+            extra_system_case += " when 'sputum' then 'Sputum'"
+        if any(c["specimen_code"] == "blood" for c in review["new_concepts"]):
+            extra_system_case += " when 'blood' then 'Blood'"
+        for code, (_, system, _) in REVIEWED_LITERAL_SPECIMENS.items():
+            if any(c['specimen_code'] == code for c in review['new_concepts']):
+                extra_system_case += ' when ' + q(code) + ' then ' + q(system)
         concepts = ",".join("(" + ",".join([q(c["item_id"]) + "::uuid", q(c["component"]),
                                             q(c["specimen_code"]), q(c.get("time_aspect")),
                                             q(c["evidence_url"]), q(c["reason"])]) + ")"
@@ -190,8 +197,52 @@ def ledger(client: httpx.Client, ref: str, review: dict) -> str:
     attribute_guard = ""
     if any(target.get("source_attributes") for alias in review["aliases"] for target in reviewed_targets(alias)):
         attribute_guard = "and nd.metadata->'reviewed_source_attributes'=t.source_attributes"
+    method_entries = []
+    for concept in review.get('new_concepts', []):
+        evidence = reviewed_method_evidence(review, concept)
+        if evidence is None:
+            continue
+        method = evidence['method']
+        aliases = [a for a in review['aliases'] if a['item_id'] == concept['item_id']]
+        method_entries.append('(' + ','.join([q(concept['item_id']) + '::uuid', q(method['code']),
+            q(method['name']), q(method['text']), q(json.dumps(evidence, ensure_ascii=False)) + '::jsonb',
+            str(1 + len(aliases)), str(sum(t['expected_rows'] for a in aliases for t in reviewed_targets(a)))]) + ')')
+    method_fields = ''
+    if method_entries:
+        method_fields = f"""'valid_methods',(select count(*) from (values {','.join(method_entries)})
+          m(item_id,code,name,method_text,evidence,expected_audits,expected_decisions)
+          where exists(select 1 from health.lab_service_definitions d where d.service_id=m.item_id and d.method=m.method_text)
+          and (select count(*) from health.service_methods s where s.service_id=m.item_id)=1
+          and exists(select 1 from health.service_methods s where s.service_id=m.item_id and s.method_code=m.code
+            and s.method_name=m.name and s.normalized_method_name=core.normalized_text(m.name) and s.is_primary and s.status='approved')
+          and (select count(*) from audit.events e where e.request_id={review_id}
+            and ((e.action='catalog.concept_evidence_review' and e.entity_id=m.item_id)
+              or (e.action='catalog.alias_evidence_review' and e.metadata->>'item_id'=m.item_id::text))
+            and e.metadata->'reviewed_method'=m.evidence)=m.expected_audits
+          and (select count(*) from ingest.normalization_decisions d where d.selected_item_id=m.item_id
+            and d.metadata->>'terminology_review_id'={review_id} and d.metadata->'reviewed_method'=m.evidence)=m.expected_decisions),"""
+    references = reviewed_specimen_references(review)
+    reference_fields = ''
+    if references:
+        values = []
+        for reference in references:
+            ids = {c['item_id'] for c in review['new_concepts'] if c['specimen_code'] == reference['code']}
+            decisions = sum(t['expected_rows'] for a in review['aliases'] if a['item_id'] in ids for t in reviewed_targets(a))
+            values.append('(' + ','.join([q(reference['id'])+'::uuid', q(reference['code']), q(reference['name']),
+                q(reference['normalized_name']), q(json.dumps(reference, ensure_ascii=False))+'::jsonb', str(len(ids)), str(decisions)]) + ')')
+        reference_fields = f"""'valid_specimen_references',(select count(*) from (values {','.join(values)})
+          r(id,code,name,normalized_name,evidence,expected_concepts,expected_decisions)
+          where exists(select 1 from health.specimen_types s where s.id=r.id and s.code=r.code and s.name=r.name
+            and s.normalized_name=r.normalized_name and s.status='active')
+          and (select count(*) from audit.events e where e.action='catalog.concept_evidence_review' and e.request_id={review_id}
+            and e.metadata->>'specimen_code'=r.code and e.metadata->'reviewed_specimen_reference'=r.evidence)=r.expected_concepts
+          and (select count(*) from ingest.normalization_decisions d join health.service_specimens s on s.service_id=d.selected_item_id
+            where s.specimen_type_id=r.id and d.metadata->>'terminology_review_id'={review_id}
+            and d.metadata->'reviewed_specimen_reference'=r.evidence)=r.expected_decisions),"""
     sql = f"""with expected(id,item_id,alias,provider_id,name,url,reason) as (values {','.join(expected)})
 select jsonb_build_object(
+ {method_fields}
+ {reference_fields}
  'alias_audits',(select count(*) from audit.events where request_id={review_id}
    and action='catalog.alias_evidence_review'),
  'concept_audits',(select count(*) from audit.events where request_id={review_id}
@@ -217,6 +268,10 @@ select jsonb_build_object(
     counts = {"alias_audits": len(review["aliases"]), "concept_audits": len(review.get("new_concepts", [])),
               "valid_concepts": len(review.get("new_concepts", [])),
               "decisions": expected_rows(review), "valid_aliases": len(review["aliases"])}
+    if method_entries:
+        counts['valid_methods'] = len(method_entries)
+    if references:
+        counts['valid_specimen_references'] = len(references)
     if data == counts:
         return "already_applied"
     if all(value == 0 for value in data.values()):

@@ -1,0 +1,45 @@
+{
+  "review_id": "pruevia:evidence-review:20261028:02",
+  "research_date": "2026-10-28",
+  "scope": "Una orden SEMIN5692 de coproparasitoscópico de muestra única; heces explícitas. Conservar una muestra, sin incorporar series de dos/tres ni SD de cantidad no especificada. No cambios de funciones compartidas ni ofertas.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "e47d05a7171eda2ab76d67e05de3fc85ad86e16aeb0984d5bb4bc78c8418cf02",
+  "research_snapshot_sha256": "1f57a10d69ca678ddc0d909143030056de77984b5b45fdee5d1f214543353500",
+  "definition_sha256": "7748b9f0d681b8b74eb8b10533c07b8ff0a7a95ea2646aa59be47ba37f1ac2cc",
+  "new_concepts": [
+    {
+      "item_id": "b4e164e7-bcd8-5bb9-ae13-4ede997eebfb",
+      "canonical_name": "Examen coproparasitoscópico de una muestra de heces",
+      "component": "Stool parasite examination, single specimen",
+      "specimen_code": "stool",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://semindigital.com/semin-api/api/v3/catalog/informacion-catalogo/5692",
+      "reason": "El producto propio5692 declara coproparasitoscópico de muestra única y Heces / Frasco de plastico. Se conserva una muestra en nombre y componente, sin convertir número de muestras en duración24H ni plazo de entrega. No importar concentración, tinción, microscopía específica, PCR, panel de antígenos, número de preparaciones, organismos incluidos, sensibilidad, resultado o LOINC. No equivale a coprocultivo, coprológico, investigación de un organismo aislado, panel molecular o serie de dos/tres muestras. Original de la fuente conservado. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "coproparasitoscopico de muestra unica",
+      "item_id": "b4e164e7-bcd8-5bb9-ae13-4ede997eebfb",
+      "canonical_name": "Examen coproparasitoscópico de una muestra de heces",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/semin-api/api/v3/catalog/informacion-catalogo/5692",
+      "reason": "El producto propio5692 declara coproparasitoscópico de muestra única y Heces / Frasco de plastico. Se conserva una muestra en nombre y componente, sin convertir número de muestras en duración24H ni plazo de entrega. No importar concentración, tinción, microscopía específica, PCR, panel de antígenos, número de preparaciones, organismos incluidos, sensibilidad, resultado o LOINC. No equivale a coprocultivo, coprológico, investigación de un organismo aislado, panel molecular o serie de dos/tres muestras. Original de la fuente conservado. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "sample_type"
+        ],
+        "value": "Heces / Frasco de plastico"
+      },
+      "source_attributes": {
+        "specimen_code": "stool"
+      }
+    }
+  ]
+}

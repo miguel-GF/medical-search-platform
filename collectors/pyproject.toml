@@ -19,6 +19,7 @@ dependencies = [
 pruevia-denue = "pruevia_collectors.cli:main"
 pruevia-denue-bulk = "pruevia_collectors.cli_denue_bulk:main"
 pruevia-chopo = "pruevia_collectors.cli_chopo:main"
+pruevia-chopo-evidence = "pruevia_collectors.cli_chopo_evidence:main"
 pruevia-ruiz = "pruevia_collectors.cli_ruiz:main"
 pruevia-salud-digna = "pruevia_collectors.cli_salud_digna:main"
 pruevia-salud-digna-locations = "pruevia_collectors.cli_salud_digna_locations:main"

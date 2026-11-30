@@ -1,0 +1,46 @@
+{
+  "review_id": "pruevia:evidence-review:20261028:01",
+  "research_date": "2026-10-28",
+  "scope": "Ocho órdenes Salud Digna de cultivo para Vibrio cholerae; heces explícitas en preparación propia. Conservar cultivo y organismo sin inferir serogrupo, toxigenicidad, antibiograma, PCR o disponibilidad. Sin cambios de funciones compartidas.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "cbbbf6e5ce4d5af9886c65d2454698f38e616dc01d3e156f2527fc34a1b5d629",
+  "research_snapshot_sha256": "2164ab5f371d88f2ce4e4f39c5eb8dc6dda6fc98cff4d4669937b3321e645446",
+  "definition_sha256": "2cf158212bd971a648d312795f219e15aa151cca62e7d4ace4cde1c229d041b8",
+  "new_concepts": [
+    {
+      "item_id": "fe6cca16-b821-5d81-8ed1-e682cf3cc0af",
+      "canonical_name": "Cultivo de Vibrio cholerae en heces",
+      "component": "Vibrio cholerae culture",
+      "specimen_code": "stool",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El producto propio declara CULTIVO PARA VIBRIO CHOLERAE y preparación RECOLECTAR UNA MUESTRA DE HECES EN RECIPIENTE ESTÉRIL. La captura oficial de hoy conserva título y preparación exactos. Se conserva procedimiento cultivo en nombre/componente y heces como muestra. No es coprocultivo genérico, prueba molecular/PCR, antígeno, anticuerpo, Vibrio parahaemolyticus ni serotipado O1/O139; no se infiere medio TCBS, toxigenicidad, antibiograma, sensibilidad, resultado, propiedad, escala, duración de colección o LOINC. CDC distingue cultivo de procedimientos moleculares sin transferir atributos adicionales al producto propio. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "cultivo para vibrio cholerae",
+      "item_id": "fe6cca16-b821-5d81-8ed1-e682cf3cc0af",
+      "canonical_name": "Cultivo de Vibrio cholerae en heces",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El producto propio declara CULTIVO PARA VIBRIO CHOLERAE y preparación RECOLECTAR UNA MUESTRA DE HECES EN RECIPIENTE ESTÉRIL. La captura oficial de hoy conserva título y preparación exactos. Se conserva procedimiento cultivo en nombre/componente y heces como muestra. No es coprocultivo genérico, prueba molecular/PCR, antígeno, anticuerpo, Vibrio parahaemolyticus ni serotipado O1/O139; no se infiere medio TCBS, toxigenicidad, antibiograma, sensibilidad, resultado, propiedad, escala, duración de colección o LOINC. CDC distingue cultivo de procedimientos moleculares sin transferir atributos adicionales al producto propio. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Preparacion"
+        ],
+        "value": "RECOLECTAR UNA MUESTRA DE HECES EN RECIPIENTE ESTÉRIL."
+      },
+      "source_attributes": {
+        "specimen_code": "stool"
+      }
+    }
+  ]
+}

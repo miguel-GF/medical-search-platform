@@ -7,8 +7,11 @@ const available = ref(false);
 const noticeVersion = ref(String(publication.testerNoticeVersion));
 const pilotEndsAt = ref('');
 const phase = ref('closed');
-const registeredCount = ref(0);
-const activeCount = ref(0);
+// Keep an unavailable count distinct from a real zero. Supabase can be briefly
+// unreachable while the project resumes; displaying the initial zero as a
+// confirmed count would falsely suggest that registrations were lost.
+const registeredCount = ref<number | null>(null);
+const activeCount = ref<number | null>(null);
 const targetCount = ref(20);
 const testDurationDays = ref(21);
 const testDay = ref<number | null>(null);
@@ -22,8 +25,8 @@ useSeoMeta({
 });
 if (publication.siteUrl) useHead({ link: [{ rel: 'canonical', href: `${publication.siteUrl}/prueba-android` }] });
 
-const progress = computed(() => Math.min(100, Math.round((registeredCount.value / Math.max(1, targetCount.value)) * 100)));
-const activeProgress = computed(() => Math.min(100, Math.round((activeCount.value / Math.max(1, targetCount.value)) * 100)));
+const progress = computed(() => Math.min(100, Math.round(((registeredCount.value ?? 0) / Math.max(1, targetCount.value)) * 100)));
+const activeProgress = computed(() => Math.min(100, Math.round(((activeCount.value ?? 0) / Math.max(1, targetCount.value)) * 100)));
 
 onMounted(async () => {
   if (!publication.apiUrl) return;
@@ -34,8 +37,12 @@ onMounted(async () => {
     available.value = publication.testerIntakeEnabled && data.enabled === true
       && data.notice_version === publication.testerNoticeVersion;
     phase.value = typeof data.phase === 'string' ? data.phase : 'closed';
-    registeredCount.value = Number.isInteger(data.registered_count) ? Number(data.registered_count) : 0;
-    activeCount.value = Number.isInteger(data.active_count) ? Number(data.active_count) : 0;
+    registeredCount.value = Number.isInteger(data.registered_count) && Number(data.registered_count) >= 0
+      ? Number(data.registered_count)
+      : null;
+    activeCount.value = Number.isInteger(data.active_count) && Number(data.active_count) >= 0
+      ? Number(data.active_count)
+      : null;
     targetCount.value = Number.isInteger(data.target_count) && Number(data.target_count) > 0 ? Number(data.target_count) : 20;
     testDurationDays.value = Number.isInteger(data.test_duration_days) ? Number(data.test_duration_days) : 21;
     testDay.value = Number.isInteger(data.test_day) ? Number(data.test_day) : null;
@@ -89,14 +96,17 @@ async function submit() {
         <p>Buscamos un grupo pequeño de personas de Puebla y municipios cercanos para detectar qué información realmente ayuda antes de publicar la aplicación.</p>
         <ul class="pilot-facts"><li>Aplicación gratuita y sin cuenta de paciente.</li><li>Participación exclusiva para personas de 18 años o más.</li><li>Piloto de aproximadamente 21 días mediante Google Play.</li><li>Área inicial: Puebla, ambas Cholulas, Cuautlancingo, Coronango y Amozoc.</li></ul>
         <section class="pilot-progress" aria-labelledby="pilot-progress-title">
-          <div class="progress-heading"><div><span class="eyebrow">COHORTE ACTUAL</span><h2 id="pilot-progress-title">{{ registeredCount }} de {{ targetCount }} personas</h2></div><strong>{{ progress }}%</strong></div>
-          <div class="progress-track" role="progressbar" :aria-valuenow="registeredCount" aria-valuemin="0" :aria-valuemax="targetCount"><span :style="{ width: `${progress}%` }" /></div>
-          <p v-if="phase === 'recruiting'">Reuniremos al grupo completo antes de enviar el enlace de Google Play.</p>
-          <p v-else-if="phase === 'cohort_ready'">Ya reunimos la cohorte. Estamos preparando una invitación simultánea para todos.</p>
-          <p v-else-if="phase === 'inviting'">Invitaciones liberadas: {{ activeCount }} de {{ targetCount }} testers ya activaron el acceso.</p>
-          <template v-else-if="phase === 'testing'"><p><strong>Día {{ testDay }} de {{ testDurationDays }}</strong> · prueba real en curso.</p><div class="progress-track active" role="progressbar" :aria-valuenow="activeCount" aria-valuemin="0" :aria-valuemax="targetCount"><span :style="{ width: `${activeProgress}%` }" /></div></template>
-          <p v-else-if="phase === 'completed'">La cohorte completó su periodo de prueba.</p>
-          <p v-else>La convocatoria todavía no está abierta.</p>
+          <div class="progress-heading"><div><span class="eyebrow">COHORTE ACTUAL</span><h2 id="pilot-progress-title">{{ registeredCount === null ? 'No disponible' : `${registeredCount} de ${targetCount} personas` }}</h2></div><strong v-if="registeredCount !== null">{{ progress }}%</strong></div>
+          <div v-if="registeredCount !== null" class="progress-track" role="progressbar" :aria-valuenow="registeredCount" aria-valuemin="0" :aria-valuemax="targetCount"><span :style="{ width: `${progress}%` }" /></div>
+          <template v-if="registeredCount === null"><p role="status">No pudimos consultar el total ahora. Inténtalo de nuevo en unos momentos.</p></template>
+          <template v-else>
+            <p v-if="phase === 'recruiting'">Reuniremos al grupo completo antes de enviar el enlace de Google Play.</p>
+            <p v-else-if="phase === 'cohort_ready'">Ya reunimos la cohorte. Estamos preparando una invitación simultánea para todos.</p>
+            <p v-else-if="phase === 'inviting'">{{ activeCount === null ? 'No pudimos consultar cuántas personas activaron el acceso.' : `Invitaciones liberadas: ${activeCount} de ${targetCount} testers ya activaron el acceso.` }}</p>
+            <template v-else-if="phase === 'testing'"><p><strong>Día {{ testDay }} de {{ testDurationDays }}</strong> · prueba real en curso.</p><div v-if="activeCount !== null" class="progress-track active" role="progressbar" :aria-valuenow="activeCount" aria-valuemin="0" :aria-valuemax="targetCount"><span :style="{ width: `${activeProgress}%` }" /></div><p v-else role="status">No pudimos consultar el total de testers activos.</p></template>
+            <p v-else-if="phase === 'completed'">La cohorte completó su periodo de prueba.</p>
+            <p v-else>La convocatoria todavía no está abierta.</p>
+          </template>
           <a v-if="publication.patientUrl" class="web-pilot-link" :href="publication.patientUrl">Mientras esperas, usa Pruevia desde la web <span aria-hidden="true">↗</span></a>
         </section>
         <p v-if="pilotEndsAt" class="privacy-summary">Convocatoria abierta hasta el {{ pilotEndsAt }}.</p>

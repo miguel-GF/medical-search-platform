@@ -1,0 +1,278 @@
+{
+  "review_id": "pruevia:evidence-review:20261108:07",
+  "research_date": "2026-11-08",
+  "scope": "Nueve órdenes nominales SD: cortisol salival, siete factores distintos y fibrinógeno; sin inferir método, actividad o matriz ausentes.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "b0e3db68597b4d246a1f0cd846715ea664182eff903e1538bb0a8e94edd2adc1",
+  "research_snapshot_sha256": "d5a3b8519760453b308c6f7bec0456d116856f09115224e0f170262ad30c0d74",
+  "definition_sha256": "0595cb20889807f1c55bf883878321dd9c9c52bfd532ecbf43584867fdbdafb4",
+  "new_concepts": [
+    {
+      "item_id": "b02414ad-b0f0-5cb3-8eac-2312c1e673ee",
+      "canonical_name": "Cortisol en saliva",
+      "component": "Cortisol",
+      "specimen_code": "saliva",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio identifica cortisol y saliva. No declara hora, serie, método, fracción libre o cortisona. No trasladar esos atributos desde Labcorp/Mayo. La preparación propia queda íntegra como evidencia; no se convierte en indicación médica. Se reevalúa tras cambiar el motor el23-oct: el intento19-oct perdía AM/PM/x2/LCMSMS. Rechazar la incorporación si esas condiciones se descartan todavía. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "1c73549c-c1ef-5aa6-a3dc-4a9fb9a96967",
+      "canonical_name": "Factor II de coagulación",
+      "component": "Coagulation factor II",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "Matriz, duración y modalidad analítica no declaradas por esta ficha. No inferir actividad, antígeno, genética, plasma, citrato ni escala. Identidad nominal del componente, no equivalencia entre métodos ni resultados."
+    },
+    {
+      "item_id": "2e92020a-5d98-5e21-8e33-9b7bb697fc48",
+      "canonical_name": "Factor V de coagulación",
+      "component": "Coagulation factor V",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "Matriz, duración y modalidad analítica no declaradas por esta ficha. No inferir actividad, antígeno, genética, plasma, citrato ni escala. Identidad nominal del componente, no equivalencia entre métodos ni resultados."
+    },
+    {
+      "item_id": "61c7d864-a8b6-5724-aa60-d3f99be4390b",
+      "canonical_name": "Factor VII de coagulación",
+      "component": "Coagulation factor VII",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "Matriz, duración y modalidad analítica no declaradas por esta ficha. No inferir actividad, antígeno, genética, plasma, citrato ni escala. Identidad nominal del componente, no equivalencia entre métodos ni resultados."
+    },
+    {
+      "item_id": "43404487-6310-5fa3-a923-d1855a1cbba4",
+      "canonical_name": "Factor IX de coagulación",
+      "component": "Coagulation factor IX",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "Matriz, duración y modalidad analítica no declaradas por esta ficha. No inferir actividad, antígeno, genética, plasma, citrato ni escala. Identidad nominal del componente, no equivalencia entre métodos ni resultados."
+    },
+    {
+      "item_id": "f16005af-ea14-5079-8c27-2b9e037a9de4",
+      "canonical_name": "Factor X de coagulación",
+      "component": "Coagulation factor X",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "Matriz, duración y modalidad analítica no declaradas por esta ficha. No inferir actividad, antígeno, genética, plasma, citrato ni escala. Identidad nominal del componente, no equivalencia entre métodos ni resultados."
+    },
+    {
+      "item_id": "8cede4b1-03b3-50db-8955-2db3e5367d6a",
+      "canonical_name": "Factor XI de coagulación",
+      "component": "Coagulation factor XI",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "Matriz, duración y modalidad analítica no declaradas por esta ficha. No inferir actividad, antígeno, genética, plasma, citrato ni escala. Identidad nominal del componente, no equivalencia entre métodos ni resultados."
+    },
+    {
+      "item_id": "68eb6ad8-5daa-5f36-9478-95718703e5f3",
+      "canonical_name": "Factor XII de coagulación",
+      "component": "Coagulation factor XII",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "Matriz, duración y modalidad analítica no declaradas por esta ficha. No inferir actividad, antígeno, genética, plasma, citrato ni escala. Identidad nominal del componente, no equivalencia entre métodos ni resultados."
+    },
+    {
+      "item_id": "9d47e936-0fc9-5ee8-ab3c-3923f2635e2d",
+      "canonical_name": "Fibrinógeno",
+      "component": "Fibrinogen",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "Matriz, duración y modalidad analítica no declaradas por esta ficha. No inferir actividad, antígeno, genética, plasma, citrato ni escala. Identidad nominal del componente, no equivalencia entre métodos ni resultados."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "cortisol en saliva",
+      "item_id": "b02414ad-b0f0-5cb3-8eac-2312c1e673ee",
+      "canonical_name": "Cortisol en saliva",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio identifica cortisol y saliva. No declara hora, serie, método, fracción libre o cortisona. No trasladar esos atributos desde Labcorp/Mayo. La preparación propia queda íntegra como evidencia; no se convierte en indicación médica. Se reevalúa tras cambiar el motor el23-oct: el intento19-oct perdía AM/PM/x2/LCMSMS. Rechazar la incorporación si esas condiciones se descartan todavía. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CORTISOL EN SALIVA"
+      },
+      "source_attributes": {
+        "specimen_code": "saliva"
+      }
+    },
+    {
+      "alias": "factor ii de coagulacion",
+      "item_id": "1c73549c-c1ef-5aa6-a3dc-4a9fb9a96967",
+      "canonical_name": "Factor II de coagulación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR II DE COAGULACION"
+      }
+    },
+    {
+      "alias": "factor v de coagulacion",
+      "item_id": "2e92020a-5d98-5e21-8e33-9b7bb697fc48",
+      "canonical_name": "Factor V de coagulación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR V DE COAGULACION"
+      }
+    },
+    {
+      "alias": "factor vii de coagulacion",
+      "item_id": "61c7d864-a8b6-5724-aa60-d3f99be4390b",
+      "canonical_name": "Factor VII de coagulación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR VII DE COAGULACION"
+      }
+    },
+    {
+      "alias": "factor ix de coagulacion",
+      "item_id": "43404487-6310-5fa3-a923-d1855a1cbba4",
+      "canonical_name": "Factor IX de coagulación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR IX DE COAGULACION"
+      }
+    },
+    {
+      "alias": "factor x de coagulacion",
+      "item_id": "f16005af-ea14-5079-8c27-2b9e037a9de4",
+      "canonical_name": "Factor X de coagulación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR X DE COAGULACION"
+      }
+    },
+    {
+      "alias": "factor xi de coagulacion",
+      "item_id": "8cede4b1-03b3-50db-8955-2db3e5367d6a",
+      "canonical_name": "Factor XI de coagulación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR XI DE COAGULACION"
+      }
+    },
+    {
+      "alias": "factor xii de coagulacion",
+      "item_id": "68eb6ad8-5daa-5f36-9478-95718703e5f3",
+      "canonical_name": "Factor XII de coagulación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR XII DE COAGULACION"
+      }
+    },
+    {
+      "alias": "fibrinogeno",
+      "item_id": "9d47e936-0fc9-5ee8-ab3c-3923f2635e2d",
+      "canonical_name": "Fibrinógeno",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-municipio-libre",
+      "reason": "El título propio completo identifica este componente nominal. Se conserva el numeral romano cuando existe: no intercambiar factores ni equiparar con factor VIII. No asignar actividad, antígeno, inhibidor, mutación, variante Leiden, técnica, muestra, unidades o LOINC desde fichas externas. El ayuno no identifica muestra. No equiparar el fibrinógeno nominal con una medición de actividad o antígeno. Sólo el rótulo literal identifica esta orden de proveedor; los requisitos adicionales deben conservarse sin confirmar la misma identidad. No crear oferta o disponibilidad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FIBRINOGENO"
+      }
+    }
+  ]
+}

@@ -12,6 +12,35 @@ void main() {
     expect(shouldOpenProviderPortal(uri, enabled: true), isTrue);
   });
 
+  test('provider host opens only in the dedicated enabled build', () {
+    final provider = Uri.parse('https://proveedores.pruevia.com.mx/');
+    final patient = Uri.parse('https://app.pruevia.com.mx/');
+    expect(
+      shouldOpenProviderPortal(
+        provider,
+        enabled: true,
+        host: 'proveedores.pruevia.com.mx',
+      ),
+      isTrue,
+    );
+    expect(
+      shouldOpenProviderPortal(
+        patient,
+        enabled: true,
+        host: 'proveedores.pruevia.com.mx',
+      ),
+      isFalse,
+    );
+    expect(
+      shouldOpenProviderPortal(
+        provider,
+        enabled: false,
+        host: 'proveedores.pruevia.com.mx',
+      ),
+      isFalse,
+    );
+  });
+
   test('privacy and support destinations reject unsafe build values', () {
     expect(
       privacyPolicyUri('https://pruevia.com.mx/privacidad'),

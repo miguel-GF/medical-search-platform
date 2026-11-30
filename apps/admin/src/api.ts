@@ -198,6 +198,8 @@ const MAX_ADMIN_RESPONSE_BYTES = 2 * 1024 * 1024;
 export interface AdminApi {
   providerChanges():Promise<Record<string,any>[]>;
   reviewProviderChange(id:string,decision:string,reason:string):Promise<unknown>;
+  providerPriceProposals():Promise<Record<string,any>[]>;
+  reviewProviderPriceProposal(id:string,decision:'approved'|'rejected',reason:string):Promise<unknown>;
   providerDocument(id:string, action:'access'|'review', data?:Record<string,unknown>):Promise<Record<string,any>>;
   providerApplications(path?: string, data?: Record<string, unknown>): Promise<Record<string, any>>;
   research(kind: 'feedback' | 'testers', status?: string): Promise<{ items: Record<string, any>[] }>;
@@ -314,6 +316,8 @@ export function createAdminApi(baseUrl: string, accessToken: () => Promise<strin
   return {
     providerChanges:()=>request<Record<string,any>[]>('/api/v1/admin/provider-change-requests?status=pending&limit=100'),
     reviewProviderChange:(id,decision,reason)=>request(`/api/v1/admin/provider-change-requests/${encodeURIComponent(id)}/review`,{method:'POST',body:JSON.stringify({decision,reason})}),
+    providerPriceProposals:()=>request<Record<string,any>[]>('/api/v1/admin/provider-price-proposals?status=pending&limit=200'),
+    reviewProviderPriceProposal:(id,decision,reason)=>request(`/api/v1/admin/provider-price-proposals/${encodeURIComponent(id)}/review`,{method:'POST',body:JSON.stringify({decision,reason})}),
     providerDocument: (id, action, data={}) => request<Record<string,any>>(`/api/v1/admin/provider-documents/${encodeURIComponent(id)}/${action}`,{method:'POST',body:JSON.stringify(data)}),
     providerApplications: (path = '', data) => request<Record<string, any>>(`/api/v1/admin/provider-applications${path}`, data ? { method: 'POST', body: JSON.stringify(data) } : undefined),
     research: (kind, status = '') => request<{ items: Record<string, any>[] }>(`/api/v1/admin/research?kind=${encodeURIComponent(kind)}&status=${encodeURIComponent(status)}&limit=200`),

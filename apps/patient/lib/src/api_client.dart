@@ -68,12 +68,13 @@ class PatientApiClient {
     String path, {
     String? token,
     JsonMap? data,
+    String? method,
   }) async {
     if (!path.startsWith('/api/v1/provider')) {
       throw ArgumentError('Invalid provider path');
     }
     final request = http.Request(
-      data == null ? 'GET' : 'POST',
+      method ?? (data == null ? 'GET' : 'POST'),
       Uri.parse('$baseUrl$path'),
     );
     if (token != null) request.headers['authorization'] = 'Bearer $token';

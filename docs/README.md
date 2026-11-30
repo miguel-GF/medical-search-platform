@@ -12,6 +12,35 @@ La conversación original no es lectura obligatoria para incorporarse.
 | [Guías de trabajo](WORK_GUIDE.md) | Procedimientos por tipo de cambio y traspaso. |
 | [Operación](OPERATIONS_GUIDE.md) | Directorios, comandos, comprobaciones y alcance de resultados. |
 | [Estado y prioridades](CURRENT_STATE.md) | Capacidades y pendientes con evidencia fechada. |
+| [Glucosa capilar,11-nov](CATALOG_REVIEW_GLUCOSA_CAPILAR_20261112.md) | Ocho registros resueltos conservando la distinción de muestra y sin inferir modalidad. |
+| [Búsquedas públicas,11-nov](CATALOG_SEARCH_PUBLIC_PROBES_20261112.md) | Worker real: opciones ambiguas seleccionables y consultas `orina`/`sangre` aún sin propuestas. |
+| [Biotinidasa aplicada,12-nov](CATALOG_REVIEW_BIOTINIDASE_20261112.md) | Ocho filas Salud Digna resueltas sin inferir muestra; el estudio aparece en la API y no tiene ofertas asociadas. |
+| [HTLV I/II aplicado,12-nov](CATALOG_REVIEW_HTLV_20261112.md) | Ocho filas; conserva anticuerpos contra ambos tipos, separado de PCR y sin inferir muestra. |
+| [Brucella IgG/IgM aplicada,12-nov](CATALOG_REVIEW_BRUCELLA_20261112.md) | Ocho filas; título combinado resuelto y búsquedas por un isotipo conservadas como ambiguas. |
+| [Borrelia burgdorferi IgG/IgM aplicada,12-nov](CATALOG_REVIEW_BORRELIA_20261112.md) | Ocho filas; título combinado resuelto y búsqueda por un isotipo conservada como ambigua. |
+| [Portal de proveedores, preparación 13-nov](PROVIDER_PORTAL_PRODUCTION_READINESS_20261113.md) | Dominio separado solicitado; verificación productiva de DNS, CORS y puertas legales; no se publicó ni abrió el alta. |
+| [Portal de proveedores, operación y revisión 21-nov](PROVIDER_PORTAL_RELEASE_REVIEW_20261120.md) | Operación publicada, propuesta local de precios aún sin migración remota, puertas de cuenta/correo. |
+| [Proveedor ficticio para pruebas](PROVIDER_TEST_FIXTURE.md) | SQL manual transaccional para crear una sucursal de prueba no publicable y vincular un usuario existente. |
+| [Sangre oculta en heces retenida,12-nov](CATALOG_HOLD_OCCULT_BLOOD_20261112.md) | Ocho filas Salud Digna; alias SEMIN conserva alcance cualitativo propio, sin homología automática. |
+| [BAAR en orina,11-nov](CATALOG_REVIEW_BAAR_URINE_20261112.md) | Ocho filas con orina/una muestra explícitas; búsqueda abreviada comprobada con selección. |
+| [Frotis periférico,11-nov](CATALOG_REVIEW_PERIPHERAL_BLOOD_SMEAR_20261112.md) | Ocho filas con sangre explícita; separado de biometría hemática y selección comprobada. |
+| [Revisión nominal de laboratorio,8-nov](NOMINAL_LAB_REVIEW_20261108.md) | Nueve órdenes/72 filas aplicadas y guardas revisadas; inventario histórico de 594 conceptos/3,826 pendientes. |
+| [Inventario completo,8-nov](CATALOG_FULL_AUDIT_20261108.md) | 723grupos con contextos históricos completos; prioridad de rayos X y límites de automatización. |
+| [Salud Digna: fuente vigente,8-nov](SALUD_DIGNA_REFRESH_20261108.md) | 13sedes/10,551registros capturados;966contextos de propuesta renovados; dos títulos nuevos, tres cambios y diferencia de precio retenida. |
+| [Importador de imagen,8-nov](proposals/20261108-imaging-import/README.md) | 138órdenes/966decisiones observadas con importador real local; [publicación y alcance D-006](proposals/20261108-imaging-import/RELEASE_REVIEW.md) pendientes. |
+| [Secreciones y órdenes genitales,29-oct](SECRETION_CULTURES_20261029.md) | Cuarenta y ocho registros, cuatro muestras explícitas y dos órdenes nominales; 282 controles y memoria sin herencia de muestra. |
+| [Cinco cultivos de líquidos,29-oct](FLUID_CULTURES_20261029.md) | Cuarenta registros con matrices separadas; 226 controles, referencias auditadas y límites de P.LUMBAR. |
+| [Órdenes de cultivo,29-oct](CULTURE_ORDERS_20261029.md) | Dieciséis registros identificados con incertidumbres conservadas; 85 controles y pendientes de KOH/profundidad/muestra. |
+| [Método reutilizable y cultivo aerobio,29-oct](REVIEWED_METHOD_IMPORT_20261029.md) | Ocho cierres, importador/ledger/memoria que conservan método explícito, 40 controles y límites de reutilización. |
+| [BAAR esputo,29-oct](BAAR_SPUTUM_20261029.md) | Dieciséis registros aplicados con microscopía y esputo explícitos; 67 controles y 569 nombres conservados. |
+| [Hospital Los Pilares, identidad47](PUEBLA_IDENTITY_47_20261029.md) | Una sede candidata incorporada; 316 sedes, sin operador o cobertura inferidos. |
+| [Once unidades, identidad46,29-oct UTC](PUEBLA_IDENTITIES_46_20261029.md) | Nombres y direcciones preservados; 315 sedes registradas, sin servicios u operador inferidos. |
+| [Microscopía BAAR,29-oct UTC](BAAR_METHOD_SUPPORT_20261029.md) | Ocho registros aplicados conservando método; 42 controles y 568 nombres, sin reglas globales nuevas. |
+| [Hospital Los Pilares, investigación29-oct UTC](PUEBLA_PRIVATE_DISCOVERY_20261029.md) | Candidato privado con referencias de ubicación; sin incorporación ni relación jurídica inferida. |
+| [Catálogo reanudado,28-oct](CATALOG_RESUME_20261028.md) | Investigación primaria, revisión de Vibrio aplicada y contadores con límites clínicos/comerciales. |
+| [Once centros, identidad45,28-oct](PUEBLA_IDENTITIES_45_20261028.md) | Direcciones explícitas sin número corroboradas, incorporación única y 304 sedes sin cobertura inferida. |
+| [Guardas del importador,28-oct](CLINICAL_IMPORT_GUARDS_20261028.md) | Rechazo local de atributos que el SQL no conserva; sin ampliar equivalencias ni motor remoto. |
+| [Evidencia adicional Chopo,28-oct](CHOPO_ENRICHED_EVIDENCE_20261028.md) | Captura acotada, corrección de comodines robots y AJAX actual bloqueado. |
 | [Direcciones por sucursal,23-oct](BRANCH_ADDRESSES_20261023.md) | API/PWA publicadas, lectura porID,13 direcciones contrastadas y presentación móvil comprobada. |
 | [Conteos internos y cuatroURLs,23-oct](AGGREGATE_USAGE_PUBLICATION_20261023.md) | Publicación coordinada, reporte privado, aviso, contador real y permisos; pendientes separados. |
 | [Actualización dePWA y capturas,23-oct](PWA_REFRESH_20261023.md) | Entrada por contenido publicada, cuatro botones al ancho móvil y Ajustes sin analítica desactivada; límite del teléfono no inspeccionado. |
@@ -111,6 +140,8 @@ La conversación original no es lectura obligatoria para incorporarse.
   del usuario antes de ejecutarse. Las tareas rutinarias conservan autonomía.
 
 ## Referencias y archivo
+
+| [Auditoría productiva de cola y schedules,29-nov](PRODUCTION_BACKLOG_AUDIT_20261129.md) | Conteos consultados, cron diario omitido y preview sin escrituras; base productiva compartida. |
 
 Estos documentos retienen detalle técnico o antecedentes. Sus fechas y secciones
 propuestas deben respetarse; no sustituyen el estado actual.

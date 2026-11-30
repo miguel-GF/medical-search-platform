@@ -1,0 +1,44 @@
+{
+  "review_id": "pruevia:evidence-review:20261112:06",
+  "research_date": "2026-11-12",
+  "scope": "BIOTINIDASA, ocho registros de laboratorio de Salud Digna Puebla. Mantener el nombre nominal y no atribuir muestra ni metodología que el proveedor no declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "144ad444fb2d03d3c2afe6afec78e46ec4d7dfe89faf93a5e4d9c439f0f10102",
+  "research_snapshot_sha256": "4545f1e8276ac9ce4b769073771bae4d468126693c5597b6f1f0a249a843ea3d",
+  "definition_sha256": "532b1f3b1d4131a8d159ad9a6b3208b6491b451840720d89d4ceb2cb6ed37244",
+  "new_concepts": [
+    {
+      "item_id": "33cea4c9-8dcd-5153-9116-eb030c526117",
+      "canonical_name": "Biotinidasa",
+      "component": "Biotinidase",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla-el-porvenir",
+      "reason": "La descripción literal del proveedor identifica el estudio como BIOTINIDASA. Se conserva el analito nominal; no se añaden actividad, método, indicación, matriz, unidades ni preparación porque el registro propio no los especifica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente de Salud Digna no declara matriz o muestra. No inferir suero, plasma, sangre seca, tubo ni preparación a partir de fichas externas."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "biotinidasa",
+      "item_id": "33cea4c9-8dcd-5153-9116-eb030c526117",
+      "canonical_name": "Biotinidasa",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla-el-porvenir",
+      "reason": "La descripción literal del proveedor identifica el estudio como BIOTINIDASA. Se conserva el analito nominal; no se añaden actividad, método, indicación, matriz, unidades ni preparación porque el registro propio no los especifica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "BIOTINIDASA"
+      }
+    }
+  ]
+}

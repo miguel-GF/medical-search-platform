@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "review_id": "pruevia:evidence-review:20261029:02",
+  "fixture_file": "reviewed-aliases-20261029-02.json",
+  "fixture_sha256": "2a425c1a13346ba72ce116f12fe37879c9ceccb8062ceb8d5da3002cd97081ea",
+  "raw_snapshot_sha256": "568c5ca371a9bd53f47d60e469ba1a421a784236717c48afcfdb5e17c4d8d062",
+  "source_pin": {
+    "path": "collectors/artifacts/salud-digna-refresh-20261028/salud-digna-puebla/e0870341-fec3-411f-b3db-a976b6cbd44c/raw_records.jsonl",
+    "sha256": "8cc9e49d1cbd67df9b1b821869f13a31d812d477ab7203b5b8bbb4f877577bef"
+  },
+  "entries": [
+    {
+      "count": 2,
+      "label": "baar en esputo microscopia 2 muestras",
+      "source_title": "BAAR EN ESPUTO -MICROSCOPIA- 2 MUESTRAS ",
+      "source_preparation": "No cepillarse los dientes antes de recolectar la muestra; solo enjuagar la boca con agua purificada (no de la llave). Obtenerse por la mañana, en ayunas. El paciente debe respirar profundamente, retener el aire unos segundos y luego expulsarlo con fuerza para obtener “flema” proveniente del pecho (no saliva); este procedimiento debe repetirse tres veces, recolectando el esputo directamente en un frasco transparente y de boca ancha, evitando derrames. La muestra debe ser mucopurulenta (espesa, de color amarillo o verdoso) y tener un volumen mínimo de 3 a 5 mL. Se recomienda entregar cada muestra al laboratorio el mismo día de la recolección. Se recomienda altamente solicitar BAAR de 3 muestras, recolectando una muestra por día durante tres días consecutivos, para aumentar la calidad del resultado.\r\n",
+      "normalization_run_ids": [
+        "37e89448-8ffd-5896-9db0-afebe96e4a8a",
+        "607d2d7b-281e-5426-adcf-f9c7a5beec20",
+        "70c300b7-641b-55ff-b079-12f1d7b416f4",
+        "af698be0-cc59-5f50-9a93-18fec0f80f5a",
+        "c65c5bc1-59e7-506b-a8ca-edb460587ae3",
+        "dc999a62-f034-5fa7-8b2a-cb20618c5d18",
+        "ea6c1d47-3731-59b1-8fb5-a9b715752c35",
+        "eba3678f-d8c5-5e22-a2e1-c66aad3a096a"
+      ],
+      "item_id": "d4aa7405-cf12-526d-9dde-554cd9f208b2"
+    },
+    {
+      "count": 3,
+      "label": "baar en esputo microscopia 3 muestras",
+      "source_title": "BAAR EN ESPUTO -MICROSCOPIA- 3 MUESTRAS",
+      "source_preparation": "No cepillarse los dientes antes de recolectar la muestra; solo enjuagar la boca con agua purificada (no de la llave). Obtenerse por la mañana, en ayunas. El paciente debe respirar profundamente, retener el aire unos segundos y luego expulsarlo con fuerza para obtener “flema” proveniente del pecho (no saliva); este procedimiento debe repetirse tres veces, recolectando el esputo directamente en un frasco transparente y de boca ancha, evitando derrames. La muestra debe ser mucopurulenta (espesa, de color amarillo o verdoso) y tener un volumen mínimo de 3 a 5 mL. Se recomienda entregar cada muestra al laboratorio el mismo día de la recolección. Se recomienda altamente solicitar BAAR de tres muestras, recolectando una muestra por día durante tres días consecutivos, para aumentar la calidad del resultado.\r\n",
+      "normalization_run_ids": [
+        "1b29bef5-7bc6-5ea6-aee9-dff488b852c9",
+        "331739d6-666a-5c6d-bf7e-4e3c7395df3f",
+        "3c886a9b-ed25-50f0-a471-3187b5dda88b",
+        "3d0e36c4-b6fc-5445-b128-610751e19b54",
+        "6c224419-451d-5343-b864-e36c3b394899",
+        "7cb9b5d9-8b31-58b4-90d0-4a234c5a6a34",
+        "8d74a7f9-d3f5-5851-8f77-95b9e8f69e72",
+        "952fad11-ac44-529f-8961-a5dcaaae6919"
+      ],
+      "item_id": "d0b90d40-95f7-5fb3-ad17-c386a6b41605"
+    }
+  ],
+  "specimen_code": "sputum",
+  "specimen_name": "Esputo",
+  "method_code": "microscopy_unspecified",
+  "method_name": "Microscopía",
+  "method_text": "Microscopy",
+  "function_changes": false,
+  "global_lexicon_changes": false
+}

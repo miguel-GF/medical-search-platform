@@ -30,6 +30,9 @@ const bool _providerPortalEnabled = bool.fromEnvironment(
   'PROVIDER_PORTAL_ENABLED',
   defaultValue: false,
 );
+const String _providerPortalHost = String.fromEnvironment(
+  'PROVIDER_PORTAL_HOST',
+);
 // Booking is a separate product capability; source URLs cannot enable it.
 const bool _patientBookingEnabled = bool.fromEnvironment(
   'PATIENT_BOOKING_ENABLED',
@@ -52,8 +55,18 @@ const String _supportEmail = String.fromEnvironment(
   defaultValue: '',
 );
 
-bool shouldOpenProviderPortal(Uri uri, {required bool enabled}) =>
-    enabled && uri.queryParameters['provider'] == '1';
+bool shouldOpenProviderPortal(
+  Uri uri, {
+  required bool enabled,
+  String host = '',
+}) {
+  if (!enabled) return false;
+  if (uri.queryParameters['provider'] == '1') return true;
+  final configuredHost = host.trim().toLowerCase();
+  return configuredHost.isNotEmpty &&
+      uri.scheme == 'https' &&
+      uri.host.toLowerCase() == configuredHost;
+}
 
 Uri? privacyPolicyUri(String value) {
   final configured = value.trim();
@@ -197,6 +210,7 @@ class _PatientAppState extends State<PatientApp> {
         shouldOpenProviderPortal(
           Uri.base,
           enabled: widget.providerPortalEnabled,
+          host: _providerPortalHost,
         )
         ? const ProviderPortal()
         : widget.preferences.onboardingComplete

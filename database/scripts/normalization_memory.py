@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'collectors/src'))
 from pruevia_collectors.normalization import normalize_text
 from publish_denue_bulk_linked import management_token
-from reviewed_alias_batch import reviewed_targets
+from reviewed_alias_batch import reviewed_targets, reviewed_method_evidence, reviewed_specimen_references
 from run_local_review_queue import ledger, query, save
 from render_ingest_artifact import q
 
@@ -128,6 +128,7 @@ def compile_memory(client: httpx.Client, ref: str, paths: list[Path]) -> dict:
                  row['selected_item_id'])].append(row)
     rules, aliases = [], []
     for path, sha, fixture in fixtures:
+        references = {r['code']: r for r in reviewed_specimen_references(fixture)}
         for alias in fixture['aliases']:
             base = {
                 'alias': alias['alias'], 'item_id': alias['item_id'],
@@ -138,6 +139,13 @@ def compile_memory(client: httpx.Client, ref: str, paths: list[Path]) -> dict:
                 'fixture': path.relative_to(ROOT).as_posix(),
                 'evidence_url': alias['evidence_url'], 'reason': alias['reason'],
             }
+            concept = next((c for c in fixture.get('new_concepts', []) if c['item_id'] == alias['item_id']), None)
+            if concept is not None:
+                method_evidence = reviewed_method_evidence(fixture, concept)
+                if method_evidence is not None:
+                    base['reviewed_method'] = method_evidence
+                if concept['specimen_code'] in references:
+                    base['reviewed_specimen_reference'] = references[concept['specimen_code']]
             aliases.append(base)
             for target in reviewed_targets(alias):
                 key = (fixture['review_id'], target['provider_brand_id'],
@@ -205,12 +213,17 @@ def plan(memory: dict, rows: list[dict]) -> dict:
                            if signature in rule['context_signatures']]
                 matched_ids = {rule['item_id'] for rule in matched}
                 matched_attributes = {digest(rule['source_attributes']) for rule in matched}
-                if len(matched_ids) == 1 and len(matched_attributes) == 1:
+                matched_methods = {digest(rule.get('reviewed_method')) for rule in matched}
+                if len(matched_ids) == 1 and len(matched_attributes) == 1 and len(matched_methods) == 1:
                     item.update(outcome='reusable_exact_context', planned_item_id=matched[0]['item_id'],
                                 review_ids=sorted({rule['review_id'] for rule in matched}),
                                 source_attributes=matched[0]['source_attributes'],
                                 next_action='preview_guarded_reuse_after_runtime_authorization')
-                elif len(matched_ids) > 1 or len(matched_attributes) > 1:
+                    if matched[0].get('reviewed_method') is not None:
+                        item['reviewed_method'] = matched[0]['reviewed_method']
+                    if matched[0].get('reviewed_specimen_reference') is not None:
+                        item['reviewed_specimen_reference'] = matched[0]['reviewed_specimen_reference']
+                elif len(matched_ids) > 1 or len(matched_attributes) > 1 or len(matched_methods) > 1:
                     item.update(outcome='ambiguous_context', next_action='research_disambiguation')
                 elif by_target[(provider, label)]:
                     item.update(outcome='source_context_changed', next_action='fetch_changed_definition')

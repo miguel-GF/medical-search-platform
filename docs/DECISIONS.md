@@ -137,6 +137,26 @@ aplicación única, aviso globalv4, cuatro Workers publicados. Access/MFA y perm
 de recursos conservados. No autoriza reabrir proveedores, capturas, crons, reservas
 o crecimiento pausado. [Resultado y recuperación](AGGREGATE_USAGE_PUBLICATION_20261023.md).
 
+## D-030: reactivar la base pausada — 8-nov-2026
+
+**Implementada y verificada.** Ante el estado `INACTIVE` del proyecto
+`ymtcmfgwuzdqtsbuvzqf`, el usuario autorizó expresamente reactivar Supabase en
+esta sesión. Se solicitó una vez `POST /v1/projects/{ref}/restore`, según la
+[referencia oficial](https://supabase.com/docs/reference/api/v1-restore-a-project).
+HTTP200 a las14:18:26UTC y estados posteriores `COMING_UP` y `RESTORING`.
+A las14:24:15UTC: `ACTIVE_HEALTHY`, consulta mínima y baseline real completados.
+Se conservan230agrupaciones,316sedes,585conceptos,3,490resueltos,3,898pendientes,
+234ofertas y117migraciones. `verified.json` conserva la lectura independiente.
+El endpoint SQL devolvió también HTTP201 válido; el observador inicial sólo
+reconocía200 y no acreditó éxito. La verificación final utiliza el cliente común
+que reconoce ambos códigos. La autorización cubre
+reanudar el mismo proyecto; no crear otro, cambiar plan, recuperar un punto
+histórico, aplicar migraciones ni abrir flujos cerrados. El estado `COMING_UP`
+no acredita disponibilidad: se requiere `ACTIVE_HEALTHY` y consulta real de datos.
+Recibos sin secretos en `collectors/artifacts/supabase-reactivation-20261108/`.
+La causa concreta de la pausa no fue entregada por la lectura del proyecto;
+la inactividad es compatible con lo observado, no está confirmada como causa.
+
 ## Cómo registrar o reemplazar una decisión
 
 Crear una entrada con ID estable, fecha, estado (`propuesta`, `aprobada`,

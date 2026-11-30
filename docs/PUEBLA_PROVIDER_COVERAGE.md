@@ -3,6 +3,32 @@
 > Informe de cobertura con snapshots fechados; sus cantidades y cadencias recomendadas no demuestran estado actual ni jobs activos.
 > Entrada: [índice vigente](README.md). Estado: [CURRENT_STATE](CURRENT_STATE.md).
 
+## Actualización — 29-oct-2026, 12:49:34 UTC / 06:49 Puebla
+
+**230 agrupaciones de proveedores / 316 sedes / 234 ofertas.** Hospital Los
+Pilares incorporado como identidad candidata independiente, dirección DENUE
+conservada y corroborada; diferencias CLUES y referencias profesionales retenidas.
+Sin operador actual, website institucional o cobertura de estudios inferidos.
+Reversión y envío único verificados. [Evidencia identidad47](PUEBLA_IDENTITY_47_20261029.md).
+
+## Actualización — 29-oct-2026, 04:25:01 UTC / 28-oct, 22:25 Puebla
+
+**229 agrupaciones de proveedores / 315 sedes / 234 ofertas.** Once centros y
+unidades rurales candidatos incorporados con nombres y direcciones DENUE
+preservados y corroboración CLUES individual. Sin operador actual asignado;
+clasificación pública office/clinic conservada, sin servicios inferidos.
+Un envío definitivo y verificación independiente, anteriores datos íntegros.
+[Identidad46 y límites](PUEBLA_IDENTITIES_46_20261029.md).
+
+## Actualización — 28-oct-2026, 14:02:45 UTC
+
+**218 agrupaciones de proveedores / 304 sedes / 234 ofertas.** Once centros de
+salud candidatos incorporados, con dirección explícita sin número corroborada
+por DENUE y CLUES; no se les asignó operador actual ni servicios. Tres sedes
+tipo office y ocho clinic según clase DENUE. Rollback, commit único y lectura
+independiente confirmados; anteriores identidades y datos clínicos íntegros.
+Sin ofertas nuevas. [Identidad45 y límites](PUEBLA_IDENTITIES_45_20261028.md).
+
 ## Actualización — 21-oct local /22-oct-2026, 04:02 UTC
 
 **205 marcas /291 ubicaciones /234 ofertas**. CMF ISSSTE San Martín Texmelucan

@@ -53,6 +53,55 @@ indisponible; ese artefacto no debe usarse para publicar ofertas.
 La base del servicio puede cambiarse con `--services-base-url` solo cuando el
 proveedor publique oficialmente otro endpoint.
 
+### Indicaciones adicionales de productos Chopo
+
+Algunas fichas cargan indicaciones y procedimientos después del HTML inicial.
+La herramienta separada conserva esa respuesta como evidencia pendiente de
+revisión, vinculada al producto original. No modifica el RAW anterior, el
+catálogo, la cola de revisión, precios ni disponibilidad.
+
+**Límite observado el 28-oct:** el `robots.txt` actual contiene `Disallow: /*?`.
+El comando conserva la ficha pública y detiene la llamada con parámetros de
+indicaciones. El chequeo adicional contempla comodines que `urllib.robotparser`
+no interpreta; una respuesta HTTP 200 anterior no elimina esta restricción. No
+usar una URL alternativa para eludirla.
+
+Desde la raíz del repositorio:
+
+```powershell
+$env:PYTHONPATH = "collectors/src"
+python -m pruevia_collectors.cli_chopo_evidence --contexts collectors/artifacts/productos-por-investigar.json
+```
+
+El JSON de entrada es una lista de hasta 20 objetos con exactamente estos campos:
+
+```json
+[
+  {
+    "normalization_run_id": "b260282d-a5a9-5511-acd6-9bee263e77ad",
+    "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+    "provider_sku": "18125",
+    "product_url": "https://www.chopo.com.mx/puebla/desmina-marcador-de-inmunohistoquimica"
+  }
+]
+```
+
+Los identificadores deben proceder de los contextos investigados. El comando
+no los verifica contra la base: son atribución de la captura y deben
+revalidarse antes de una decisión. SKU y laboratorio se contrastan con la
+configuración que declara la propia ficha; no se adivinan parámetros ni se
+ejecuta JavaScript. Se respeta robots, TLS, IP pública, tamaño y pausa entre
+peticiones; una respuesta distinta detiene el lote, sin reintentos automáticos.
+
+Cada ejecución crea una carpeta nueva en `collectors/artifacts/chopo-evidence/`:
+cuerpos originales, recibos con fecha/URL/SHA256, contextos congelados y resumen.
+Si falla, conserva lo recibido y `stopped_error`; revisar los recibos antes de
+un nuevo intento. Un campo «procedimiento temporalmente no disponible» no
+acredita por sí solo falta de disponibilidad comercial del estudio. La captura
+tampoco aprueba muestra, método o equivalencia clínica.
+
+### Otras fuentes y discovery
+
 El adapter de Laboratorios Ruiz recorre por defecto el catálogo acotado completo
 (hasta 10,000 ofertas entre todos los departamentos). `--per-department` sólo
 debe usarse para un piloto explícito; dejarlo omitido evita perder estudios que
