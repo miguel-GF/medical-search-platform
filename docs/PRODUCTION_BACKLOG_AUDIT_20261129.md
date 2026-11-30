@@ -84,3 +84,29 @@ pública prueba lo que el proveedor comunica, no por sí sola el permiso para
 copiar o publicar sus datos. Siguiente opción: obtener permiso escrito por
 fuente o identificar fuentes con licencia explícita; en paralelo, continuar la
 revisión clínica sin publicar filas sujetas a esa barrera.
+
+## Segundo corte de coincidencias
+
+Después del mensaje del operador del 29-nov para avanzar aunque falten esos
+permisos, se volvió a ejecutar el preview general de coincidencia exacta. Aun
+sin filtrar por política de fuente dio **0 elegibles de 3,780**; el preview de
+crawler también dio 0. Por lo tanto, cambiar sólo la política de fuente no
+liberaría filas.
+
+Se compararon los 707 grupos de crawler contra 1,425 nombres y aliases activos
+con una métrica léxica local para ordenar investigación. No aprueba equivalencias.
+Sólo cuatro grupos quedaron con similitud alta y candidato principal separado;
+los cuatro se retuvieron por diferencias clínicas explícitas:
+
+| Texto observado | Candidato léxico | Motivo para no asignarlo |
+| --- | --- | --- |
+| Ultrasonido renal y de vías urinarias | Ultrasonido vías urinarias | El texto añade renal; alcance anatómico puede ser distinto. |
+| Panorámica de columna total AP | Panorámica de columna AP | “Total” cambia la extensión anatómica. |
+| 17 alfa hidroxiprogesterona neonatal | 17 alfa-hidroxiprogesterona | “Neonatal” puede identificar población, muestra o protocolo distinto. |
+| Transaminasa glutámico oxalacética (SEMIN) | Aspartato aminotransferasa (AST/TGO) | La observación de SEMIN contiene una incongruencia de muestra orina; hace falta aclararla antes de mapear. |
+
+El resto no produjo un candidato léxico suficientemente aislado con ese umbral.
+No se crearon aliases ni decisiones; esto reduce el riesgo de falsos positivos,
+pero confirma que la cola requiere fichas canónicas nuevas o investigación
+específica, además del permiso de uso de fuente. La métrica léxica fue una
+herramienta de priorización y no una evaluación clínica.
