@@ -331,3 +331,112 @@ def test_cli_fixture_mode_writes_only_a_read_only_report(tmp_path, monkeypatch):
     payload = json.loads(report.read_text(encoding='utf-8'))
     assert payload['mode'] == 'read_only_suggestions'
     assert payload['outcomes'] == {'catalog_gap': 1}
+
+
+# Regression cases from the 30-nov candidate audit
+# (docs/NORMALIZATION_CANDIDATES_AUDIT_20261130.md): a candidate that adds a
+# fraction, analyte class, assay mode, method, contrast, laterality or protocol
+# the source label never states is not a plausible equivalence.
+
+def _rejection(label, *names, aliases=None):
+    terms = [_term(f'item-{index}', name) for index, name in enumerate(names)]
+    for index, name in enumerate(names):
+        for alias in (aliases or {}).get(name, []):
+            terms.append({**_term(f'item-{index}', name), 'term': alias, 'term_type': 'alias'})
+    entry = triage([_group(label)], terms)['groups'][0]
+    assert entry['suggestions'] == [], entry['suggestions']
+    return {item['name']: item for item in entry['rejected_candidates']}
+
+
+def test_candidate_fraction_not_stated_by_label_is_rejected():
+    rejected = _rejection('colesterol', 'Colesterol LDL', 'Colesterol HDL')
+    assert rejected['Colesterol LDL']['rejection_reason'] == 'candidate_adds_unstated_specificity'
+    assert rejected['Colesterol LDL']['specificity_added_by_candidate'] == ['fraction:ldl']
+    rejected = _rejection('testosterona', 'Testosterona total', 'Testosterona libre')
+    assert rejected['Testosterona libre']['specificity_added_by_candidate'] == ['fraction:free']
+    rejected = _rejection('bilirrubinas', 'Bilirrubina total',
+                          aliases={'Bilirrubina total': ['bilirrubinas total']})
+    assert rejected['Bilirrubina total']['rejection_reason'] == 'candidate_adds_unstated_specificity'
+
+
+def test_label_fraction_or_isoenzymes_lost_by_candidate_is_rejected():
+    rejected = _rejection('creatinin fosfoquinasa fraccion mb', 'Creatinin fosfoquinasa (CK/CPK)')
+    assert 'fraction:mb' in rejected['Creatinin fosfoquinasa (CK/CPK)']['specificity_not_preserved']
+    rejected = _rejection('isoenzimas de deshidrogenasa lactica', 'Deshidrogenasa láctica (LDH)')
+    assert 'fraction:isoenzymes' in rejected['Deshidrogenasa láctica (LDH)']['specificity_not_preserved']
+
+
+def test_ratio_component_is_not_dropped():
+    rejected = _rejection('proteinas totales y rel a g', 'Proteínas totales')
+    assert 'ratio:ratio' in rejected['Proteínas totales']['specificity_not_preserved']
+
+
+def test_antigen_and_isotype_are_not_inferred_for_generic_sars_labels():
+    rejected = _rejection('sars cov 2 covid 19', 'Prueba rápida antígeno SARS-COV-2 (COVID-19)',
+                          aliases={'Prueba rápida antígeno SARS-COV-2 (COVID-19)': [
+                              'antigeno de sars cov 2 covid 19']})
+    added = rejected['Prueba rápida antígeno SARS-COV-2 (COVID-19)']['specificity_added_by_candidate']
+    assert 'analyte_class:antigen' in added and 'method:rapid' in added
+    rejected = _rejection('anticuerpos cuantitativos anti sars cov 2 covid 19',
+                          'SARS-COV-2 (COVID-19) anticuerpos IgG')
+    assert rejected['SARS-COV-2 (COVID-19) anticuerpos IgG']['specificity_added_by_candidate'] == [
+        'immunoglobulin:igg'
+    ]
+
+
+def test_receptor_antibody_mode_and_target_are_not_guessed():
+    rejected = _rejection(
+        'anticuerpos anti receptor de acetil colina',
+        'Anticuerpos anti receptor de acetilcolina, moduladores',
+        'Anticuerpos anti receptor de TSH',
+    )
+    assert rejected['Anticuerpos anti receptor de acetilcolina, moduladores'][
+        'specificity_added_by_candidate'] == ['assay_mode:modulating']
+    assert rejected['Anticuerpos anti receptor de TSH']['clinical_modifier_conflicts'] == [
+        'receptor_target_literal:acetilcolina!=tsh'
+    ]
+
+
+def test_imaging_contrast_laterality_and_protocol_are_not_added():
+    rejected = _rejection('tc de columna cervical', 'TAC de columna cervical simple')
+    assert rejected['TAC de columna cervical simple']['specificity_added_by_candidate'] == [
+        'contrast:without'
+    ]
+    name = 'Resonancia magnética angioresonancia de pierna derecha con contraste'
+    rejected = _rejection('resonancia magnetica de pierna contrastada', name)
+    assert set(rejected[name]['specificity_added_by_candidate']) == {
+        'laterality:right', 'protocol:angiographic'
+    }
+    rejected = _rejection('panoramica de columna total ap', 'Panoramica de columna AP')
+    assert 'fraction:total' in rejected['Panoramica de columna AP']['specificity_not_preserved']
+    rejected = _rejection('densitometria osea de columna y femur', 'Densitometría de columna lumbar')
+    assert 'anatomy:femur!=spine' in rejected['Densitometría de columna lumbar'][
+        'clinical_modifier_conflicts']
+
+
+def test_generic_panel_is_not_assigned_a_scope():
+    rejected = _rejection('quimica sanguinea', 'Química sanguínea básica', 'Química sanguínea ampliada')
+    assert rejected['Química sanguínea ampliada']['specificity_added_by_candidate'] == [
+        'panel_scope:extended'
+    ]
+
+
+def test_label_preserving_all_stated_attributes_is_still_suggested():
+    entry = triage(
+        [_group('anticuerpos anti hepatitis c totales inmunocroma tografia')],
+        [
+            _term('item-1', 'Anticuerpos totales contra hepatitis C'),
+            {**_term('item-1', 'Anticuerpos totales contra hepatitis C'),
+             'term': 'anticuerpos anti hepatitis c total', 'term_type': 'alias'},
+        ],
+    )['groups'][0]
+    assert [item['item_id'] for item in entry['suggestions']] == ['item-1']
+    assert entry['review_action'] == 'review_clinical_equivalence'
+
+
+def test_approved_alias_is_not_rejected_for_canonical_qualifiers():
+    result = triage(
+        [_group('glucosa')],
+        [_term('item-1', 'Glucosa en suero'), _term('item-1', 'glucosa', kind='alias')],
+    )
+    assert result['groups'][0]['outcome'] == 'approved_term_reprocess_preview'

@@ -75,7 +75,37 @@ decida el estudio. Las siguientes mejoras útiles son mecánicas y acotadas:
    la captura ya conservada; antes de publicar oferta, mantener el gate de
    política de fuente y la revisión independiente.
 
-No se modificó código ni el criterio de decisión con esta auditoría. El siguiente
+**Corrección aplicada (30-nov, posterior a la auditoría).** Causa: la comparación
+de atributos era unidireccional; sólo rechazaba cuando el candidato perdía o
+contradecía un calificador de la etiqueta, nunca cuando lo *añadía* (colesterol →
+LDL, TC → simple, testosterona → total). `normalization_triage.py` ahora rechaza
+`candidate_adds_unstated_specificity` y reconoce fracción (total/libre/directa/
+LDL/HDL/VLDL/MB/isoenzimas), clase de analito (anticuerpo/antígeno/PCR), modo de
+ensayo de receptor, método «rápida», relación (rel A/G), muestra nasal, alcance
+«ampliada», fémur y blanco del receptor (acetilcolina ≠ TSH). Los términos ya
+aprobados (exact/alias con score 1.0) quedan exentos y se corrigió también su
+rechazo previo por `no_shared_core_terms` (p. ej. `bh`), que hacía fallar dos
+pruebas existentes. Lectura productiva sólo lectura del 30-nov
+(`collectors/artifacts/normalization-triage-production-readonly-20261130-run-04.json`):
+707 grupos / 3,770 filas, sugerencias 19 → 2 grupos (anti-HCV total SEMIN y
+TGO/AST), las dos respaldadas arriba; ninguna sugerencia nueva. Densitometría
+columna/fémur queda rechazada por anatomía (fémur ≠ cadera literal): su asociación
+sigue por la vía manual descrita. Pruebas: collectors sin los cuatro módulos que
+requieren `psycopg` en el entorno usado. No se escribieron datos ni aliases.
+
+**Lotes solicitados (1-dic).** Anti-HCV SEMIN: definición e informe en
+`collectors/artifacts/catalog-review-20261201-anti-hcv-semin/` (revisión
+`20261201:01`, alias limitado a SEMIN hacia `a4b7818f…`, suero como atributo del
+contexto). La fixture no se generó: `prepare_researched_alias_review.py` requiere
+la sesión del CLI de Supabase (`Supabase CLI:supabase`), ausente en este equipo.
+No encolar mientras la política de fuente SEMIN siga `review_required`.
+TGO SEMIN 5746: **no se prepara**; la captura sigue declarando «Orina / Recipiente
+esteril» en un producto clasificado como análisis sanguíneo (contradicción ya
+retenida el 9–11-oct). Requiere confirmación del proveedor. Densitometría Salud
+Digna 888287: **no se prepara con este flujo**; el preparador sólo admite
+`lab_test` y el importador de imagen sigue pendiente de D-006.
+
+La auditoría original no modificó código ni el criterio de decisión. El siguiente
 paso de investigación es verificar las fichas oficiales Salud Digna de los grupos
 retenidos y, para SEMIN, aclarar si `5987` declara un método rápido. El corte
 global del backlog sigue siendo el del 29-nov descrito en

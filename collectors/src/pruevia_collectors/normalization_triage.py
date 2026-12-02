@@ -31,7 +31,33 @@ _ATTRIBUTE_VALUES: dict[str, dict[str, str]] = {
         "orina": "urine", "urine": "urine", "suero": "serum", "serum": "serum",
         "plasma": "plasma", "sangre": "blood", "blood": "blood",
         "heces": "stool", "fecal": "stool", "stool": "stool",
+        "nasal": "nasal", "nasofaringeo": "nasal", "nasofaringea": "nasal",
     },
+    # Fraction/isoform of an analyte: "colesterol" is not "colesterol LDL",
+    # "testosterona" is not "testosterona libre", CK-MB is not total CK.
+    "fraction": {
+        "total": "total", "totales": "total", "libre": "free", "libres": "free",
+        "directa": "direct", "indirecta": "indirect",
+        "ldl": "ldl", "hdl": "hdl", "vldl": "vldl", "mb": "mb",
+        "isoenzima": "isoenzymes", "isoenzimas": "isoenzymes",
+        "fraccionamiento": "isoenzymes",
+    },
+    # Antibody serology, antigen and nucleic-acid tests are different studies.
+    "analyte_class": {
+        "anticuerpo": "antibody", "anticuerpos": "antibody", "anti": "antibody",
+        "antigeno": "antigen", "antigenos": "antigen", "pcr": "nucleic_acid",
+    },
+    # Receptor-antibody assays (e.g. AChR) are distinct tests per mode.
+    "assay_mode": {
+        "modula": "modulating", "modulador": "modulating", "moduladores": "modulating",
+        "moduladora": "modulating", "moduladoras": "modulating",
+        "bloquea": "blocking", "bloqueador": "blocking", "bloqueadores": "blocking",
+        "bloqueantes": "blocking", "union": "binding", "fijador": "binding",
+        "fijadores": "binding",
+    },
+    "method": {"rapida": "rapid", "rapido": "rapid"},
+    # A ratio adds a component to the base analyte (proteínas totales y rel. A/G).
+    "ratio": {"rel": "ratio", "relacion": "ratio", "cociente": "ratio", "indice": "ratio"},
     "direction": {"superior": "superior", "inferior": "inferior"},
     "laterality": {
         "derecho": "right", "derecha": "right", "right": "right",
@@ -46,6 +72,7 @@ _ATTRIBUTE_VALUES: dict[str, dict[str, str]] = {
     "panel_scope": {
         "completo": "complete", "completa": "complete", "integral": "complete",
         "basico": "basic", "basica": "basic", "parcial": "partial",
+        "ampliado": "extended", "ampliada": "extended",
     },
     "projection": {
         "ap": "ap", "pa": "pa", "lateral": "lateral",
@@ -76,6 +103,7 @@ _ANATOMY_VALUES = {
     "cerebro": "brain", "encefalo": "brain", "brain": "brain",
     "columna": "spine", "spine": "spine",
     "cadera": "hip", "hip": "hip",
+    "femur": "femur",
     "abdomen": "abdomen", "abdominal": "abdomen",
     "pelvis": "pelvis", "pelvica": "pelvis", "pelvico": "pelvis",
     "renal": "kidney", "rinon": "kidney", "rinones": "kidney",
@@ -93,6 +121,7 @@ _MODALITY_VALUES = {
     "mamografia": "mammography", "mastografia": "mammography",
     "electrocardiograma": "ecg", "ecg": "ecg",
 }
+_APPROVED_TERM_METHODS = {"exact", "alias", "provider_alias", "article_fold"}
 _ARTICLE_TOKENS = {"el", "la", "los", "las", "un", "una", "unos", "unas"}
 _CORE_GENERIC_TOKENS = (
     _TRIAGE_STOPWORDS
@@ -106,6 +135,11 @@ _CORE_GENERIC_TOKENS = (
     | set(_ATTRIBUTE_VALUES["protocol"])
     | set(_ATTRIBUTE_VALUES["comparison"])
     | set(_ATTRIBUTE_VALUES["population"])
+    | set(_ATTRIBUTE_VALUES["fraction"])
+    | set(_ATTRIBUTE_VALUES["analyte_class"])
+    | set(_ATTRIBUTE_VALUES["assay_mode"])
+    | set(_ATTRIBUTE_VALUES["method"])
+    | set(_ATTRIBUTE_VALUES["ratio"])
     | set(_MODALITY_VALUES)
     | {
         "anticuerpo", "anticuerpos", "anti", "estudio", "examen", "panel",
@@ -203,16 +237,35 @@ def _explicit_identity_values(value: str) -> dict[str, set[str]]:
     }
     if epithets:
         identities["dermatophagoides_epithet_literal"] = epithets
+
+    # "anti receptor de acetil colina" and "anti receptor de TSH" share only
+    # the word "receptor"; the receptor named afterwards is the target.
+    receptor_targets = set()
+    for index, token in enumerate(tokens):
+        if token not in {"receptor", "receptores"}:
+            continue
+        rest = [t for t in tokens[index + 1:] if t not in {"de", "del", "la", "el", "a"}]
+        if not rest:
+            continue
+        target = rest[0]
+        if target == "acetil" and len(rest) > 1 and rest[1] == "colina":
+            target = "acetilcolina"
+        receptor_targets.add(target)
+    if receptor_targets:
+        identities["receptor_target_literal"] = receptor_targets
     return identities
 
 
-def _explicit_identity_evidence(query: str, matched_term: str) -> tuple[list[str], list[str]]:
-    """Reject missing or different identifiers without approving equivalence."""
+def _explicit_identity_evidence(
+    query: str, matched_term: str,
+) -> tuple[list[str], list[str], list[str]]:
+    """Reject missing, added or different identifiers without approving equivalence."""
 
     query_values = _explicit_identity_values(query)
     term_values = _explicit_identity_values(matched_term)
     conflicts: list[str] = []
     missing: list[str] = []
+    added: list[str] = []
     for dimension, values in query_values.items():
         candidate_values = term_values.get(dimension, set())
         if candidate_values and values != candidate_values:
@@ -221,15 +274,25 @@ def _explicit_identity_evidence(query: str, matched_term: str) -> tuple[list[str
             )
         elif not candidate_values:
             missing.extend(f"{dimension}:{value}" for value in sorted(values))
-    return conflicts, missing
+    for dimension, values in term_values.items():
+        if dimension not in query_values:
+            added.extend(f"{dimension}:{value}" for value in sorted(values))
+    return conflicts, missing, added
 
 
 def _clinical_modifier_evidence(query: str, matched_term: str) -> dict[str, list[str]]:
-    """Flag explicit attribute conflicts or missing specificity for reviewers."""
+    """Flag explicit attribute conflicts and specificity lost or added.
+
+    ``specificity_not_preserved`` lists qualifiers of the source label that
+    the candidate drops. ``specificity_added_by_candidate`` lists qualifiers
+    the candidate asserts although the label never states them (e.g.
+    ``colesterol`` -> ``Colesterol LDL`` or ``TC de columna`` -> ``TC simple``).
+    Both are reasons not to present the candidate as a plausible equivalence.
+    """
 
     query_tokens = set(normalize_text(query).split())
     term_tokens = set(normalize_text(matched_term).split())
-    conflicts, missing = _explicit_identity_evidence(query, matched_term)
+    conflicts, missing, added = _explicit_identity_evidence(query, matched_term)
 
     query_modalities = {_MODALITY_VALUES[token] for token in query_tokens if token in _MODALITY_VALUES}
     term_modalities = {_MODALITY_VALUES[token] for token in term_tokens if token in _MODALITY_VALUES}
@@ -245,21 +308,20 @@ def _clinical_modifier_evidence(query: str, matched_term: str) -> dict[str, list
         # ``Biometría hemática completa`` is commonly the provider's full name
         # for the same routine test; do not require a redundant catalog qualifier.
         # An explicit opposing scope (e.g. completa vs. básica) still conflicts.
-        if (
-            dimension == "panel_scope"
-            and query_values == {"complete"}
-            and not term_values
-            and {"biometria", "hematica"}.issubset(query_tokens)
-        ):
-            query_values.clear()
+        if dimension == "panel_scope":
+            for values_to_fold, tokens in ((query_values, query_tokens), (term_values, term_tokens)):
+                if values_to_fold == {"complete"} and {"biometria", "hematica"}.issubset(tokens):
+                    values_to_fold.clear()
         if query_values and term_values and not query_values.intersection(term_values):
             for query_value in sorted(query_values):
                 conflicts.append(
                     f"{dimension}:{query_value}!={'|'.join(sorted(term_values))}"
                 )
-        elif query_values:
-            for query_value in sorted(query_values - term_values):
-                missing.append(f"{dimension}:{query_value}")
+            continue
+        for query_value in sorted(query_values - term_values):
+            missing.append(f"{dimension}:{query_value}")
+        for term_value in sorted(term_values - query_values):
+            added.append(f"{dimension}:{term_value}")
 
     query_anatomy = _anatomy_values(query)
     term_anatomy = _anatomy_values(matched_term)
@@ -268,6 +330,8 @@ def _clinical_modifier_evidence(query: str, matched_term: str) -> dict[str, list
             conflicts.append(f"anatomy:{query_site}!={'|'.join(sorted(term_anatomy))}")
         elif not term_anatomy:
             missing.append(f"anatomy:{query_site}")
+    if not any(conflict.startswith("anatomy:") for conflict in conflicts):
+        added.extend(f"anatomy:{site}" for site in sorted(term_anatomy - query_anatomy))
 
     query_trimesters = _pregnancy_trimesters(query)
     term_trimesters = _pregnancy_trimesters(matched_term)
@@ -278,17 +342,21 @@ def _clinical_modifier_evidence(query: str, matched_term: str) -> dict[str, list
             )
         elif not term_trimesters:
             missing.append(f"trimester:{query_trimester}")
+    if not query_trimesters:
+        added.extend(f"trimester:{value}" for value in sorted(term_trimesters))
 
     query_contrasts = _contrast_values(query_tokens)
     term_contrasts = _contrast_values(term_tokens)
     if query_contrasts and term_contrasts and not query_contrasts.intersection(term_contrasts):
         conflicts.append(f"contrast:{'|'.join(sorted(query_contrasts))}!={'|'.join(sorted(term_contrasts))}")
-    elif query_contrasts:
+    else:
         missing.extend(f"contrast:{value}" for value in sorted(query_contrasts - term_contrasts))
+        added.extend(f"contrast:{value}" for value in sorted(term_contrasts - query_contrasts))
 
     return {
         "clinical_modifier_conflicts": conflicts,
         "specificity_not_preserved": missing,
+        "specificity_added_by_candidate": added,
     }
 
 
@@ -440,6 +508,10 @@ def classify_group(group: dict[str, Any], catalog: tuple[CatalogTerm, ...]) -> d
     for candidate in candidates_by_id.values():
         if candidate.score < 0.55:
             continue
+        # An approved name/alias (score 1.0) already carries a reviewed
+        # decision: short approved aliases such as ``bh`` have no core token to
+        # compare, and canonical qualifiers were accepted when it was approved.
+        approved_term = candidate.score == 1.0 and candidate.method in _APPROVED_TERM_METHODS
         lexical = _lexical_evidence(label, candidate.matched_term)
         canonical_attributes = _clinical_modifier_evidence(label, candidate.display_name)
         matched_term_attributes = _clinical_modifier_evidence(label, candidate.matched_term)
@@ -464,6 +536,12 @@ def classify_group(group: dict[str, Any], catalog: tuple[CatalogTerm, ...]) -> d
             canonical_attributes['specificity_not_preserved']
             + matched_term_attributes['specificity_not_preserved']
         ))
+        added_specificity = [] if approved_term else sorted(set(
+            canonical_attributes['specificity_added_by_candidate']
+            + matched_term_attributes['specificity_added_by_candidate']
+        ))
+        if added_specificity:
+            detail['specificity_added_by_candidate'] = added_specificity
         if clinical_conflicts:
             rejected_candidates.append({
                 **detail,
@@ -472,6 +550,7 @@ def classify_group(group: dict[str, Any], catalog: tuple[CatalogTerm, ...]) -> d
             continue
         if (
             candidate.method != 'rules'
+            and not approved_term
             and core_lexical['core_lexical_coverage'] in {None, 0}
         ):
             rejected_candidates.append({
@@ -483,6 +562,12 @@ def classify_group(group: dict[str, Any], catalog: tuple[CatalogTerm, ...]) -> d
             rejected_candidates.append({
                 **detail,
                 'rejection_reason': 'missing_explicit_clinical_specificity',
+            })
+            continue
+        if added_specificity:
+            rejected_candidates.append({
+                **detail,
+                'rejection_reason': 'candidate_adds_unstated_specificity',
             })
             continue
         useful_candidates.append(candidate)

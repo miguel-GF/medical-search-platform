@@ -1,5 +1,12 @@
 # Estado y prioridades de Pruevia
 
+**30-nov: triage corregido.** El triage ya no presenta como sugerencia un
+candidato que añade un calificador ausente en la etiqueta (fracción, isotipo,
+antígeno, contraste, lateralidad, protocolo, alcance). Lectura productiva sólo
+lectura: 707 grupos / 3,770 filas; sugerencias 19 → 2 (anti-HCV total, TGO/AST),
+ambas respaldadas por la auditoría. Sin escrituras en Supabase.
+[Causa y evidencia](NORMALIZATION_CANDIDATES_AUDIT_20261130.md#implicación-para-el-algoritmo).
+
 **30-nov: auditoría de candidatos del triage.** Se investigaron los 19 grupos
 con sugerencias (32 candidatos, 91 filas) del informe local de solo lectura.
 CK-MB/CK total, isoenzimas/LDH total, colesterol sin fracción, composición de
