@@ -1,5 +1,7 @@
 # Estado y prioridades de Pruevia
 
+**2-dic: tres lotes aplicados y verificados** (D-031 convención clínica, D-032 TGO): 20 registros; concepto nuevo Colesterol total. Sin ofertas ni precios. [Dictamen](DICTAMEN_CLINICO_TRIAGE_20261201.md).
+
 **30-nov: triage corregido.** El triage ya no presenta como sugerencia un
 candidato que añade un calificador ausente en la etiqueta (fracción, isotipo,
 antígeno, contraste, lateralidad, protocolo, alcance). Lectura productiva sólo

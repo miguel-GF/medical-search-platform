@@ -1,0 +1,34 @@
+{
+  "review_id": "pruevia:evidence-review:20261201:01",
+  "research_date": "2026-12-01",
+  "scope": "ANTICUERPOS ANTI HEPATITIS C TOTALES (Inmunocromatografía), un registro de laboratorio SEMIN Puebla, producto 5899. Alias limitado al proveedor hacia el concepto existente de anticuerpos totales contra hepatitis C; suero explícito de la fuente conservado como atributo del contexto; método inmunocromatográfico sólo como evidencia RAW.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "a656ec7ff988fb41553a9166f4a5e7f568a7493d27132d5a9a4a83dba6fa6519",
+  "research_snapshot_sha256": "4dbd57f6a38a5ffa952f74422a7eb44e0c63507a8ce051d483b2885ef5c342f5",
+  "definition_sha256": "c9e21309f0ed97a9bce803bdd7df23da6778d7c9ba92be72478d3d4fd87495f6",
+  "new_concepts": [],
+  "aliases": [
+    {
+      "alias": "anticuerpos anti hepatitis c totales inmunocroma tografia",
+      "item_id": "a4b7818f-25e1-547d-aca4-bf922377a855",
+      "canonical_name": "Anticuerpos totales contra hepatitis C",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "La ficha SEMIN 5899 nombra anticuerpos totales anti-hepatitis C (anti-HCV), área de serología, muestra suero y la describe como prueba de escrutinio que requiere pruebas complementarias si es reactiva. Coincide con el concepto existente de anticuerpos totales contra hepatitis C; no equivale a carga viral, PCR, genotipo ni confirmación. La inmunocromatografía se conserva como evidencia del proveedor y no se añade al canónico. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "sample_type"
+        ],
+        "value": "Suero / Tubo de tapon rojo o dorado"
+      },
+      "source_attributes": {
+        "specimen_code": "serum"
+      }
+    }
+  ]
+}

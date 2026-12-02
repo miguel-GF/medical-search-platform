@@ -1,0 +1,102 @@
+{
+  "review_id": "pruevia:evidence-review:20261201:02",
+  "research_date": "2026-12-01",
+  "scope": "Convención clínica explícita D-031 para etiquetas de laboratorio sin calificador: colesterol (Salud Digna 8, SEMIN 1) como colesterol total; testosterona SEMIN (1) como testosterona total; anticuerpos anti receptor de acetil colina Salud Digna (8) como ensayo de unión. Alias limitados al proveedor; convención aprobada por el usuario, no declarada por la fuente.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "3fb0248ae404303c56b74f7f1278f6b9e519f35f2ec2c9a8c9690e5fd8ca7ea7",
+  "research_snapshot_sha256": "be48d19fb2e6337b1d1878bf43d37c4040d9dccb1c8beca6b95cf5e5dd9384bf",
+  "definition_sha256": "c192a633822a978f1549a71b11d6ebbc0cece8fe0a4600414e9cbac1d841e82c",
+  "new_concepts": [
+    {
+      "item_id": "13b55386-611d-56d0-a31a-a970245d817d",
+      "canonical_name": "Colesterol total",
+      "component": "Cholesterol, total",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://medlineplus.gov/lab-tests/cholesterol-levels/",
+      "reason": "Convención clínica D-031 aprobada por el usuario el 1-dic-2026: en catálogos de laboratorio mexicanos «colesterol» sin fracción corresponde a colesterol total; HDL, LDL y VLDL se nombran explícitamente. La fuente no declara la fracción: es una convención registrada, no un dato del proveedor. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "Salud Digna no declara matriz; SEMIN declara suero sólo en su contexto. No inferir muestra para el canónico."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "colesterol",
+      "item_id": "13b55386-611d-56d0-a31a-a970245d817d",
+      "canonical_name": "Colesterol total",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://medlineplus.gov/lab-tests/cholesterol-levels/",
+      "reason": "Convención clínica D-031 aprobada por el usuario el 1-dic-2026: en catálogos de laboratorio mexicanos «colesterol» sin fracción corresponde a colesterol total; HDL, LDL y VLDL se nombran explícitamente. La fuente no declara la fracción: es una convención registrada, no un dato del proveedor. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "COLESTEROL"
+      }
+    },
+    {
+      "alias": "colesterol",
+      "item_id": "13b55386-611d-56d0-a31a-a970245d817d",
+      "canonical_name": "Colesterol total",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://medlineplus.gov/lab-tests/cholesterol-levels/",
+      "reason": "Convención clínica D-031 aprobada por el usuario el 1-dic-2026: en catálogos de laboratorio mexicanos «colesterol» sin fracción corresponde a colesterol total; HDL, LDL y VLDL se nombran explícitamente. La fuente no declara la fracción: es una convención registrada, no un dato del proveedor. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "sample_type"
+        ],
+        "value": "Suero / Tubo de tapon rojo o dorado"
+      },
+      "source_attributes": {
+        "specimen_code": "serum"
+      }
+    },
+    {
+      "alias": "testosterona",
+      "item_id": "a44c8b61-ce80-5707-bb75-4c824a0f711c",
+      "canonical_name": "Testosterona total",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://medlineplus.gov/lab-tests/testosterone-levels-test/",
+      "reason": "Convención clínica D-031 aprobada por el usuario el 1-dic-2026: «testosterona» sin fracción corresponde a testosterona total; libre y biodisponible se nombran explícitamente. SEMIN 5652 declara suero pero no la fracción: convención registrada, no dato del proveedor. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "sample_type"
+        ],
+        "value": "Suero / Tubo de tapon rojo o dorado"
+      },
+      "source_attributes": {
+        "specimen_code": "serum"
+      }
+    },
+    {
+      "alias": "anticuerpos anti receptor de acetil colina",
+      "item_id": "7f65cd45-4bdb-51f8-9c95-787fb3278d35",
+      "canonical_name": "Anticuerpos anti receptor de acetilcolina, de unión (fijadores)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.mayocliniclabs.com/test-catalog/overview/8338",
+      "reason": "Convención clínica D-031 aprobada por el usuario el 1-dic-2026: los anticuerpos anti receptor de acetilcolina sin tipo corresponden al ensayo de unión, prueba estándar de primera línea; modulador y bloqueador se solicitan explícitamente. La fuente no declara el tipo: convención registrada, no dato del proveedor. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI RECEPTOR DE ACETIL COLINA"
+      }
+    }
+  ]
+}

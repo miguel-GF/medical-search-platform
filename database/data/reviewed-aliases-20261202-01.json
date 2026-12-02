@@ -1,0 +1,31 @@
+{
+  "review_id": "pruevia:evidence-review:20261202:01",
+  "research_date": "2026-12-02",
+  "scope": "TRANSAMINASA GLUTAMICO OXALACETICA, un registro SEMIN Puebla (producto 5746). Alias limitado a SEMIN hacia AST/TGO existente, sin registrar muestra (D-032).",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "88231b8aaf3651504b7369f07dafa31e9cb91df6a70a870940ad73bb5b9d5749",
+  "research_snapshot_sha256": "6a2c4f4a4a38a4a43e7c36750cdb8275776d7cefa72dbf843dea63419654b7e1",
+  "definition_sha256": "11182a315738ba5cbf56f06947c0899afb5d8a73457603e7d7d9ec6d72463017",
+  "new_concepts": [],
+  "aliases": [
+    {
+      "alias": "transaminasa glutamico oxalacetica",
+      "item_id": "217cd597-da6b-53e2-aa6e-108ea4e93934",
+      "canonical_name": "Aspartato aminotransferasa (AST/TGO)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-ast/",
+      "reason": "Transaminasa glutámico oxalacética (TGO) es el nombre tradicional de la aspartato aminotransferasa (AST). Decisión D-032 aprobada por el usuario el 2-dic-2026: la ficha SEMIN declara «Orina / Recipiente estéril» en un producto clasificado como análisis sanguíneo; se trata como error de captura del proveedor y no se registra muestra para este contexto, ni orina ni suero. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "TRANSAMINASA GLUTAMICO OXALACETICA"
+      }
+    }
+  ]
+}
