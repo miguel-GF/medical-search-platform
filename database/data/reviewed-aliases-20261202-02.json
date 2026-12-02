@@ -1,0 +1,305 @@
+{
+  "review_id": "pruevia:evidence-review:20261202:02",
+  "research_date": "2026-12-02",
+  "scope": "Diez órdenes de laboratorio Salud Digna Puebla (8 sedes cada una) con identidad explícita en el título: ocho serologías con isotipos combinados, CK-MB e isoenzimas de LDH. Conceptos nuevos sin muestra inferida.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "38fe06cabbea4ddcde2b81e55c812f3c076e5a663e7a1306aa48a784c518347f",
+  "research_snapshot_sha256": "227a7b17a625b7ccad3196b300732fbf8d16e67c21ee035e7f25944a5884bdb6",
+  "definition_sha256": "c823462bda151f7802e0cc636711545c49c1593bef0cf6986ff1dc39f4882abe",
+  "new_concepts": [
+    {
+      "item_id": "69f83509-06f5-5c34-ac86-cbd3f58f065d",
+      "canonical_name": "Anticuerpos anticardiolipina IgG e IgM",
+      "component": "Cardiolipin IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos anticardiolipina de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. Distinto de los conceptos existentes de un solo isotipo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "25c6f06e-c7a8-5a7c-a156-2f0bc463fdb6",
+      "canonical_name": "Anticuerpos anti-transglutaminasa IgG e IgA",
+      "component": "Transglutaminase IgG and IgA antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos anti-transglutaminasa de isotipos IgG e IgA. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. No se añade «tisular» ni «deamidado» porque el título no lo declara. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "28a8e228-8909-5208-a17b-4bd19fe3b61c",
+      "canonical_name": "Anticuerpos anti-gliadina IgG e IgA",
+      "component": "Gliadin IgG and IgA antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos anti-gliadina de isotipos IgG e IgA. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. No se infiere gliadina nativa ni deamidada. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "705ca5f6-13e8-5036-8deb-a663a5fdbcb8",
+      "canonical_name": "Anticuerpos anti-Leptospira IgG e IgM",
+      "component": "Leptospira IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos contra Leptospira de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "aeaab424-9ea3-5587-a26e-67403540588c",
+      "canonical_name": "Anticuerpos anti-parotiditis IgG e IgM",
+      "component": "Mumps virus IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos contra el virus de la parotiditis de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "7e634f19-4e97-5600-90f0-06604b715bd2",
+      "canonical_name": "Anticuerpos anti-Chikungunya IgG e IgM",
+      "component": "Chikungunya virus IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos contra virus Chikungunya de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. No equivale a PCR ni antígeno. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "7fe2760d-0f0e-5c33-8e82-c7294a8489fe",
+      "canonical_name": "Anticuerpos anti-Aspergillus fumigatus IgG e IgM",
+      "component": "Aspergillus fumigatus IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos contra Aspergillus fumigatus de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. Distinto del concepto de isotipo no especificado, de IgE específica y del antígeno galactomanano. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "b7217c82-36ad-59c5-88e0-e7e9ce244168",
+      "canonical_name": "Anticuerpos anti-Coccidioides IgG e IgM",
+      "component": "Coccidioides IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos contra Coccidioides de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "e6838966-aca2-5057-9864-0b2d502c2ad0",
+      "canonical_name": "Creatina cinasa fracción MB (CK-MB)",
+      "component": "Creatine kinase MB isoenzyme",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://medlineplus.gov/lab-tests/creatine-kinase-test/",
+      "reason": "El título nombra la fracción MB de la creatina cinasa. Es distinta de CK/CPK total. No se infiere masa ni actividad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "1e8eeed4-89b7-51a4-9593-097fc9472c1f",
+      "canonical_name": "Isoenzimas de lactato deshidrogenasa (LDH)",
+      "component": "Lactate dehydrogenase isoenzymes",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://medlineplus.gov/spanish/pruebas-de-laboratorio/examen-de-isoenzimas-de-la-lactato-deshidrogenasa-ldh/",
+      "reason": "El título solicita el fraccionamiento de isoenzimas de LDH, distinto de LDH total. No se infiere método. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "anticuerpos anti cardiolipinas igg e igm",
+      "item_id": "69f83509-06f5-5c34-ac86-cbd3f58f065d",
+      "canonical_name": "Anticuerpos anticardiolipina IgG e IgM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos anticardiolipina de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. Distinto de los conceptos existentes de un solo isotipo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI CARDIOLIPINAS IGG E IGM"
+      }
+    },
+    {
+      "alias": "anticuerpos anti transglutaminasa igg e iga",
+      "item_id": "25c6f06e-c7a8-5a7c-a156-2f0bc463fdb6",
+      "canonical_name": "Anticuerpos anti-transglutaminasa IgG e IgA",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos anti-transglutaminasa de isotipos IgG e IgA. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. No se añade «tisular» ni «deamidado» porque el título no lo declara. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI TRANSGLUTAMINASA IGG E IGA"
+      }
+    },
+    {
+      "alias": "anticuerpos anti gliadina igg e iga",
+      "item_id": "28a8e228-8909-5208-a17b-4bd19fe3b61c",
+      "canonical_name": "Anticuerpos anti-gliadina IgG e IgA",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos anti-gliadina de isotipos IgG e IgA. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. No se infiere gliadina nativa ni deamidada. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI GLIADINA IGG E IGA"
+      }
+    },
+    {
+      "alias": "anticuerpos anti leptospira igg e igm",
+      "item_id": "705ca5f6-13e8-5036-8deb-a663a5fdbcb8",
+      "canonical_name": "Anticuerpos anti-Leptospira IgG e IgM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos contra Leptospira de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI LEPTOSPIRA IGG E IGM"
+      }
+    },
+    {
+      "alias": "anticuerpos anti parotiditis igg e igm",
+      "item_id": "aeaab424-9ea3-5587-a26e-67403540588c",
+      "canonical_name": "Anticuerpos anti-parotiditis IgG e IgM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos contra el virus de la parotiditis de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI PAROTIDITIS IGG E IGM"
+      }
+    },
+    {
+      "alias": "ac anti chikungunya igg e igm",
+      "item_id": "7e634f19-4e97-5600-90f0-06604b715bd2",
+      "canonical_name": "Anticuerpos anti-Chikungunya IgG e IgM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos contra virus Chikungunya de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. No equivale a PCR ni antígeno. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "AC. ANTI CHIKUNGUNYA IGG E IGM "
+      }
+    },
+    {
+      "alias": "ac anti aspergillus fumigatus igg e igm",
+      "item_id": "7fe2760d-0f0e-5c33-8e82-c7294a8489fe",
+      "canonical_name": "Anticuerpos anti-Aspergillus fumigatus IgG e IgM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos contra Aspergillus fumigatus de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. Distinto del concepto de isotipo no especificado, de IgE específica y del antígeno galactomanano. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "AC. ANTI-ASPERGILLUS FUMIGATUS IGG E IGM"
+      }
+    },
+    {
+      "alias": "ac anti coccidioides igg e igm",
+      "item_id": "b7217c82-36ad-59c5-88e0-e7e9ce244168",
+      "canonical_name": "Anticuerpos anti-Coccidioides IgG e IgM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Anticuerpos contra Coccidioides de isotipos IgG e IgM. El título identifica ambos isotipos en un mismo pedido; se conservan juntos y no se infiere técnica, cribado, confirmación ni interpretación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "Ac. Anti-Coccidioides IgG e IgM"
+      }
+    },
+    {
+      "alias": "creatinin fosfoquinasa fraccion mb",
+      "item_id": "e6838966-aca2-5057-9864-0b2d502c2ad0",
+      "canonical_name": "Creatina cinasa fracción MB (CK-MB)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://medlineplus.gov/lab-tests/creatine-kinase-test/",
+      "reason": "El título nombra la fracción MB de la creatina cinasa. Es distinta de CK/CPK total. No se infiere masa ni actividad. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CREATININ FOSFOQUINASA FRACCION MB"
+      }
+    },
+    {
+      "alias": "isoenzimas de deshidrogenasa lactica",
+      "item_id": "1e8eeed4-89b7-51a4-9593-097fc9472c1f",
+      "canonical_name": "Isoenzimas de lactato deshidrogenasa (LDH)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://medlineplus.gov/spanish/pruebas-de-laboratorio/examen-de-isoenzimas-de-la-lactato-deshidrogenasa-ldh/",
+      "reason": "El título solicita el fraccionamiento de isoenzimas de LDH, distinto de LDH total. No se infiere método. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ISOENZIMAS DE DESHIDROGENASA LACTICA"
+      }
+    }
+  ]
+}

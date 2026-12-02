@@ -15,8 +15,9 @@ Los lotes marcados como aplicados ya están en la base productiva.
 | `reviewed-aliases-20261201-01.json` | Anti-HCV SEMIN → anticuerpos totales hepatitis C | 1 |
 | `reviewed-aliases-20261201-02.json` | D-031: colesterol → **Colesterol total** (concepto nuevo), testosterona SEMIN → total, AChR → unión | 18 |
 | `reviewed-aliases-20261202-01.json` | D-032: TGO SEMIN → AST, sin muestra | 1 |
+| `reviewed-aliases-20261202-02.json` | 10 estudios nuevos Salud Digna: anticardiolipina, transglutaminasa, gliadina, Leptospira, parotiditis, Chikungunya, Aspergillus y Coccidioides (IgG/IgM o IgG/IgA combinados), CK-MB e isoenzimas LDH | 80 |
 
-Aplicados con el ejecutor oficial (ensayo con rollback, commit, lectura final): 20 registros. Comprobación independiente: 1 anti-HCV, 9 colesterol total, 1 testosterona total, 8 AChR unión, 1 AST. Sin ofertas ni precios.
+Aplicados con el ejecutor oficial (ensayo con rollback, commit, lectura final): 100 registros en total. Comprobación independiente: 1 anti-HCV, 9 colesterol total, 1 testosterona total, 8 AChR unión, 1 AST. Sin ofertas ni precios.
 Recibos en `collectors/artifacts/catalog-review-20261201-*/preparation/`.
 Convenciones de imagen (TC simple, panorámica) esperan el importador de imagen.
 
