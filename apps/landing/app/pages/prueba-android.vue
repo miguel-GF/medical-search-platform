@@ -133,6 +133,6 @@ async function submit() {
         </form>
       </section>
     </main>
-    <footer class="container site-footer"><div><NuxtLink to="/" class="brand"><BrandMark /><span>Pruevia.</span></NuxtLink><p>Tu próximo paso, más claro.</p></div><div class="footer-links"><NuxtLink to="/privacidad">Privacidad</NuxtLink><NuxtLink to="/">Inicio</NuxtLink></div></footer>
+    <footer class="container site-footer"><div><NuxtLink to="/" class="brand"><BrandMark /><span>Pruevia.</span></NuxtLink><p>Tu próximo paso, más claro.</p></div><div class="footer-links"><NuxtLink to="/privacidad">Privacidad</NuxtLink><NuxtLink to="/terminos">Términos</NuxtLink><NuxtLink to="/">Inicio</NuxtLink></div></footer>
   </div>
 </template>

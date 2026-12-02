@@ -105,3 +105,17 @@ test('pilot progress waits for a complete active cohort before day one', async (
   assert.match(page, /los \{\{ testDurationDays \}\} días comenzarán cuando las \{\{ targetCount \}\} hayan activado el acceso/);
   assert.doesNotMatch(page, /play\.google\.com/);
 });
+
+test('terms of use state source, staleness, non-affiliation and correction path', async () => {
+  const terms = await readFile(new URL('../app/pages/terminos.vue', import.meta.url), 'utf8');
+  for (const required of [
+    'De dónde viene la información',
+    'puede no estar actualizada',
+    'nunca se considera gratuito',
+    'no está afiliada',
+    'Corrección y retiro de información',
+    'aviso de privacidad',
+  ]) assert.match(terms, new RegExp(required));
+  const footer = await readFile(new URL('../app/pages/index.vue', import.meta.url), 'utf8');
+  assert.match(footer, /to="\/terminos"/);
+});
