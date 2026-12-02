@@ -371,6 +371,18 @@ Un dry-run no aplica migraciones. Un reset local sí destruye/recrea la base loc
 no usarlo sobre datos valiosos sin autorización y recuperación definida. No ejecutar
 `supabase init` como rutina en este repositorio ya configurado.
 
+## Actividad mínima de Supabase
+
+[supabase-keepalive.yml](../.github/workflows/supabase-keepalive.yml) consulta dos
+veces al día `GET /api/v1/services/{id}` del API productivo, que ejecuta
+`api_service_detail` en Supabase para evitar la pausa por inactividad del plan
+Free. No usa secretos ni incrementa los contadores agregados (sólo búsqueda y
+resolución cuentan). La llave publicable directa recibe 401 en las RPC públicas
+por diseño; no ampliar permisos de `anon` para este fin. El cron del Worker no
+toca la base mientras `NORMALIZATION_REPROCESS_ENABLED=false`. GitHub desactiva
+workflows programados tras 60 días sin commits: reactivarlo desde Actions.
+Si el API se pausa (503), el keep-alive falla y deja de generar actividad.
+
 ## Publicación y recuperación
 
 [deploy-api-dev.yml](../.github/workflows/deploy-api-dev.yml) contiene un workflow
