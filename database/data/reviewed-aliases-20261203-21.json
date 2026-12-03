@@ -1,0 +1,269 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:21",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "28a5e046665694f83d3e19dcde607caeee36e0531df92af66130b580a89a28f6",
+  "definition_sha256": "fed52e2eb5e4c933cc1904897677e3a993ac6db28d9ad2c520223d0a5c28c35c",
+  "new_concepts": [
+    {
+      "item_id": "5ffe08f1-974f-59b4-b77f-d3259eeb90f6",
+      "canonical_name": "Prueba rápida de antígenos de COVID-19 e influenza A/B",
+      "component": "SARS-CoV-2 and influenza A/B antigens",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "6a7f43f3-ec9d-5fb0-8e09-aff84d221006",
+      "canonical_name": "Renina activa en plasma",
+      "component": "Renin, active",
+      "specimen_code": "plasma",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara renina activada en plasma. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "900dba07-d2ae-554e-bb65-527f0f74e061",
+      "canonical_name": "Renina y aldosterona",
+      "component": "Renin and aldosterone",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara ambas mediciones en un pedido. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "cce8205e-e423-5647-b07b-8ff5fde53baf",
+      "canonical_name": "Talio en sangre",
+      "component": "Thallium",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara sangre; sin código de muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "8755d806-537a-5ea9-8cc5-0f37d6f9d1f2",
+      "canonical_name": "Test prenatal no invasivo (NIPT) de aneuploidías y microdeleciones",
+      "component": "Cell-free DNA prenatal screening",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "1fd18a98-35f9-5111-8527-08fd2960d7aa",
+      "canonical_name": "Tiempo de protrombina con dilución",
+      "component": "Prothrombin time, diluted",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara dilución. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "4c17e3ec-74a7-53ef-91a9-58931d9e4aaa",
+      "canonical_name": "Tiempo de tromboplastina parcial activado con dilución",
+      "component": "aPTT, diluted",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara dilución. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "9763c58b-d42d-58fd-a10d-34b02ca878f0",
+      "canonical_name": "Prueba hiposmótica",
+      "component": "Hypoosmotic swelling test",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal (semen). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "41d0f87b-8d3f-5c82-a27d-35483dc148ad",
+      "canonical_name": "Prueba poscoital (Sims-Huhner)",
+      "component": "Postcoital test",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "prueba rapida ag duo deteccion covid 19 influenza a b",
+      "item_id": "5ffe08f1-974f-59b4-b77f-d3259eeb90f6",
+      "canonical_name": "Prueba rápida de antígenos de COVID-19 e influenza A/B",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PRUEBA RÁPIDA AG DUO DETECCIÓN COVID-19/INFLUENZA A/B"
+      }
+    },
+    {
+      "alias": "renina activada en plasma",
+      "item_id": "6a7f43f3-ec9d-5fb0-8e09-aff84d221006",
+      "canonical_name": "Renina activa en plasma",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara renina activada en plasma. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "RENINA ACTIVADA EN PLASMA"
+      },
+      "source_attributes": {
+        "specimen_code": "plasma"
+      }
+    },
+    {
+      "alias": "renina y aldosterona",
+      "item_id": "900dba07-d2ae-554e-bb65-527f0f74e061",
+      "canonical_name": "Renina y aldosterona",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara ambas mediciones en un pedido. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "RENINA Y ALDOSTERONA"
+      }
+    },
+    {
+      "alias": "talio en sangre",
+      "item_id": "cce8205e-e423-5647-b07b-8ff5fde53baf",
+      "canonical_name": "Talio en sangre",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara sangre; sin código de muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "TALIO EN SANGRE"
+      }
+    },
+    {
+      "alias": "test prenatal no invasivo nipt aneuploidias y microdeleciones",
+      "item_id": "8755d806-537a-5ea9-8cc5-0f37d6f9d1f2",
+      "canonical_name": "Test prenatal no invasivo (NIPT) de aneuploidías y microdeleciones",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "TEST PRENATAL NO INVASIVO (NIPT), ANEUPLOIDÍAS Y MICRODELECIONES"
+      }
+    },
+    {
+      "alias": "tiempo de protrombina dilucion",
+      "item_id": "1fd18a98-35f9-5111-8527-08fd2960d7aa",
+      "canonical_name": "Tiempo de protrombina con dilución",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara dilución. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "TIEMPO DE PROTROMBINA (DILUCIÓN)"
+      }
+    },
+    {
+      "alias": "tiempo de tromboplastina parcial activado dilucion",
+      "item_id": "4c17e3ec-74a7-53ef-91a9-58931d9e4aaa",
+      "canonical_name": "Tiempo de tromboplastina parcial activado con dilución",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara dilución. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "TIEMPO DE TROMBOPLASTINA PARCIAL ACTIVADO (DILUCIÓN)"
+      }
+    },
+    {
+      "alias": "prueba hiposmotica",
+      "item_id": "9763c58b-d42d-58fd-a10d-34b02ca878f0",
+      "canonical_name": "Prueba hiposmótica",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal (semen). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "27bcf56b-99bd-585e-ad98-ffbe26b7e43a",
+      "expected_rows": 2,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PRUEBA HIPOSMÓTICA"
+      }
+    },
+    {
+      "alias": "prueba post coital sims huhner",
+      "item_id": "41d0f87b-8d3f-5c82-a27d-35483dc148ad",
+      "canonical_name": "Prueba poscoital (Sims-Huhner)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "27bcf56b-99bd-585e-ad98-ffbe26b7e43a",
+      "expected_rows": 2,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PRUEBA POST-COITAL (SIMS-HUHNER)"
+      }
+    }
+  ]
+}

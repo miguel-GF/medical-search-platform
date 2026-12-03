@@ -1,0 +1,267 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:20",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "dd847505be35cc9da3427af0549253736ba10864885af9f8d433f49f465259c8",
+  "definition_sha256": "cd6ae8b755581470d72a4cd5349b9bc023ed17fe6dc29903f14eab00ea900347",
+  "new_concepts": [
+    {
+      "item_id": "e7d1ab6f-bebe-5010-9f0f-ebe6f6285e13",
+      "canonical_name": "Microarreglo prenatal (CytoScan Optima)",
+      "component": "Chromosomal microarray, prenatal",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "e23699f7-b5b0-54c1-8964-b93ebe56e04d",
+      "canonical_name": "Panel de cáncer de mama BRCA1 y BRCA2",
+      "component": "BRCA1 and BRCA2",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "0eac5c74-7101-5ec7-a5df-d71d0e139b73",
+      "canonical_name": "Panel de cáncer hereditario por NGS",
+      "component": "Hereditary cancer NGS panel",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "ddbcb94e-ea0b-544c-9f18-c43859d6fad2",
+      "canonical_name": "Panel de cáncer de mama y ovario por NGS",
+      "component": "Breast and ovarian cancer NGS panel",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "91bedfa9-55f9-5e74-b741-2454a3d98216",
+      "canonical_name": "Panel de enfermedades de transmisión sexual (14 patógenos)",
+      "component": "STI multiplex panel",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "391c9372-e9e0-5c9d-83f5-fc9ad18e35ac",
+      "canonical_name": "Panel de úlceras genitales (7 patógenos)",
+      "component": "Genital ulcer multiplex panel",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "fe2cba2e-f896-5a68-9f78-57ee2a102bcd",
+      "canonical_name": "Cotesting en base líquida y genotipo de VPH",
+      "component": "Cervical cytology and HPV genotype",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal (errata «ygenotipo» en la fuente). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "d0b751fd-376e-5d6d-aa77-7f1e6dbc12f8",
+      "canonical_name": "Precipitinas de Aspergillus",
+      "component": "Aspergillus precipitins",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "22678d3d-c056-56c7-9597-669771af17ba",
+      "canonical_name": "Prueba de aliento para Helicobacter pylori",
+      "component": "Helicobacter pylori breath test",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "microarreglo prenatal cytoscan optima",
+      "item_id": "e7d1ab6f-bebe-5010-9f0f-ebe6f6285e13",
+      "canonical_name": "Microarreglo prenatal (CytoScan Optima)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "MICROARREGLO PRENATAL (CytoScan OPTIMA)"
+      }
+    },
+    {
+      "alias": "panel cancer de mama brca1 brca2",
+      "item_id": "e23699f7-b5b0-54c1-8964-b93ebe56e04d",
+      "canonical_name": "Panel de cáncer de mama BRCA1 y BRCA2",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PANEL CÁNCER DE MAMA BRCA1-BRCA2"
+      }
+    },
+    {
+      "alias": "panel cancer hereditario ngs",
+      "item_id": "0eac5c74-7101-5ec7-a5df-d71d0e139b73",
+      "canonical_name": "Panel de cáncer hereditario por NGS",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PANEL CANCER HEREDITARIO NGS"
+      }
+    },
+    {
+      "alias": "panel cancer mama ovario ngs",
+      "item_id": "ddbcb94e-ea0b-544c-9f18-c43859d6fad2",
+      "canonical_name": "Panel de cáncer de mama y ovario por NGS",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PANEL CANCER MAMA-OVARIO NGS"
+      }
+    },
+    {
+      "alias": "panel enfermedades transmision sexual 14 patogenos",
+      "item_id": "91bedfa9-55f9-5e74-b741-2454a3d98216",
+      "canonical_name": "Panel de enfermedades de transmisión sexual (14 patógenos)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PANEL ENFERMEDADES TRANSMISIÓN SEXUAL (14 PATÓGENOS)"
+      }
+    },
+    {
+      "alias": "panel ulceras genitales 7 patogenos",
+      "item_id": "391c9372-e9e0-5c9d-83f5-fc9ad18e35ac",
+      "canonical_name": "Panel de úlceras genitales (7 patógenos)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PANEL ÚLCERAS GENITALES (7 PATÓGENOS)"
+      }
+    },
+    {
+      "alias": "per cotesting base liquida ygenotipo vph",
+      "item_id": "fe2cba2e-f896-5a68-9f78-57ee2a102bcd",
+      "canonical_name": "Cotesting en base líquida y genotipo de VPH",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal (errata «ygenotipo» en la fuente). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PER.COTESTING BASE LÍQUIDA YGENOTIPO VPH"
+      }
+    },
+    {
+      "alias": "precipitinas de aspergillus",
+      "item_id": "d0b751fd-376e-5d6d-aa77-7f1e6dbc12f8",
+      "canonical_name": "Precipitinas de Aspergillus",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PRECIPITINAS DE ASPERGILLUS"
+      }
+    },
+    {
+      "alias": "prueba de aliento para helicobacter pylori",
+      "item_id": "22678d3d-c056-56c7-9597-669771af17ba",
+      "canonical_name": "Prueba de aliento para Helicobacter pylori",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PRUEBA DE ALIENTO PARA HELICOBACTER PYLORI"
+      }
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:14",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "95841c179b1d205d09ac07dd823c017f06d23d54e68b98cabb44c0fbf5fb6bc4",
+  "definition_sha256": "8a52b36d017355166a7d2ca593772cb908d35b21e70647fb983b0ae044bb585c",
+  "new_concepts": [
+    {
+      "item_id": "a65cba99-b649-533c-bd95-0a1c7d0fea5e",
+      "canonical_name": "Poliomavirus BK",
+      "component": "BK polyomavirus",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin técnica ni muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "09e90bb8-67ef-524b-b981-50611c443142",
+      "canonical_name": "Proteínas totales y relación A/G",
+      "component": "Total protein and albumin/globulin ratio",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara ambas mediciones en un pedido. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "740fbb04-094f-5d46-b9a5-7063b69e3225",
+      "canonical_name": "Prueba cuádruple de marcadores en suero materno",
+      "component": "Maternal serum quad screen",
+      "specimen_code": "serum",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara prueba cuádruple en suero materno. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "0a83cc73-4ce1-5f07-8968-629e29e6c7f6",
+      "canonical_name": "QuantiFERON-TB Gold",
+      "component": "QuantiFERON-TB Gold",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara el ensayo QuantiFERON-TB Gold; se mantiene distinto del IGRA genérico. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "6b281be3-90c2-5c63-b781-07a5b13c6d0e",
+      "canonical_name": "Quantose",
+      "component": "Quantose",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara Quantose. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "df14c138-8fdc-54d3-9a05-87ae48cd9618",
+      "canonical_name": "Reacciones febriles",
+      "component": "Febrile agglutinins",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara reacciones febriles. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "f7048534-f676-5d9e-aa3d-8e412403f664",
+      "canonical_name": "Renina cuantitativa",
+      "component": "Renin, quantitative",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cuantificación de renina; no se sustituye por actividad de renina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "104858b8-2c0b-51ff-94de-447ff95bd9fb",
+      "canonical_name": "Renina",
+      "component": "Renin",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN titula renina sin calificador; el plasma con EDTA queda en su contexto. No se sustituye por actividad de renina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "de93d9b3-566e-5f15-9a37-960ab26033a5",
+      "canonical_name": "Rotavirus",
+      "component": "Rotavirus",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin técnica ni muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "poliomavirus bk",
+      "item_id": "a65cba99-b649-533c-bd95-0a1c7d0fea5e",
+      "canonical_name": "Poliomavirus BK",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin técnica ni muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": " POLIOMAVIRUS BK"
+      }
+    },
+    {
+      "alias": "proteinas totales y rel a g",
+      "item_id": "09e90bb8-67ef-524b-b981-50611c443142",
+      "canonical_name": "Proteínas totales y relación A/G",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara ambas mediciones en un pedido. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "PROTEINAS TOTALES Y REL A  G"
+      }
+    },
+    {
+      "alias": "prueba cuadruple marcador en suero materno",
+      "item_id": "740fbb04-094f-5d46-b9a5-7063b69e3225",
+      "canonical_name": "Prueba cuádruple de marcadores en suero materno",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara prueba cuádruple en suero materno. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "PRUEBA CUADRUPLE MARCADOR EN SUERO MATERNO"
+      },
+      "source_attributes": {
+        "specimen_code": "serum"
+      }
+    },
+    {
+      "alias": "quantiferon tb gold",
+      "item_id": "0a83cc73-4ce1-5f07-8968-629e29e6c7f6",
+      "canonical_name": "QuantiFERON-TB Gold",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara el ensayo QuantiFERON-TB Gold; se mantiene distinto del IGRA genérico. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "QUANTIFERON TB GOLD"
+      }
+    },
+    {
+      "alias": "quantose",
+      "item_id": "6b281be3-90c2-5c63-b781-07a5b13c6d0e",
+      "canonical_name": "Quantose",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara Quantose. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "QUANTOSE"
+      }
+    },
+    {
+      "alias": "reacciones febriles",
+      "item_id": "df14c138-8fdc-54d3-9a05-87ae48cd9618",
+      "canonical_name": "Reacciones febriles",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara reacciones febriles. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "REACCIONES FEBRILES"
+      }
+    },
+    {
+      "alias": "renina cuantificacion",
+      "item_id": "f7048534-f676-5d9e-aa3d-8e412403f664",
+      "canonical_name": "Renina cuantitativa",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cuantificación de renina; no se sustituye por actividad de renina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "RENINA (CUANTIFICACION)"
+      }
+    },
+    {
+      "alias": "renina",
+      "item_id": "104858b8-2c0b-51ff-94de-447ff95bd9fb",
+      "canonical_name": "Renina",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN titula renina sin calificador; el plasma con EDTA queda en su contexto. No se sustituye por actividad de renina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "Renina"
+      }
+    },
+    {
+      "alias": "rotavirus",
+      "item_id": "de93d9b3-566e-5f15-9a37-960ab26033a5",
+      "canonical_name": "Rotavirus",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin técnica ni muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ROTAVIRUS"
+      }
+    }
+  ]
+}

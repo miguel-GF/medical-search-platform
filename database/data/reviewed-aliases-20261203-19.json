@@ -1,0 +1,261 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:19",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "263e026a728bf78c114f13336f9ee6bdece277eea49573f043ba7b0abcfa80fe",
+  "definition_sha256": "2976e6f8b4fbaaa50019cce7246dfd8caa78ec3dd58768fdff2a8be0c63075a3",
+  "new_concepts": [
+    {
+      "item_id": "5083edcd-4eb1-51c7-9785-e7bbd4c3689a",
+      "canonical_name": "Drogas de abuso en cabello",
+      "component": "Drugs of abuse, hair",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cabello. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "459da1a9-00e5-5a16-adf4-e5376f364320",
+      "canonical_name": "Anticuerpos contra canales de calcio dependientes de voltaje",
+      "component": "Voltage-gated calcium channel antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "8926893c-0642-5003-8d24-17771483daf2",
+      "canonical_name": "Cociente sFlt-1/PlGF",
+      "component": "sFlt-1/PlGF ratio",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "00dd4d7a-48c2-55b6-be25-5450e5ce44c8",
+      "canonical_name": "Anfetaminas cuantitativas en suero",
+      "component": "Amphetamines",
+      "specimen_code": "serum",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara suero. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "77593290-ec19-51e0-851b-70d5c46e3356",
+      "canonical_name": "Galactosa neonatal en sangre seca",
+      "component": "Galactose, neonatal",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara sangre seca; sin código de muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "260134a4-c722-5d92-9f55-f78cf1fd778e",
+      "canonical_name": "Inmunofenotipo plaquetario",
+      "component": "Platelet immunophenotyping",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "7938df74-0b0c-5d55-a09f-7e88e3496f36",
+      "canonical_name": "Microarreglo genómico en producto de aborto (CytoScan HD)",
+      "component": "Chromosomal microarray, products of conception",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "54b76464-ebd1-5821-9a8b-50ccdb72ff91",
+      "canonical_name": "Microarreglo genómico (CytoScan HD)",
+      "component": "Chromosomal microarray",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "antidoping en cabello drogas en cabello",
+      "item_id": "5083edcd-4eb1-51c7-9785-e7bbd4c3689a",
+      "canonical_name": "Drogas de abuso en cabello",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cabello. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "ANTIDOPING EN CABELLO (DROGAS EN CABELLO)"
+      }
+    },
+    {
+      "alias": "autoac canales de calcio activados por voltaje",
+      "item_id": "459da1a9-00e5-5a16-adf4-e5376f364320",
+      "canonical_name": "Anticuerpos contra canales de calcio dependientes de voltaje",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "AUTOAC CANALES DE CALCIO ACTIVADOS POR VOLTAJE"
+      }
+    },
+    {
+      "alias": "cadenas ligeras kappa y lambda libres en suero",
+      "item_id": "aaf62980-2098-5132-8adb-7a3b104c83e3",
+      "canonical_name": "Cadenas ligeras libres kappa y lambda en suero",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Mismo pedido que el concepto existente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "CADENAS LIGERAS KAPPA Y LAMBDA LIBRES EN SUERO"
+      },
+      "source_attributes": {
+        "specimen_code": "serum"
+      }
+    },
+    {
+      "alias": "cociente sflt 1 plgf pronostico de preeclampsia",
+      "item_id": "8926893c-0642-5003-8d24-17771483daf2",
+      "canonical_name": "Cociente sFlt-1/PlGF",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "COCIENTE sFlt 1/PlGF (PRONÓSTICO DE PREECLAMPSIA)"
+      }
+    },
+    {
+      "alias": "cuantificacion de anfetaminas en suero",
+      "item_id": "00dd4d7a-48c2-55b6-be25-5450e5ce44c8",
+      "canonical_name": "Anfetaminas cuantitativas en suero",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara suero. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "CUANTIFICACIÓN DE ANFETAMINAS EN SUERO"
+      },
+      "source_attributes": {
+        "specimen_code": "serum"
+      }
+    },
+    {
+      "alias": "galactosa neonatal en sangre seca",
+      "item_id": "77593290-ec19-51e0-851b-70d5c46e3356",
+      "canonical_name": "Galactosa neonatal en sangre seca",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara sangre seca; sin código de muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "GALACTOSA NEONATAL EN SANGRE SECA"
+      }
+    },
+    {
+      "alias": "inmunofenotipo plaquetario",
+      "item_id": "260134a4-c722-5d92-9f55-f78cf1fd778e",
+      "canonical_name": "Inmunofenotipo plaquetario",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "INMUNOFENOTIPO PLAQUETARIO"
+      }
+    },
+    {
+      "alias": "microarray en producto de aborto cytoscan hd",
+      "item_id": "7938df74-0b0c-5d55-a09f-7e88e3496f36",
+      "canonical_name": "Microarreglo genómico en producto de aborto (CytoScan HD)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "MICROARRAY EN PRODUCTO DE ABORTO (CYTOSCAN HD)"
+      }
+    },
+    {
+      "alias": "microarray genomico cytoscan hd",
+      "item_id": "54b76464-ebd1-5821-9a8b-50ccdb72ff91",
+      "canonical_name": "Microarreglo genómico (CytoScan HD)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "MICROARRAY GENOMICO (CYTOSCAN HD)"
+      }
+    }
+  ]
+}

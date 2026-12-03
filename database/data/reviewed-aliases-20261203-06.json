@@ -1,0 +1,276 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:06",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "5a084168f8b07704de4ba3a983f4ca88d7f372093ca1d325d4ca4fb7d2abe419",
+  "definition_sha256": "6e5f437a9cb85626c98b50e1757cb5a707dbe182b2ca7e1f63c71b7dd318e2c7",
+  "new_concepts": [
+    {
+      "item_id": "3e0b543f-9621-5aa6-ba0d-87321fc82d96",
+      "canonical_name": "Anticuerpos anti-Brucella spp. por rosa de Bengala",
+      "component": "Brucella antibodies, Rose Bengal",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara Brucella spp. y la técnica rosa de Bengala. Distinto de los conceptos IgG/IgM/IgA y de 2-mercaptoetanol. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "4e30def9-76c4-5412-afe8-499eb49f4a70",
+      "canonical_name": "Anticuerpos anti-Brucella spp. por 2-mercaptoetanol",
+      "component": "Brucella antibodies, 2-mercaptoethanol",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara Brucella spp. y la prueba de 2-mercaptoetanol. Distinto de rosa de Bengala y de los isotipos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "2bbbcd90-961e-5273-9173-5f7c407144ab",
+      "canonical_name": "Anticuerpos anti-PM-Scl",
+      "component": "PM-Scl antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara anticuerpos anti-PM-Scl (PM-1). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "b81e5b0c-ec3c-5ae2-ba6f-15f9293c5fa6",
+      "canonical_name": "Anticuerpos contra poliovirus serotipos 1, 2 y 3",
+      "component": "Poliovirus 1, 2 and 3 antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara poliovirus y los tres serotipos; no se infiere isotipo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "b7a6e2bb-fa6b-5f9a-988a-a813cfe308b7",
+      "canonical_name": "Anticuerpos anti-receptor NMDA (NR1 y NR2)",
+      "component": "NMDA receptor NR1 and NR2 antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara receptor NMDA, subunidades NR1 y NR2, sin isotipo. Salud Digna ofrece aparte la versión IgG. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "4ac4b20a-edc2-5a21-9c34-68ef77a4be0c",
+      "canonical_name": "Anticuerpos IgG anti-receptor NMDA (NR1 y NR2)",
+      "component": "NMDA receptor NR1 and NR2 IgG antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara receptor NMDA, IgG, NR1 y NR2. Distinto de la versión sin isotipo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "ec71df78-ab31-5523-b6fc-7d54c018ce6e",
+      "canonical_name": "Anticuerpos antiplaquetarios",
+      "component": "Platelet antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara anticuerpos antiplaquetarios; no se infiere directo ni indirecto. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "c6bafc16-b280-5c52-a565-16ec917a363f",
+      "canonical_name": "Anticuerpos cuantitativos anti-SARS-CoV-2",
+      "component": "SARS-CoV-2 antibodies, quantitative",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cuantificación de anticuerpos contra SARS-CoV-2 sin isotipo ni antígeno; el concepto conserva esa imprecisión y no se fusiona con el IgG existente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "e6951b8c-19cd-5358-b67a-c505a7a6fb8e",
+      "canonical_name": "Antígeno CA 21.1",
+      "component": "CA 21.1 antigen",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara el antígeno CA 21.1 (marcador pulmonar). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "ac anti brucella ssp rosa de bengala",
+      "item_id": "3e0b543f-9621-5aa6-ba0d-87321fc82d96",
+      "canonical_name": "Anticuerpos anti-Brucella spp. por rosa de Bengala",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara Brucella spp. y la técnica rosa de Bengala. Distinto de los conceptos IgG/IgM/IgA y de 2-mercaptoetanol. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "AC. ANTI-BRUCELLA SSP -ROSA DE BENGALA-"
+      }
+    },
+    {
+      "alias": "anticuerpos anti brucella spp 2 mercapto etanol",
+      "item_id": "4e30def9-76c4-5412-afe8-499eb49f4a70",
+      "canonical_name": "Anticuerpos anti-Brucella spp. por 2-mercaptoetanol",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara Brucella spp. y la prueba de 2-mercaptoetanol. Distinto de rosa de Bengala y de los isotipos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI BRUCELLA SPP. (2 MERCAPTO ETANOL)"
+      }
+    },
+    {
+      "alias": "anticuerpos anti pm scl pm 1",
+      "item_id": "2bbbcd90-961e-5273-9173-5f7c407144ab",
+      "canonical_name": "Anticuerpos anti-PM-Scl",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara anticuerpos anti-PM-Scl (PM-1). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI PM - SCL (PM-1)"
+      }
+    },
+    {
+      "alias": "anticuerpos anti poliovirus serotipos 1 2 3",
+      "item_id": "b81e5b0c-ec3c-5ae2-ba6f-15f9293c5fa6",
+      "canonical_name": "Anticuerpos contra poliovirus serotipos 1, 2 y 3",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara poliovirus y los tres serotipos; no se infiere isotipo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI POLIOVIRUS SEROTIPOS 1,2,3"
+      }
+    },
+    {
+      "alias": "anticuerpos anti receptor nmda nr1 y nr2",
+      "item_id": "b7a6e2bb-fa6b-5f9a-988a-a813cfe308b7",
+      "canonical_name": "Anticuerpos anti-receptor NMDA (NR1 y NR2)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara receptor NMDA, subunidades NR1 y NR2, sin isotipo. Salud Digna ofrece aparte la versión IgG. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI RECEPTOR  NMDA (NR1 Y NR2)"
+      }
+    },
+    {
+      "alias": "ac anti receptor nmda igg nr1 y nr2 anti neuronal",
+      "item_id": "4ac4b20a-edc2-5a21-9c34-68ef77a4be0c",
+      "canonical_name": "Anticuerpos IgG anti-receptor NMDA (NR1 y NR2)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara receptor NMDA, IgG, NR1 y NR2. Distinto de la versión sin isotipo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "Ac. Anti-Receptor NMDA IgG NR1 y NR2 Anti Neuronal"
+      }
+    },
+    {
+      "alias": "anticuerpos antiplaquetarios",
+      "item_id": "ec71df78-ab31-5523-b6fc-7d54c018ce6e",
+      "canonical_name": "Anticuerpos antiplaquetarios",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara anticuerpos antiplaquetarios; no se infiere directo ni indirecto. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTIPLAQUETARIOS"
+      }
+    },
+    {
+      "alias": "anticuerpos cuantitativos anti sars cov 2 covid 19",
+      "item_id": "c6bafc16-b280-5c52-a565-16ec917a363f",
+      "canonical_name": "Anticuerpos cuantitativos anti-SARS-CoV-2",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cuantificación de anticuerpos contra SARS-CoV-2 sin isotipo ni antígeno; el concepto conserva esa imprecisión y no se fusiona con el IgG existente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS CUANTITATIVOS ANTI SARS-COV-2 COVID 19"
+      }
+    },
+    {
+      "alias": "antigeno ca 21 1 pulmon",
+      "item_id": "e6951b8c-19cd-5358-b67a-c505a7a6fb8e",
+      "canonical_name": "Antígeno CA 21.1",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara el antígeno CA 21.1 (marcador pulmonar). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTIGENO CA 21.1 --PULMON--"
+      }
+    }
+  ]
+}

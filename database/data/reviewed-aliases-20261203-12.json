@@ -1,0 +1,293 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:12",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "99004fc4d961c18d6d828b76de61b6e1d7eff605c77da5b0ac8669fc2e762b2d",
+  "definition_sha256": "b7f10d7675ab2ddecd96f7ac78ba118bc6486dbdc705bc5f5645c50e642fff25",
+  "new_concepts": [
+    {
+      "item_id": "2ee2b8b4-8cce-5b7c-bf4d-dad697ce260f",
+      "canonical_name": "Prueba presuntiva de VIH",
+      "component": "HIV screening",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara prueba presuntiva de VIH; no se infiere generación, antígeno p24 ni técnica. Distinta de Western Blot y carga viral. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "9dd3a010-097f-59b3-b9a9-fe8c1ae5c16e",
+      "canonical_name": "Hormona de crecimiento, curva de 2 muestras",
+      "component": "Somatotropin, 2 samples",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara curva de 2 muestras; no se infiere estímulo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "eceeee73-f060-53c1-891a-ca3b58b8c934",
+      "canonical_name": "Hormona de crecimiento, curva de 3 muestras",
+      "component": "Somatotropin, 3 samples",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara curva de 3 muestras; no se infiere estímulo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "1daa4b91-a274-5731-af97-42e3d3c94ed1",
+      "canonical_name": "Hormona de crecimiento, curva de 4 muestras",
+      "component": "Somatotropin, 4 samples",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara curva de 4 muestras; no se infiere estímulo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "7db41a2b-c5df-5455-a3d3-c04717f5e1c0",
+      "canonical_name": "Índice ROMA",
+      "component": "ROMA index",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara índice ROMA (algoritmo HE4/CA-125); no se descompone. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "1b8d88fb-05e1-545e-ac1a-43e6123c1c17",
+      "canonical_name": "Prueba rápida de influenza A y B",
+      "component": "Influenza A and B, rapid test",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara prueba rápida de influenza A y B; no se infiere antígeno ni muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "d22581e9-86f6-59fa-ae3e-7ff9567bf2d9",
+      "canonical_name": "Inmunofenotipo integral de leucemias",
+      "component": "Leukemia immunophenotyping",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara inmunofenotipo integral de leucemias. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "a7c61ee7-8000-5a8d-a0ca-5fbc5eddc4cd",
+      "canonical_name": "Subclases de inmunoglobulina A (IgA1 e IgA2)",
+      "component": "IgA subclasses",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara subclases 1 y 2 de IgA. SEMIN usa el mismo título; el suero queda en su contexto. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "88b83d22-8b51-544c-a9ba-d401b5240af4",
+      "canonical_name": "Subclases de inmunoglobulina G (IgG1 a IgG4)",
+      "component": "IgG subclasses",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara las cuatro subclases de IgG. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "hiv presuntivo",
+      "item_id": "2ee2b8b4-8cce-5b7c-bf4d-dad697ce260f",
+      "canonical_name": "Prueba presuntiva de VIH",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara prueba presuntiva de VIH; no se infiere generación, antígeno p24 ni técnica. Distinta de Western Blot y carga viral. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "HIV PRESUNTIVO"
+      }
+    },
+    {
+      "alias": "hormona de crecimiento curva de 2 muestras",
+      "item_id": "9dd3a010-097f-59b3-b9a9-fe8c1ae5c16e",
+      "canonical_name": "Hormona de crecimiento, curva de 2 muestras",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara curva de 2 muestras; no se infiere estímulo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "HORMONA DE CRECIMIENTO CURVA DE 2 MUESTRAS"
+      }
+    },
+    {
+      "alias": "hormona de crecimiento curva de 3 muestras",
+      "item_id": "eceeee73-f060-53c1-891a-ca3b58b8c934",
+      "canonical_name": "Hormona de crecimiento, curva de 3 muestras",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara curva de 3 muestras; no se infiere estímulo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "HORMONA DE CRECIMIENTO CURVA DE 3 MUESTRAS"
+      }
+    },
+    {
+      "alias": "hormona de crecimiento curva de 4 muestras",
+      "item_id": "1daa4b91-a274-5731-af97-42e3d3c94ed1",
+      "canonical_name": "Hormona de crecimiento, curva de 4 muestras",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara curva de 4 muestras; no se infiere estímulo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "HORMONA DE CRECIMIENTO CURVA DE 4 MUESTRAS"
+      }
+    },
+    {
+      "alias": "indice roma",
+      "item_id": "7db41a2b-c5df-5455-a3d3-c04717f5e1c0",
+      "canonical_name": "Índice ROMA",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara índice ROMA (algoritmo HE4/CA-125); no se descompone. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": " INDICE ROMA"
+      }
+    },
+    {
+      "alias": "influenza a y b prueba rapida",
+      "item_id": "1b8d88fb-05e1-545e-ac1a-43e6123c1c17",
+      "canonical_name": "Prueba rápida de influenza A y B",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara prueba rápida de influenza A y B; no se infiere antígeno ni muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "INFLUENZA A Y B PRUEBA RAPIDA-"
+      }
+    },
+    {
+      "alias": "inmunofenotipo integral de leucemias",
+      "item_id": "d22581e9-86f6-59fa-ae3e-7ff9567bf2d9",
+      "canonical_name": "Inmunofenotipo integral de leucemias",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara inmunofenotipo integral de leucemias. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "INMUNOFENOTIPO INTEGRAL DE LEUCEMIAS"
+      }
+    },
+    {
+      "alias": "inmunoglobulina a iga subclases 1 y 2",
+      "item_id": "a7c61ee7-8000-5a8d-a0ca-5fbc5eddc4cd",
+      "canonical_name": "Subclases de inmunoglobulina A (IgA1 e IgA2)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara subclases 1 y 2 de IgA. SEMIN usa el mismo título; el suero queda en su contexto. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "INMUNOGLOBULINA A IGA SUBCLASES (1 y 2)"
+      }
+    },
+    {
+      "alias": "inmunoglobulina a iga subclases 1 y 2",
+      "item_id": "a7c61ee7-8000-5a8d-a0ca-5fbc5eddc4cd",
+      "canonical_name": "Subclases de inmunoglobulina A (IgA1 e IgA2)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara subclases 1 y 2 de IgA. SEMIN usa el mismo título; el suero queda en su contexto. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "Inmunoglobulina A (IgA) Subclases 1 y 2"
+      }
+    },
+    {
+      "alias": "inmunoglobulina g igg subclases 1 2 3 y 4",
+      "item_id": "88b83d22-8b51-544c-a9ba-d401b5240af4",
+      "canonical_name": "Subclases de inmunoglobulina G (IgG1 a IgG4)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara las cuatro subclases de IgG. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "INMUNOGLOBULINA G IgG SUBCLASES (1, 2, 3 Y 4)"
+      }
+    }
+  ]
+}

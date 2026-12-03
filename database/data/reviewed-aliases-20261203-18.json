@@ -1,0 +1,249 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:18",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "1d00951b450a9a8d03983f57fe911c55353868c62a173077801ac67a59565b7d",
+  "definition_sha256": "bc5dce4ad1e5261c812b0e76afdda5be02f5ad1110d616be6db50a1bb64ba8ac",
+  "new_concepts": [
+    {
+      "item_id": "c0f17595-500c-59c0-8361-4d4b6d1e1dab",
+      "canonical_name": "Microalbuminuria en orina ocasional",
+      "component": "Albumin, random urine",
+      "specimen_code": "urine",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN declara muestra ocasional y orina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "054da532-2296-52dc-8c4a-963fa1f4c9cd",
+      "canonical_name": "Oxiuros",
+      "component": "Enterobius vermicularis",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: búsqueda de oxiuros con cinta adhesiva. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "897cb049-74d0-53bd-8f27-4db9f2945d9a",
+      "canonical_name": "Anticuerpos IgG e IgM contra SARS-CoV-2",
+      "component": "SARS-CoV-2 IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN declara IgG e IgM; distinto del concepto IgG y del perfil con antígeno S. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "5e9cae47-ca83-5e86-a149-5a685d7edef8",
+      "canonical_name": "Anticuerpos antieritrocitarios",
+      "component": "Erythrocyte antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "36ae4a35-5639-5124-afa8-9c4bd5701f65",
+      "canonical_name": "IgE específica contra trigo",
+      "component": "Wheat IgE",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "10fba906-94ea-5cb1-87be-60d3c22b402c",
+      "canonical_name": "Anticuerpos IgG contra Streptococcus pneumoniae (23 serotipos)",
+      "component": "Streptococcus pneumoniae IgG antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "6287e81c-e761-56d6-af73-f921ba419014",
+      "canonical_name": "Agregación plaquetaria en plasma",
+      "component": "Platelet aggregation",
+      "specimen_code": "plasma",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara plasma. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "microalbuminuria en muestra ocasional",
+      "item_id": "c0f17595-500c-59c0-8361-4d4b6d1e1dab",
+      "canonical_name": "Microalbuminuria en orina ocasional",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN declara muestra ocasional y orina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "sample_type"
+        ],
+        "value": "5 ml de Orina. Refrigerado"
+      },
+      "source_attributes": {
+        "specimen_code": "urine"
+      }
+    },
+    {
+      "alias": "oxiuros",
+      "item_id": "054da532-2296-52dc-8c4a-963fa1f4c9cd",
+      "canonical_name": "Oxiuros",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: búsqueda de oxiuros con cinta adhesiva. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "Oxiuros"
+      }
+    },
+    {
+      "alias": "prueba diagnostica confirmatoria sars cov 2 covid 19 por pcr",
+      "item_id": "dd018aa7-8f27-5485-8332-e590ed544249",
+      "canonical_name": "PRUEBA COVID-19 POR PCR",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: PCR diagnóstica de SARS-CoV-2; corresponde al concepto existente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PRUEBA Diagnostica CONFIRMATORIA SARS-CoV-2 (COVID-19) por PCR"
+      }
+    },
+    {
+      "alias": "prueba inmunologica de embarazo prueba de embarazo pie",
+      "item_id": "6ecf9692-d308-5a8e-a429-70523b791dd0",
+      "canonical_name": "Prueba de embarazo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: prueba inmunológica de embarazo en suero u orina; corresponde al concepto existente sin muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "PRUEBA INMUNOLOGICA DE EMBARAZO (Prueba de embarazo / PIE)"
+      }
+    },
+    {
+      "alias": "sars cov 2 covid 19 igg igm",
+      "item_id": "897cb049-74d0-53bd-8f27-4db9f2945d9a",
+      "canonical_name": "Anticuerpos IgG e IgM contra SARS-CoV-2",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN declara IgG e IgM; distinto del concepto IgG y del perfil con antígeno S. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "SARS-COV-2 (COVID 19) IGG/IGM"
+      }
+    },
+    {
+      "alias": "ac anti eritrocitarios",
+      "item_id": "5e9cae47-ca83-5e86-a149-5a685d7edef8",
+      "canonical_name": "Anticuerpos antieritrocitarios",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "AC ANTI-ERITROCITARIOS"
+      }
+    },
+    {
+      "alias": "ac ige a trigo",
+      "item_id": "36ae4a35-5639-5124-afa8-9c4bd5701f65",
+      "canonical_name": "IgE específica contra trigo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "AC IGE A TRIGO"
+      }
+    },
+    {
+      "alias": "ac igg streptococcus pneumoniae 23 serotipos",
+      "item_id": "10fba906-94ea-5cb1-87be-60d3c22b402c",
+      "canonical_name": "Anticuerpos IgG contra Streptococcus pneumoniae (23 serotipos)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título literal. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "AC IgG STREPTOCOCCUS PNEUMONIAE (23 SEROTIPOS)"
+      }
+    },
+    {
+      "alias": "agregacion plaquetaria en plasma",
+      "item_id": "6287e81c-e761-56d6-af73-f921ba419014",
+      "canonical_name": "Agregación plaquetaria en plasma",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara plasma. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "edad5c4c-9cb7-5098-bb6d-4d9f58907cbc",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "AGREGACIÓN PLAQUETARIA EN PLASMA"
+      },
+      "source_attributes": {
+        "specimen_code": "plasma"
+      }
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:07",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "e2e249c3ce4edd901565229dbff080c3bdeb2587d77bf921937d7be22ecf9d8d",
+  "definition_sha256": "13910eaa10660f8a07ac510e344b0682289efc00aed759cf5b62aa2dc61f5aa8",
+  "new_concepts": [
+    {
+      "item_id": "5801a10f-5684-5273-b366-074004de77b9",
+      "canonical_name": "Antígeno NS1 y anticuerpos IgG e IgM contra dengue",
+      "component": "Dengue NS1 antigen and IgG/IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara en un pedido antígeno NS1 e isotipos IgG e IgM de dengue; se conservan juntos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "4c070a87-fac8-5fe0-98c6-f6d6bbc8024c",
+      "canonical_name": "Apolipoproteína E (APOE) asociada con Alzheimer",
+      "component": "Apolipoprotein E",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara APOE con la indicación Alzheimer; no se infiere genotipo ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "cd1c4cf1-1f9a-5194-85ee-a2157e0a1ea4",
+      "canonical_name": "Aquaporina (neuromielitis óptica)",
+      "component": "Aquaporin",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara aquaporina con la indicación neuromielitis óptica; no se infiere tipo 4 ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "f6024daf-8607-58ee-ad3c-5275048e4c5a",
+      "canonical_name": "Búsqueda microscópica de bacilos ácido-alcohol resistentes en 1 muestra de esputo",
+      "component": "Acid-fast bacilli",
+      "specimen_code": "sputum",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara BAAR, esputo y una muestra. Completa los conceptos existentes de 2 y 3 muestras. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "867e8a2d-e34c-56c9-959f-c0ea8c9d3a17",
+      "canonical_name": "Bilirrubinas",
+      "component": "Bilirubin",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título plural sin fracciones; el concepto conserva el pedido y no se sustituye por bilirrubina total, directa o indirecta. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "0700cb33-6024-51be-90fd-a4e9b63c38c9",
+      "canonical_name": "Calcio",
+      "component": "Calcium",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin calificador. No se infiere total, ionizado ni muestra; distinto de los conceptos de calcio ionizado y en orina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "cfc44586-ee4c-59ae-8d53-53a13e596701",
+      "canonical_name": "Capacidad de fijación de hierro",
+      "component": "Iron binding capacity",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin calificador; no se infiere total ni latente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "541a9ab2-ab64-5119-815c-d89a8ce05274",
+      "canonical_name": "Catecolaminas urinarias",
+      "component": "Catecholamines",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara catecolaminas urinarias; no se infiere tiempo de recolección. Distinto de catecolaminas totales en plasma. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "d2e9aa2a-632d-58ed-b280-e8af74781cf3",
+      "canonical_name": "Células CD57",
+      "component": "CD57 cells",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara CD57. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "antigeno dengue ns1 igg e igm",
+      "item_id": "5801a10f-5684-5273-b366-074004de77b9",
+      "canonical_name": "Antígeno NS1 y anticuerpos IgG e IgM contra dengue",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara en un pedido antígeno NS1 e isotipos IgG e IgM de dengue; se conservan juntos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTIGENO DENGUE NS1 IGG E IGM"
+      }
+    },
+    {
+      "alias": "apolipoproteina e apoe asociada con alzheimer",
+      "item_id": "4c070a87-fac8-5fe0-98c6-f6d6bbc8024c",
+      "canonical_name": "Apolipoproteína E (APOE) asociada con Alzheimer",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara APOE con la indicación Alzheimer; no se infiere genotipo ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "APOLIPOPROTEINA E (APOE) ASOCIADA CON ALZHEIMER"
+      }
+    },
+    {
+      "alias": "aquaporina neuromielitis optica",
+      "item_id": "cd1c4cf1-1f9a-5194-85ee-a2157e0a1ea4",
+      "canonical_name": "Aquaporina (neuromielitis óptica)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara aquaporina con la indicación neuromielitis óptica; no se infiere tipo 4 ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "AQUAPORINA (NEUROMIELITIS OPTICA)"
+      }
+    },
+    {
+      "alias": "baar en esputo 1 muestra expectoracion",
+      "item_id": "f6024daf-8607-58ee-ad3c-5275048e4c5a",
+      "canonical_name": "Búsqueda microscópica de bacilos ácido-alcohol resistentes en 1 muestra de esputo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara BAAR, esputo y una muestra. Completa los conceptos existentes de 2 y 3 muestras. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "BAAR EN ESPUTO 1 MUESTRA --EXPECTORACION--"
+      },
+      "source_attributes": {
+        "specimen_code": "sputum"
+      }
+    },
+    {
+      "alias": "bilirrubinas",
+      "item_id": "867e8a2d-e34c-56c9-959f-c0ea8c9d3a17",
+      "canonical_name": "Bilirrubinas",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título plural sin fracciones; el concepto conserva el pedido y no se sustituye por bilirrubina total, directa o indirecta. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "BILIRRUBINAS"
+      }
+    },
+    {
+      "alias": "calcio",
+      "item_id": "0700cb33-6024-51be-90fd-a4e9b63c38c9",
+      "canonical_name": "Calcio",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin calificador. No se infiere total, ionizado ni muestra; distinto de los conceptos de calcio ionizado y en orina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CALCIO"
+      }
+    },
+    {
+      "alias": "capacidad de fijacion de hierro",
+      "item_id": "cfc44586-ee4c-59ae-8d53-53a13e596701",
+      "canonical_name": "Capacidad de fijación de hierro",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin calificador; no se infiere total ni latente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CAPACIDAD DE FIJACION DE HIERRO"
+      }
+    },
+    {
+      "alias": "catecolaminas urinarias",
+      "item_id": "541a9ab2-ab64-5119-815c-d89a8ce05274",
+      "canonical_name": "Catecolaminas urinarias",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara catecolaminas urinarias; no se infiere tiempo de recolección. Distinto de catecolaminas totales en plasma. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CATECOLAMINAS URINARIAS"
+      }
+    },
+    {
+      "alias": "cd 57",
+      "item_id": "d2e9aa2a-632d-58ed-b280-e8af74781cf3",
+      "canonical_name": "Células CD57",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara CD57. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CD-57"
+      }
+    }
+  ]
+}

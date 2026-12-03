@@ -1,0 +1,293 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:09",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "2f6e147b571cd178f088c6e2e4708d4dc14b7554a795a28f6af05e107e669c1c",
+  "definition_sha256": "94e1294aa3b0e20d5cfad8f37fccac272cae78d7183399504cb4aafccb91183e",
+  "new_concepts": [
+    {
+      "item_id": "c372f3cc-0d24-563a-a3b1-9635c03a84ba",
+      "canonical_name": "Cultivo de manos (empresas)",
+      "component": "Hand culture",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cultivo de manos con fines laborales. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "0cde3885-43a2-54ee-bbef-3fca8fe94e71",
+      "canonical_name": "Cultivo de Mycobacterium spp. (cualquier fluido)",
+      "component": "Mycobacterium culture",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cultivo de Mycobacterium spp. en cualquier fluido; no se elige muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "ef94f7e5-ce27-501c-ad85-a225210d81db",
+      "canonical_name": "Cultivo de Mycoplasma hominis y Ureaplasma urealyticum",
+      "component": "Mycoplasma hominis and Ureaplasma urealyticum culture",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara ambos organismos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "dc412351-4b61-59b6-8401-bf858d220063",
+      "canonical_name": "Cultivo de uñas",
+      "component": "Nail culture",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cultivo de uñas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "1772dee3-e98b-5d72-ba5b-2c46ce674a3e",
+      "canonical_name": "Cultivo de muestras diversas",
+      "component": "Culture, other specimen",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título «cultivo diversos» designa muestras no listadas; no se elige muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "ac2bf7db-2fe5-5be9-868e-34aa87977b59",
+      "canonical_name": "Cultivo faríngeo para manipuladores de alimentos",
+      "component": "Throat culture, food handlers",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cultivo faríngeo con fin laboral; se mantiene separado del cultivo faríngeo general. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "3319bff5-c185-52fa-ba13-7a8a74ec0133",
+      "canonical_name": "Cultivo de exudado faríngeo",
+      "component": "Throat culture",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara exudado faríngeo y cultivo faríngeo. SEMIN usa cultivo de exudado faríngeo con hisopo; mismo pedido. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "8b57b393-c7a7-520e-b9eb-e41262fdf5ff",
+      "canonical_name": "Curva de tolerancia a la glucosa",
+      "component": "Glucose tolerance",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin duración ni número de tomas; distinto de las curvas de 5 horas y cada 30 minutos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "c04845aa-6a1c-5612-88a3-36a2a59fb4bb",
+      "canonical_name": "Curva de tolerancia a la glucosa de 5 horas",
+      "component": "Glucose tolerance, 5 hours",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara 5 horas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "cultivo de manos empresas",
+      "item_id": "c372f3cc-0d24-563a-a3b1-9635c03a84ba",
+      "canonical_name": "Cultivo de manos (empresas)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cultivo de manos con fines laborales. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE MANOS - EMPRESAS"
+      }
+    },
+    {
+      "alias": "cultivo de mycobacterium spp cualquier fluido",
+      "item_id": "0cde3885-43a2-54ee-bbef-3fca8fe94e71",
+      "canonical_name": "Cultivo de Mycobacterium spp. (cualquier fluido)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cultivo de Mycobacterium spp. en cualquier fluido; no se elige muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE MYCOBACTERIUM SPP -CUALQUIER FLUIDO-"
+      }
+    },
+    {
+      "alias": "cultivo de mycoplasma m hominis u urealyticum",
+      "item_id": "ef94f7e5-ce27-501c-ad85-a225210d81db",
+      "canonical_name": "Cultivo de Mycoplasma hominis y Ureaplasma urealyticum",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara ambos organismos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE MYCOPLASMA (M. HOMINIS, U. UREALYTICUM)"
+      }
+    },
+    {
+      "alias": "cultivo de unas",
+      "item_id": "dc412351-4b61-59b6-8401-bf858d220063",
+      "canonical_name": "Cultivo de uñas",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cultivo de uñas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DE UÑAS"
+      }
+    },
+    {
+      "alias": "cultivo diversos",
+      "item_id": "1772dee3-e98b-5d72-ba5b-2c46ce674a3e",
+      "canonical_name": "Cultivo de muestras diversas",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título «cultivo diversos» designa muestras no listadas; no se elige muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO DIVERSOS"
+      }
+    },
+    {
+      "alias": "cultivo faringeo manipuladores de alimentos",
+      "item_id": "ac2bf7db-2fe5-5be9-868e-34aa87977b59",
+      "canonical_name": "Cultivo faríngeo para manipuladores de alimentos",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cultivo faríngeo con fin laboral; se mantiene separado del cultivo faríngeo general. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CULTIVO FARINGEO - MANIPULADORES DE ALIMENTOS"
+      }
+    },
+    {
+      "alias": "exudado faringeo cultivo faringeo",
+      "item_id": "3319bff5-c185-52fa-ba13-7a8a74ec0133",
+      "canonical_name": "Cultivo de exudado faríngeo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara exudado faríngeo y cultivo faríngeo. SEMIN usa cultivo de exudado faríngeo con hisopo; mismo pedido. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "EXUDADO FARINGEO --CULTIVO FARINGEO--"
+      }
+    },
+    {
+      "alias": "cultivo de exudado faringeo",
+      "item_id": "3319bff5-c185-52fa-ba13-7a8a74ec0133",
+      "canonical_name": "Cultivo de exudado faríngeo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara exudado faríngeo y cultivo faríngeo. SEMIN usa cultivo de exudado faríngeo con hisopo; mismo pedido. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "CULTIVO DE EXUDADO FARINGEO."
+      }
+    },
+    {
+      "alias": "curva de tolerancia a la glucosa",
+      "item_id": "8b57b393-c7a7-520e-b9eb-e41262fdf5ff",
+      "canonical_name": "Curva de tolerancia a la glucosa",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin duración ni número de tomas; distinto de las curvas de 5 horas y cada 30 minutos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CURVA DE TOLERANCIA A LA GLUCOSA"
+      }
+    },
+    {
+      "alias": "curva de tolerancia a la glucosa 5 hrs",
+      "item_id": "c04845aa-6a1c-5612-88a3-36a2a59fb4bb",
+      "canonical_name": "Curva de tolerancia a la glucosa de 5 horas",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara 5 horas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CURVA DE TOLERANCIA A LA GLUCOSA 5 HRS"
+      }
+    }
+  ]
+}

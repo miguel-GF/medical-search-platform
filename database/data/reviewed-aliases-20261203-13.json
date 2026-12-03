@@ -1,0 +1,236 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:13",
+  "research_date": "2026-12-03",
+  "scope": "8 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "1f1115b41806b575cdadbe12fbd25dfa7e08c26f013716aa6122c10ba1165aab",
+  "definition_sha256": "b11923ee8d8bee21c18df1a2d675879ca446cf5437347e1490a07ea42201be71",
+  "new_concepts": [
+    {
+      "item_id": "8f9ac6d7-a8bb-5226-828e-8a52004d93a0",
+      "canonical_name": "IgE específica contra Dermatophagoides pteronyssinus",
+      "component": "Dermatophagoides pteronyssinus IgE",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara IgE específica contra D. pteronyssinus (truncado en la fuente). Distinto de D. farinae. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "6eddede9-454a-5c73-8126-92e69a9d22e5",
+      "canonical_name": "Linfocitos CD3, CD4 y CD8",
+      "component": "CD3, CD4 and CD8 lymphocytes",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara las tres poblaciones. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "04ef5712-62cb-5d91-be64-303d686ef2f5",
+      "canonical_name": "Mutación 677 de metilentetrahidrofolato reductasa (MTHFR)",
+      "component": "MTHFR 677 variant",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara la mutación 677 de MTHFR. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "6eee9f77-2a10-58b1-bd9f-52008528b1a7",
+      "canonical_name": "Oxcarbazepina",
+      "component": "Oxcarbazepine",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara oxcarbazepina; no se infiere metabolito. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "04861f47-f725-59af-bc9a-72b2f8137d70",
+      "canonical_name": "Panel diarreico FilmArray",
+      "component": "Gastrointestinal pathogens panel",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara panel diarreico FilmArray (multiplex). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "ffeda823-172c-5561-b1aa-18c7c3f079a8",
+      "canonical_name": "Panel respiratorio FilmArray",
+      "component": "Respiratory pathogens panel",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara panel respiratorio FilmArray (multiplex). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "8445af2c-70cc-55b9-87fe-0f928c27ab77",
+      "canonical_name": "Plasmodium",
+      "component": "Plasmodium",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin técnica; no se infiere gota gruesa, antígeno ni anticuerpos. Distinto del concepto IgG de P. falciparum. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "ige especifica contra dermatophagoides pteronyssi",
+      "item_id": "8f9ac6d7-a8bb-5226-828e-8a52004d93a0",
+      "canonical_name": "IgE específica contra Dermatophagoides pteronyssinus",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara IgE específica contra D. pteronyssinus (truncado en la fuente). Distinto de D. farinae. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "IgE ESPECIFICA CONTRA DERMATOPHAGOIDES PTERONYSSI"
+      }
+    },
+    {
+      "alias": "linfocitos cd3 cd4 y cd8",
+      "item_id": "6eddede9-454a-5c73-8126-92e69a9d22e5",
+      "canonical_name": "Linfocitos CD3, CD4 y CD8",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara las tres poblaciones. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "LINFOCITOS CD3, CD4, Y CD8"
+      }
+    },
+    {
+      "alias": "metilentetrahidrofolatoreductasa mutacion 677 c",
+      "item_id": "04ef5712-62cb-5d91-be64-303d686ef2f5",
+      "canonical_name": "Mutación 677 de metilentetrahidrofolato reductasa (MTHFR)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara la mutación 677 de MTHFR. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "METILENTETRAHIDROFOLATOREDUCTASA (MUTACION 677-C)"
+      }
+    },
+    {
+      "alias": "musk tirocinasa musculo especifica",
+      "item_id": "bfcc7608-16e3-5636-96a0-46f039540e48",
+      "canonical_name": "Anticuerpos contra MuSK",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El pedido MuSK (tirosina cinasa músculo específica) de Salud Digna corresponde al concepto existente de anticuerpos contra MuSK; alias sólo para Salud Digna. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "MUSK (TIROCINASA MUSCULO ESPECIFICA)"
+      }
+    },
+    {
+      "alias": "oxcarbazepina",
+      "item_id": "6eee9f77-2a10-58b1-bd9f-52008528b1a7",
+      "canonical_name": "Oxcarbazepina",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara oxcarbazepina; no se infiere metabolito. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "OXCARBAZEPINA"
+      }
+    },
+    {
+      "alias": "panel diarreico film array",
+      "item_id": "04861f47-f725-59af-bc9a-72b2f8137d70",
+      "canonical_name": "Panel diarreico FilmArray",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara panel diarreico FilmArray (multiplex). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "PANEL DIARREICO FILM ARRAY"
+      }
+    },
+    {
+      "alias": "panel respiratorio film array",
+      "item_id": "ffeda823-172c-5561-b1aa-18c7c3f079a8",
+      "canonical_name": "Panel respiratorio FilmArray",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara panel respiratorio FilmArray (multiplex). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "PANEL RESPIRATORIO FILM ARRAY"
+      }
+    },
+    {
+      "alias": "plasmodium",
+      "item_id": "8445af2c-70cc-55b9-87fe-0f928c27ab77",
+      "canonical_name": "Plasmodium",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin técnica; no se infiere gota gruesa, antígeno ni anticuerpos. Distinto del concepto IgG de P. falciparum. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "PLASMODIUM"
+      }
+    }
+  ]
+}

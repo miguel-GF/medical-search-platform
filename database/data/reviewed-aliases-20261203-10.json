@@ -1,0 +1,295 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:10",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "a59240282d2672f49ff63f8420c2d64f45e80ebfb03dde681042e8fdcb9ab2a1",
+  "definition_sha256": "c7a33a1bef01e1dee76c54189c67cbdf994867663f69beebe8b244834ad8ce52",
+  "new_concepts": [
+    {
+      "item_id": "24910e91-6909-5209-aad4-c4c02aca9462",
+      "canonical_name": "Curva de tolerancia a la glucosa con tomas cada 30 minutos",
+      "component": "Glucose tolerance, every 30 minutes",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara tomas cada 30 minutos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "48af3c50-ddce-5240-95d7-aad37ba1bbfc",
+      "canonical_name": "Glucosa pre y post con carga",
+      "component": "Glucose pre and post load",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara glucosa antes y después con carga; no se infiere dosis ni tiempo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "8079bc77-7c2b-5c82-8939-c2957d4615cd",
+      "canonical_name": "Glucosa pre y post sin carga",
+      "component": "Glucose pre and post, no load",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara glucosa antes y después sin carga. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "2eac834b-e1bd-55ee-9046-b7b01eece9d7",
+      "canonical_name": "Depuración de creatinina en orina de 24 horas",
+      "component": "Creatinine renal clearance",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara depuración de creatinina y orina de 24 horas; no se asigna código de muestra porque el título usa plural. SEMIN titula depuración de creatinina y declara muestra de orina de 24 horas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "0e9be8ec-4b66-5d95-9cb8-e6d45d84632d",
+      "canonical_name": "Electroforesis de hemoglobina (detección de variantes)",
+      "component": "Hemoglobin variants",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara detección de variantes de hemoglobina por electroforesis. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "5c5fcb4f-8712-5586-9ad3-d05ea1b154c5",
+      "canonical_name": "Electroforesis de proteínas urinarias",
+      "component": "Protein electrophoresis, urine",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara proteínas urinarias; distinto de la electroforesis en suero. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "5f886a5b-0f82-5bb1-a5b4-9ecc337e45e9",
+      "canonical_name": "Electrolitos en orina ocasional (Na, K, Cl)",
+      "component": "Electrolytes, random urine",
+      "specimen_code": "urine",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara sodio, potasio y cloro en orina ocasional; se conservan juntos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "1fc308ad-11fb-59bf-b779-8533e588934d",
+      "canonical_name": "Espermocultivo",
+      "component": "Semen culture",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cultivo de semen. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "ac96ceb2-8003-5657-a30a-827a3ebe31f2",
+      "canonical_name": "Evaluación de cistina",
+      "component": "Cystine",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cistina; no se infiere muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "curva de tolerancia a la glucosa cada 30 min",
+      "item_id": "24910e91-6909-5209-aad4-c4c02aca9462",
+      "canonical_name": "Curva de tolerancia a la glucosa con tomas cada 30 minutos",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara tomas cada 30 minutos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CURVA DE TOLERANCIA A LA GLUCOSA CADA 30 MIN"
+      }
+    },
+    {
+      "alias": "glucosa pre y post con carga",
+      "item_id": "48af3c50-ddce-5240-95d7-aad37ba1bbfc",
+      "canonical_name": "Glucosa pre y post con carga",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara glucosa antes y después con carga; no se infiere dosis ni tiempo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "GLUCOSA PRE Y POST CON CARGA"
+      }
+    },
+    {
+      "alias": "glucosa pre y post sin carga",
+      "item_id": "8079bc77-7c2b-5c82-8939-c2957d4615cd",
+      "canonical_name": "Glucosa pre y post sin carga",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara glucosa antes y después sin carga. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "GLUCOSA PRE Y POST SIN CARGA"
+      }
+    },
+    {
+      "alias": "depuracion de creatinina en orinas de 24 hrs",
+      "item_id": "2eac834b-e1bd-55ee-9046-b7b01eece9d7",
+      "canonical_name": "Depuración de creatinina en orina de 24 horas",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara depuración de creatinina y orina de 24 horas; no se asigna código de muestra porque el título usa plural. SEMIN titula depuración de creatinina y declara muestra de orina de 24 horas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "DEPURACION DE CREATININA EN ORINAS DE 24 HRS"
+      }
+    },
+    {
+      "alias": "depuracion de creatinina",
+      "item_id": "2eac834b-e1bd-55ee-9046-b7b01eece9d7",
+      "canonical_name": "Depuración de creatinina en orina de 24 horas",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara depuración de creatinina y orina de 24 horas; no se asigna código de muestra porque el título usa plural. SEMIN titula depuración de creatinina y declara muestra de orina de 24 horas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "DEPURACION DE CREATININA"
+      }
+    },
+    {
+      "alias": "deteccion variantes hemoglobina electroforesis",
+      "item_id": "0e9be8ec-4b66-5d95-9cb8-e6d45d84632d",
+      "canonical_name": "Electroforesis de hemoglobina (detección de variantes)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara detección de variantes de hemoglobina por electroforesis. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "DETECCION VARIANTES HEMOGLOBINA (ELECTROFORESIS)"
+      }
+    },
+    {
+      "alias": "electroforesis de proteinas urinarias",
+      "item_id": "5c5fcb4f-8712-5586-9ad3-d05ea1b154c5",
+      "canonical_name": "Electroforesis de proteínas urinarias",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara proteínas urinarias; distinto de la electroforesis en suero. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ELECTROFORESIS DE PROTEINAS URINARIAS"
+      }
+    },
+    {
+      "alias": "electrolitos urinarios en orina ocasional na k cl",
+      "item_id": "5f886a5b-0f82-5bb1-a5b4-9ecc337e45e9",
+      "canonical_name": "Electrolitos en orina ocasional (Na, K, Cl)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara sodio, potasio y cloro en orina ocasional; se conservan juntos. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ELECTROLITOS URINARIOS EN ORINA OCASIONAL(Na,K,Cl)"
+      },
+      "source_attributes": {
+        "specimen_code": "urine"
+      }
+    },
+    {
+      "alias": "espermocultivo",
+      "item_id": "1fc308ad-11fb-59bf-b779-8533e588934d",
+      "canonical_name": "Espermocultivo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cultivo de semen. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ESPERMOCULTIVO"
+      }
+    },
+    {
+      "alias": "evaluacion de cistina",
+      "item_id": "ac96ceb2-8003-5657-a30a-827a3ebe31f2",
+      "canonical_name": "Evaluación de cistina",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cistina; no se infiere muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "Evaluación de Cistina"
+      }
+    }
+  ]
+}

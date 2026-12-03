@@ -1,0 +1,276 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:11",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "3b1ae6b69c69ea90e1bf6654920d508dbf3bc0ef7c05428b060d3a6bd7ae890d",
+  "definition_sha256": "409d44d4ea78814931ba73186a2bdbc2456d2bdae3fdebbff0971062dae84b1c",
+  "new_concepts": [
+    {
+      "item_id": "b910acb7-abb9-5126-8e42-b361d7944143",
+      "canonical_name": "Factor de von Willebrand",
+      "component": "von Willebrand factor",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin antígeno ni actividad; el concepto conserva esa imprecisión. Distinto del cofactor de ristocetina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "ee49ce69-8c06-512a-aa3e-1e333573bcf9",
+      "canonical_name": "Factor XIII de coagulación",
+      "component": "Coagulation factor XIII",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin actividad ni muestra, como los factores II, V y IX existentes. No se sustituye por la actividad en plasma. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "afd8252e-fbf7-5ade-8f1c-61136b27490c",
+      "canonical_name": "Proteína C de la coagulación",
+      "component": "Protein C",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin actividad ni antígeno; no se sustituye por la actividad en plasma existente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "efd555ed-e3ca-5971-9b83-4ad11f394445",
+      "canonical_name": "FISH PML/RARA t(15;17)",
+      "component": "PML/RARA translocation by FISH",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara FISH de la translocación t(15;17) PML/RARA. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "cb15a4e7-ed78-5aba-8f82-ace75d1fa388",
+      "canonical_name": "Fosfatasa ácida total y fracción prostática",
+      "component": "Acid phosphatase, total and prostatic",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara ambas mediciones en un pedido; distinto de fosfatasa ácida total sola. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "d15e21cd-80bd-54ac-882d-767b7cbe98f6",
+      "canonical_name": "Globulina",
+      "component": "Globulin",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin fracción; no se infieren alfa, beta ni gamma. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "fed561a7-b8f7-5348-b8ea-28ba24830ed8",
+      "canonical_name": "Glutatión total en sangre completa",
+      "component": "Glutathione",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara glutatión total y sangre completa; sin código de muestra porque el validador no admite sangre completa. Distinto de glutatión peroxidasa. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "21f4ae19-9a78-55fe-b366-c344fdefaafa",
+      "canonical_name": "Detección de Mycobacterium tuberculosis por GeneXpert en expectoración",
+      "component": "Mycobacterium tuberculosis DNA, GeneXpert",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara GeneXpert TB en expectoración; no se convierte en código de esputo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "fc10348e-2c26-509f-ae4a-79a06c504dda",
+      "canonical_name": "Prueba confirmatoria de hepatitis C (RIBA)",
+      "component": "Hepatitis C virus antibodies, RIBA",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara confirmación de hepatitis C por RIBA; distinto de anticuerpos totales y carga viral. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "factor de von willebrand",
+      "item_id": "b910acb7-abb9-5126-8e42-b361d7944143",
+      "canonical_name": "Factor de von Willebrand",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin antígeno ni actividad; el concepto conserva esa imprecisión. Distinto del cofactor de ristocetina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR DE VON WILLEBRAND"
+      }
+    },
+    {
+      "alias": "factor xiii de coagulacion",
+      "item_id": "ee49ce69-8c06-512a-aa3e-1e333573bcf9",
+      "canonical_name": "Factor XIII de coagulación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin actividad ni muestra, como los factores II, V y IX existentes. No se sustituye por la actividad en plasma. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR XIII DE COAGULACION"
+      }
+    },
+    {
+      "alias": "proteina c de la coagulacion",
+      "item_id": "afd8252e-fbf7-5ade-8f1c-61136b27490c",
+      "canonical_name": "Proteína C de la coagulación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin actividad ni antígeno; no se sustituye por la actividad en plasma existente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "PROTEINA C DE LA COAGULACION"
+      }
+    },
+    {
+      "alias": "fish pml rara t 15 17",
+      "item_id": "efd555ed-e3ca-5971-9b83-4ad11f394445",
+      "canonical_name": "FISH PML/RARA t(15;17)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara FISH de la translocación t(15;17) PML/RARA. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FISH PML/RARA T(15;17)"
+      }
+    },
+    {
+      "alias": "fosfatasa acida total fraccion prostatica",
+      "item_id": "cb15a4e7-ed78-5aba-8f82-ace75d1fa388",
+      "canonical_name": "Fosfatasa ácida total y fracción prostática",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara ambas mediciones en un pedido; distinto de fosfatasa ácida total sola. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FOSFATASA ACIDA TOTAL + FRACCION PROSTATICA"
+      }
+    },
+    {
+      "alias": "globulina",
+      "item_id": "d15e21cd-80bd-54ac-882d-767b7cbe98f6",
+      "canonical_name": "Globulina",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "Título sin fracción; no se infieren alfa, beta ni gamma. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "GLOBULINA"
+      }
+    },
+    {
+      "alias": "glutation total en sangre completa",
+      "item_id": "fed561a7-b8f7-5348-b8ea-28ba24830ed8",
+      "canonical_name": "Glutatión total en sangre completa",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara glutatión total y sangre completa; sin código de muestra porque el validador no admite sangre completa. Distinto de glutatión peroxidasa. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "GLUTATION TOTAL EN SANGRE COMPLETA"
+      }
+    },
+    {
+      "alias": "genexpert tb en expectoracion",
+      "item_id": "21f4ae19-9a78-55fe-b366-c344fdefaafa",
+      "canonical_name": "Detección de Mycobacterium tuberculosis por GeneXpert en expectoración",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara GeneXpert TB en expectoración; no se convierte en código de esputo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "Genexpert TB en expectoración"
+      }
+    },
+    {
+      "alias": "hepatitis c prueba confirmatoria riba",
+      "item_id": "fc10348e-2c26-509f-ae4a-79a06c504dda",
+      "canonical_name": "Prueba confirmatoria de hepatitis C (RIBA)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara confirmación de hepatitis C por RIBA; distinto de anticuerpos totales y carga viral. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "HEPATITIS C PRUEBA CONFIRMATORIA (RIBA)"
+      }
+    }
+  ]
+}

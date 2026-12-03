@@ -17,8 +17,9 @@ Los lotes marcados como aplicados ya están en la base productiva.
 | `reviewed-aliases-20261202-01.json` | D-032: TGO SEMIN → AST, sin muestra | 1 |
 | `reviewed-aliases-20261202-02.json` | 10 estudios nuevos Salud Digna: anticardiolipina, transglutaminasa, gliadina, Leptospira, parotiditis, Chikungunya, Aspergillus y Coccidioides (IgG/IgM o IgG/IgA combinados), CK-MB e isoenzimas LDH | 80 |
 | `reviewed-aliases-20261203-01…05.json` (3-dic) | 39 estudios nuevos Salud Digna: coagulación (anticoagulante lúpico, antitrombina III, cofactor de ristocetina, factor VIII antigénico, proteína S), autoinmunidad (anti-GAD, antifosfolípidos, LKM, RNP, células LE, factor reumatoide), serología (FTA-ABS IgG/IgM, hepatitis E), PTH, G6PD, IGRA, carga viral VIH, cariotipos, electroforesis, cadenas ligeras, catecolaminas, metanefrinas, microalbuminuria, prueba de embarazo, entre otros | 315 |
+| `reviewed-aliases-20261203-06…21.json` (3-dic, ronda 2) | 140 órdenes de laboratorio de Salud Digna, SEMIN y otros laboratorios: serologías, cultivos, curvas, coagulación, inmunología, genética, paneles multiplex; alias de proveedor a conceptos existentes (MuSK, captación T3, estrona, PCR COVID, prueba de embarazo, cadenas ligeras) | 806 |
 
-Aplicados con el ejecutor oficial (ensayo con rollback, commit, lectura final): 415 registros en total. Quedan 641 estudios (3,355 registros) pendientes. Comprobación independiente: 1 anti-HCV, 9 colesterol total, 1 testosterona total, 8 AChR unión, 1 AST. Sin ofertas ni precios.
+Aplicados con el ejecutor oficial (ensayo con rollback, commit, lectura final): 1,221 registros en total. Quedan 496 estudios (2,549 registros): 394 son imagen y esperan la aprobación D-006 del paquete de imagen. Comprobación independiente: 1 anti-HCV, 9 colesterol total, 1 testosterona total, 8 AChR unión, 1 AST. Sin ofertas ni precios.
 Recibos en `collectors/artifacts/catalog-review-20261201-*/preparation/`.
 Convenciones de imagen (TC simple, panorámica) esperan el importador de imagen.
 

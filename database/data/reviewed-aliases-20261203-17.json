@@ -1,0 +1,261 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:17",
+  "research_date": "2026-12-03",
+  "scope": "9 órdenes de laboratorio con identidad explícita en el título del proveedor. Conceptos nuevos literales o alias de proveedor a conceptos existentes; muestra sólo cuando la fuente la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "36bc58aaf5eced604def9e3dfde922b127ca5ad1b42f0f2ec1abdaf80e79cea5",
+  "research_snapshot_sha256": "2ada6c47bc532f2e86eb5181539318ec5ac79af54aa3c0e62724eb0e6cbafb1a",
+  "definition_sha256": "58878d732d4a360cd154b112c033e5a16769a478c9741b3b12fcbb09a2105040",
+  "new_concepts": [
+    {
+      "item_id": "77529cdf-d1d2-5c57-8c21-7897f83dab23",
+      "canonical_name": "Anticuerpos antiespermatozoides",
+      "component": "Sperm antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN acepta suero en mujer o semen en hombre; no se asigna una muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "f015429d-2c1b-599b-92a9-6415136bbe9f",
+      "canonical_name": "Análisis químico de cálculo",
+      "component": "Calculus analysis",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: análisis químico de cálculo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "528eb640-e0b1-5de7-892e-1df542450285",
+      "canonical_name": "Citología de líquido corporal",
+      "component": "Body fluid cytology",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: citología de líquido corporal sin precisar líquido. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "aeb062e1-af95-5771-9776-449626402d48",
+      "canonical_name": "Factor reumatoide semicuantitativo por aglutinación",
+      "component": "Rheumatoid factor, semiquantitative",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN declara semicuantitativo y aglutinación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "b032c6b1-f2ba-59bb-8db9-945e8b409b4c",
+      "canonical_name": "FibroTest-ActiTest",
+      "component": "FibroTest-ActiTest",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: índice FibroTest-ActiTest. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "0831bb09-cefe-56c4-8760-eb6245d25975",
+      "canonical_name": "Fracción beta de gonadotropina coriónica humana (β-hCG)",
+      "component": "Choriogonadotropin beta subunit",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN declara fracción beta de hCG; distinto de la beta libre existente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "1058c3e5-0efb-507f-8a06-35284defadfc",
+      "canonical_name": "Grasas en heces",
+      "component": "Fat",
+      "specimen_code": "stool",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: grasas en heces. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "b601e79a-1283-5ac5-a604-3dbc4886cf17",
+      "canonical_name": "Investigación de plaquetas pegajosas",
+      "component": "Sticky platelet syndrome",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: investigación de plaquetas pegajosas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara una matriz única. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "ac anti espermatozoides individual",
+      "item_id": "77529cdf-d1d2-5c57-8c21-7897f83dab23",
+      "canonical_name": "Anticuerpos antiespermatozoides",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN acepta suero en mujer o semen en hombre; no se asigna una muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "Ac. Anti-Espermatozoides (Individual)"
+      }
+    },
+    {
+      "alias": "analisis quimico de calculo",
+      "item_id": "f015429d-2c1b-599b-92a9-6415136bbe9f",
+      "canonical_name": "Análisis químico de cálculo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: análisis químico de cálculo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "Analisis Quimico de calculo"
+      }
+    },
+    {
+      "alias": "citologia de liquido corporal",
+      "item_id": "528eb640-e0b1-5de7-892e-1df542450285",
+      "canonical_name": "Citología de líquido corporal",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: citología de líquido corporal sin precisar líquido. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "CITOLOGIA DE LIQUIDO CORPORAL"
+      }
+    },
+    {
+      "alias": "estrona",
+      "item_id": "29ae0d06-2e13-542f-8cdb-94d97976a161",
+      "canonical_name": "Estrona en suero",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN titula estrona y declara suero; corresponde al concepto existente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "sample_type"
+        ],
+        "value": "2 ml Suero. Refrigerado"
+      },
+      "source_attributes": {
+        "specimen_code": "serum"
+      }
+    },
+    {
+      "alias": "factor reumatoide semicuantitativo aglutinacion",
+      "item_id": "aeb062e1-af95-5771-9776-449626402d48",
+      "canonical_name": "Factor reumatoide semicuantitativo por aglutinación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN declara semicuantitativo y aglutinación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "FACTOR REUMATOIDE (Semicuantitativo, aglutinacion)"
+      }
+    },
+    {
+      "alias": "fibrotest actitest",
+      "item_id": "b032c6b1-f2ba-59bb-8db9-945e8b409b4c",
+      "canonical_name": "FibroTest-ActiTest",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: índice FibroTest-ActiTest. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "Fibrotest - Actitest"
+      }
+    },
+    {
+      "alias": "gonadotrofina corionica fraccion beta hormona fraccion beta hcg b",
+      "item_id": "0831bb09-cefe-56c4-8760-eb6245d25975",
+      "canonical_name": "Fracción beta de gonadotropina coriónica humana (β-hCG)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN declara fracción beta de hCG; distinto de la beta libre existente. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "GONADOTROFINA CORIONICA FRACCION BETA (HORMONA) (FRACCION BETA/ HCG-B)"
+      }
+    },
+    {
+      "alias": "grasas en heces",
+      "item_id": "1058c3e5-0efb-507f-8a06-35284defadfc",
+      "canonical_name": "Grasas en heces",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: grasas en heces. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "sample_type"
+        ],
+        "value": "Heces / Frasco de plastico"
+      },
+      "source_attributes": {
+        "specimen_code": "stool"
+      }
+    },
+    {
+      "alias": "investigacion de plaquetas pegajosas",
+      "item_id": "b601e79a-1283-5ac5-a604-3dbc4886cf17",
+      "canonical_name": "Investigación de plaquetas pegajosas",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://semindigital.com/servicios",
+      "reason": "SEMIN: investigación de plaquetas pegajosas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "Investigacion de plaquetas pegajosas"
+      }
+    }
+  ]
+}
