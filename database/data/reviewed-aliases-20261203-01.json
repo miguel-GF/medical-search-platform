@@ -1,0 +1,296 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:01",
+  "research_date": "2026-12-03",
+  "scope": "Parte 1 de 5: 9 órdenes de laboratorio Salud Digna Puebla (8 sedes cada una) con identidad explícita en el título. Conceptos nuevos; muestra sólo cuando el título la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "9571d27b19312d2a8f79e62495bc931a09a5f51b9a8c3de5f4f95236730023ca",
+  "research_snapshot_sha256": "02cb1c7c720831b61b38a67e6af9d0fafc43b4b180460af6cb385849057449ab",
+  "definition_sha256": "a0024bd3b56e2ad880f9b4cd5a3124b830f823b67734e6f9c6e65f8fdf42a942",
+  "new_concepts": [
+    {
+      "item_id": "b6a2e580-17f1-5bd6-b8d8-04221a11d399",
+      "canonical_name": "Anticuerpos anti-descarboxilasa del ácido glutámico (anti-GAD)",
+      "component": "Glutamic acid decarboxylase antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra anticuerpos contra la descarboxilasa del ácido glutámico (GAD). No se infiere isoforma GAD65/GAD67, técnica ni contexto clínico (diabetes autoinmune o neurológico). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "da4fe0de-cf72-5d91-83a6-7211a6ad053a",
+      "canonical_name": "Adenosina desaminasa (ADA) en líquidos biológicos",
+      "component": "Adenosine deaminase",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra adenosina desaminasa en fluidos biológicos sin precisar cuál. Se conserva «líquidos biológicos» en el nombre sin elegir pleural, peritoneal, LCR ni otro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "El título declara fluidos biológicos sin precisar el líquido. No elegir pleural, peritoneal, pericárdico ni LCR."
+    },
+    {
+      "item_id": "f21a711d-9c20-5351-9d28-265a51340f3c",
+      "canonical_name": "Antitrombina III",
+      "component": "Antithrombin III",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra antitrombina III. No se infiere actividad funcional ni antígeno. SEMIN usa el mismo nombre y declara plasma con citrato; el plasma queda sólo en el contexto de SEMIN. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "ca6a684f-2ab5-52ee-8bb3-9c2113b1e234",
+      "canonical_name": "Anticoagulante lúpico",
+      "component": "Lupus anticoagulant",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra anticoagulante lúpico. No se infiere método (dRVVT, TTPa sensible) ni pruebas de mezcla o confirmación. Distinto de los anticuerpos antifosfolípidos y anticardiolipina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "5826905d-4bd1-52ad-97ab-7f5519c92d34",
+      "canonical_name": "Anticuerpos antifosfolípidos IgG e IgM",
+      "component": "Phospholipid IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra anticuerpos antifosfolípidos de isotipos IgG e IgM en un mismo pedido; se conservan juntos. No se sustituye por anticardiolipina ni anti-beta-2 glicoproteína ni anticoagulante lúpico. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "3b6bdd49-81f4-500b-839f-379125ce7b13",
+      "canonical_name": "Anticuerpos anti-LKM",
+      "component": "Liver kidney microsomal antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra anticuerpos anti-microsomales de hígado y riñón (LKM) sin tipo. No se infiere LKM-1 ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "3ab64be3-ee4e-5ae8-b6e3-654162b03ce4",
+      "canonical_name": "Anticuerpos anti-ribonucleoproteína (anti-RNP)",
+      "component": "Ribonucleoprotein antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra anticuerpos anti-ribonucleoproteína. No se infiere U1-RNP, Sm/RNP ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "c586647b-33c8-5d7b-a881-1e904643f759",
+      "canonical_name": "Anticuerpos IgG contra Treponema pallidum por FTA-ABS",
+      "component": "Treponema pallidum IgG antibodies, FTA-ABS",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara Treponema pallidum, isotipo IgG y método FTA-ABS (absorción de anticuerpos treponémicos fluorescentes); se conservan los tres. Distinto de VDRL/RPR y de la variante IgM. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "2bd7e75b-4f22-5b33-ad22-3e014b8d1d96",
+      "canonical_name": "Anticuerpos IgM contra Treponema pallidum por FTA-ABS",
+      "component": "Treponema pallidum IgM antibodies, FTA-ABS",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara Treponema pallidum, isotipo IgM y método FTA-ABS; se conservan los tres. Distinto de VDRL/RPR y de la variante IgG. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "ac anti descarboxilasa del acido glutamico gad",
+      "item_id": "b6a2e580-17f1-5bd6-b8d8-04221a11d399",
+      "canonical_name": "Anticuerpos anti-descarboxilasa del ácido glutámico (anti-GAD)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra anticuerpos contra la descarboxilasa del ácido glutámico (GAD). No se infiere isoforma GAD65/GAD67, técnica ni contexto clínico (diabetes autoinmune o neurológico). Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "AC. ANTI-DESCARBOXILASA DEL ACIDO GLUTAMICO (GAD)"
+      }
+    },
+    {
+      "alias": "adenosin deaminasa fluidos biologicos",
+      "item_id": "da4fe0de-cf72-5d91-83a6-7211a6ad053a",
+      "canonical_name": "Adenosina desaminasa (ADA) en líquidos biológicos",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra adenosina desaminasa en fluidos biológicos sin precisar cuál. Se conserva «líquidos biológicos» en el nombre sin elegir pleural, peritoneal, LCR ni otro. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ADENOSIN DEAMINASA (FLUIDOS BIOLOGICOS)"
+      }
+    },
+    {
+      "alias": "anti trombina iii",
+      "item_id": "f21a711d-9c20-5351-9d28-265a51340f3c",
+      "canonical_name": "Antitrombina III",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra antitrombina III. No se infiere actividad funcional ni antígeno. SEMIN usa el mismo nombre y declara plasma con citrato; el plasma queda sólo en el contexto de SEMIN. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTI TROMBINA III"
+      }
+    },
+    {
+      "alias": "antitrombina iii",
+      "item_id": "f21a711d-9c20-5351-9d28-265a51340f3c",
+      "canonical_name": "Antitrombina III",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra antitrombina III. No se infiere actividad funcional ni antígeno. SEMIN usa el mismo nombre y declara plasma con citrato; el plasma queda sólo en el contexto de SEMIN. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "sample_type"
+        ],
+        "value": "3 ml Plasma con Citrato. Congelado"
+      },
+      "source_attributes": {
+        "specimen_code": "plasma"
+      }
+    },
+    {
+      "alias": "anticoagulante lupico",
+      "item_id": "ca6a684f-2ab5-52ee-8bb3-9c2113b1e234",
+      "canonical_name": "Anticoagulante lúpico",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra anticoagulante lúpico. No se infiere método (dRVVT, TTPa sensible) ni pruebas de mezcla o confirmación. Distinto de los anticuerpos antifosfolípidos y anticardiolipina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICOAGULANTE LUPICO"
+      }
+    },
+    {
+      "alias": "anticuerpos anti fosfolipidos igg e igm",
+      "item_id": "5826905d-4bd1-52ad-97ab-7f5519c92d34",
+      "canonical_name": "Anticuerpos antifosfolípidos IgG e IgM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra anticuerpos antifosfolípidos de isotipos IgG e IgM en un mismo pedido; se conservan juntos. No se sustituye por anticardiolipina ni anti-beta-2 glicoproteína ni anticoagulante lúpico. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI FOSFOLIPIDOS IGG E IGM"
+      }
+    },
+    {
+      "alias": "anticuerpos anti lkm",
+      "item_id": "3b6bdd49-81f4-500b-839f-379125ce7b13",
+      "canonical_name": "Anticuerpos anti-LKM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra anticuerpos anti-microsomales de hígado y riñón (LKM) sin tipo. No se infiere LKM-1 ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI LKM"
+      }
+    },
+    {
+      "alias": "anticuerpos anti ribonucleoproteina",
+      "item_id": "3ab64be3-ee4e-5ae8-b6e3-654162b03ce4",
+      "canonical_name": "Anticuerpos anti-ribonucleoproteína (anti-RNP)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra anticuerpos anti-ribonucleoproteína. No se infiere U1-RNP, Sm/RNP ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI RIBONUCLEOPROTEINA"
+      }
+    },
+    {
+      "alias": "anticuerpos anti treponema pallidum igg fta abs",
+      "item_id": "c586647b-33c8-5d7b-a881-1e904643f759",
+      "canonical_name": "Anticuerpos IgG contra Treponema pallidum por FTA-ABS",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara Treponema pallidum, isotipo IgG y método FTA-ABS (absorción de anticuerpos treponémicos fluorescentes); se conservan los tres. Distinto de VDRL/RPR y de la variante IgM. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI TREPONEMA PALLIDUM (IGG) FTA-ABS"
+      }
+    },
+    {
+      "alias": "anticuerpos anti treponema pallidum igm fta abs",
+      "item_id": "2bd7e75b-4f22-5b33-ad22-3e014b8d1d96",
+      "canonical_name": "Anticuerpos IgM contra Treponema pallidum por FTA-ABS",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara Treponema pallidum, isotipo IgM y método FTA-ABS; se conservan los tres. Distinto de VDRL/RPR y de la variante IgG. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ANTICUERPOS ANTI TREPONEMA PALLIDUM (IGM) FTA-ABS"
+      }
+    }
+  ]
+}

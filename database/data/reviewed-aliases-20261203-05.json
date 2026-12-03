@@ -1,0 +1,148 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:05",
+  "research_date": "2026-12-03",
+  "scope": "Parte 5 de 5: 4 órdenes de laboratorio Salud Digna Puebla (8 sedes cada una) con identidad explícita en el título. Conceptos nuevos; muestra sólo cuando el título la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "9571d27b19312d2a8f79e62495bc931a09a5f51b9a8c3de5f4f95236730023ca",
+  "research_snapshot_sha256": "95a27ca92a05566f6ae1459972b8032f11b8fd8793a94a0f179ff0f44923d10b",
+  "definition_sha256": "558fb8919ea17f0fde1404e1aeb62e4fcf7832493ef2028c13527c175920c720",
+  "new_concepts": [
+    {
+      "item_id": "cab628a9-4be4-5b14-b6eb-601a1942112e",
+      "canonical_name": "Proteína S antigénica",
+      "component": "Protein S antigen",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara proteína S de la coagulación, antigénica. No se infiere libre o total. Distinta de la proteína S-100 y del pedido sin calificador. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "804a1ae6-adda-5620-b367-5a2695b00dcd",
+      "canonical_name": "Proteína S de la coagulación",
+      "component": "Coagulation protein S",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra proteína S de la coagulación sin declarar actividad, antígeno libre o total; el concepto conserva esa falta de precisión. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "6ecf9692-d308-5a8e-a429-70523b791dd0",
+      "canonical_name": "Prueba de embarazo",
+      "component": "Pregnancy test (hCG)",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra prueba de embarazo sin muestra. No se infiere orina ni sangre, cualitativa ni cuantitativa. Distinta de la subunidad beta libre existente. Labxonaca usa el mismo nombre sin muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara orina ni sangre. No inferir muestra ni si es cualitativa o cuantitativa."
+    },
+    {
+      "item_id": "b83a2a8d-f197-50cc-be06-9bff683692e9",
+      "canonical_name": "Relación albúmina/globulina",
+      "component": "Albumin/globulin ratio",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra la relación albúmina/globulina. No se sustituye por proteínas totales ni albúmina aislada. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "proteina s antigenica",
+      "item_id": "cab628a9-4be4-5b14-b6eb-601a1942112e",
+      "canonical_name": "Proteína S antigénica",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara proteína S de la coagulación, antigénica. No se infiere libre o total. Distinta de la proteína S-100 y del pedido sin calificador. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "PROTEINA S ANTIGENICA"
+      }
+    },
+    {
+      "alias": "proteina s de la coagulacion",
+      "item_id": "804a1ae6-adda-5620-b367-5a2695b00dcd",
+      "canonical_name": "Proteína S de la coagulación",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra proteína S de la coagulación sin declarar actividad, antígeno libre o total; el concepto conserva esa falta de precisión. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "PROTEINA S DE LA COAGULACION"
+      }
+    },
+    {
+      "alias": "prueba de embarazo",
+      "item_id": "6ecf9692-d308-5a8e-a429-70523b791dd0",
+      "canonical_name": "Prueba de embarazo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra prueba de embarazo sin muestra. No se infiere orina ni sangre, cualitativa ni cuantitativa. Distinta de la subunidad beta libre existente. Labxonaca usa el mismo nombre sin muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "PRUEBA DE EMBARAZO"
+      }
+    },
+    {
+      "alias": "prueba de embarazo",
+      "item_id": "6ecf9692-d308-5a8e-a429-70523b791dd0",
+      "canonical_name": "Prueba de embarazo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra prueba de embarazo sin muestra. No se infiere orina ni sangre, cualitativa ni cuantitativa. Distinta de la subunidad beta libre existente. Labxonaca usa el mismo nombre sin muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "50b83eca-9d70-5d36-a3b2-efd4cd5553d7",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "Prueba de embarazo"
+      }
+    },
+    {
+      "alias": "relacion albumina globulina",
+      "item_id": "b83a2a8d-f197-50cc-be06-9bff683692e9",
+      "canonical_name": "Relación albúmina/globulina",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra la relación albúmina/globulina. No se sustituye por proteínas totales ni albúmina aislada. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "RELACION ALBUMINA-GLOBULINA"
+      }
+    }
+  ]
+}

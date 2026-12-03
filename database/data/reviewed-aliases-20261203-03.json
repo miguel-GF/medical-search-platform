@@ -1,0 +1,266 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:03",
+  "research_date": "2026-12-03",
+  "scope": "Parte 3 de 5: 8 órdenes de laboratorio Salud Digna Puebla (8 sedes cada una) con identidad explícita en el título. Conceptos nuevos; muestra sólo cuando el título la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "9571d27b19312d2a8f79e62495bc931a09a5f51b9a8c3de5f4f95236730023ca",
+  "research_snapshot_sha256": "994a3c289a977f6cdb1a4ea7ac5a9454d18a7f06b171d6a66b57bc350264fbd3",
+  "definition_sha256": "63a240290fac6f2f5e5189454003c6b6c2cf23468c51a5364f4583a6af1343e2",
+  "new_concepts": [
+    {
+      "item_id": "9299843d-2520-5d74-aa0a-430a12fbb6fa",
+      "canonical_name": "Electroforesis de proteínas en suero",
+      "component": "Protein electrophoresis",
+      "specimen_code": "serum",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara electroforesis de proteínas séricas. Distinta de la inmunofijación y de la electroforesis en orina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "7218b06b-5009-54dc-ba55-7b9aac9b5382",
+      "canonical_name": "Factor reumatoide",
+      "component": "Rheumatoid factor",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra factor reumatoide sin declarar cualitativo, semicuantitativo o cuantitativo; el concepto conserva esa falta de precisión. Salud Digna ofrece por separado la cuantificación, que tiene su propio concepto. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "72a19037-4b97-5624-a449-2006d9ad091e",
+      "canonical_name": "Factor reumatoide cuantitativo",
+      "component": "Rheumatoid factor, quantitative",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cuantificación de factor reumatoide. Distinto del pedido sin calificador del mismo laboratorio. No se infiere isotipo ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "e52cdb7a-7780-558e-9df4-55787e035ddc",
+      "canonical_name": "Factor VIII de coagulación antigénico",
+      "component": "Coagulation factor VIII antigen",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara factor VIII antigénico. Distinto del concepto existente «Actividad del factor VIII de coagulación» (actividad funcional); no se fusionan. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "1118fcd4-3ba1-5bca-828e-e35d97e53b2e",
+      "canonical_name": "Glucosa-6-fosfato deshidrogenasa (G6PD)",
+      "component": "Glucose-6-phosphate dehydrogenase",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra glucosa-6-fosfato deshidrogenasa. No se infiere cuantitativa o cualitativa ni genotipo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "16a3e0d3-075f-5308-9f40-3e9b806d0a8c",
+      "canonical_name": "Anticuerpos contra hepatitis E IgG e IgM",
+      "component": "Hepatitis E virus IgG and IgM antibodies",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra hepatitis E con isotipos IgG e IgM; se conservan juntos como serología. No se infiere antígeno, PCR ni carga viral. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "f1c69c4b-0d42-5f29-a888-18016c2b5a0d",
+      "canonical_name": "Hormona paratiroidea (PTH)",
+      "component": "Parathyroid hormone",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra hormona paratiroidea (parathormona, PTH). No se infiere molécula intacta, fragmento ni muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "269ef05d-69ed-5291-92fa-3c5cdba52d32",
+      "canonical_name": "Inhibidor de C1 esterasa",
+      "component": "C1 esterase inhibitor",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra inhibidor de C1 esterasa sin precisar cuantitativo (antígeno) o funcional; el concepto conserva esa falta de precisión. SEMIN usa el mismo nombre y pide suero y plasma con citrato; no se registra una sola muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "electroforesis de proteinas serica",
+      "item_id": "9299843d-2520-5d74-aa0a-430a12fbb6fa",
+      "canonical_name": "Electroforesis de proteínas en suero",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara electroforesis de proteínas séricas. Distinta de la inmunofijación y de la electroforesis en orina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ELECTROFORESIS DE PROTEINAS SERICA"
+      },
+      "source_attributes": {
+        "specimen_code": "serum"
+      }
+    },
+    {
+      "alias": "factor reumatoide",
+      "item_id": "7218b06b-5009-54dc-ba55-7b9aac9b5382",
+      "canonical_name": "Factor reumatoide",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra factor reumatoide sin declarar cualitativo, semicuantitativo o cuantitativo; el concepto conserva esa falta de precisión. Salud Digna ofrece por separado la cuantificación, que tiene su propio concepto. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR REUMATOIDE"
+      }
+    },
+    {
+      "alias": "factor reumatoide cuantificacion",
+      "item_id": "72a19037-4b97-5624-a449-2006d9ad091e",
+      "canonical_name": "Factor reumatoide cuantitativo",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cuantificación de factor reumatoide. Distinto del pedido sin calificador del mismo laboratorio. No se infiere isotipo ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR REUMATOIDE (CUANTIFICACION)"
+      }
+    },
+    {
+      "alias": "factor viii antigenico",
+      "item_id": "e52cdb7a-7780-558e-9df4-55787e035ddc",
+      "canonical_name": "Factor VIII de coagulación antigénico",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara factor VIII antigénico. Distinto del concepto existente «Actividad del factor VIII de coagulación» (actividad funcional); no se fusionan. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "FACTOR VIII ANTIGENICO"
+      }
+    },
+    {
+      "alias": "glucosa 6 fosfato deshidrogenasa",
+      "item_id": "1118fcd4-3ba1-5bca-828e-e35d97e53b2e",
+      "canonical_name": "Glucosa-6-fosfato deshidrogenasa (G6PD)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra glucosa-6-fosfato deshidrogenasa. No se infiere cuantitativa o cualitativa ni genotipo. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "GLUCOSA 6 FOSFATO DESHIDROGENASA"
+      }
+    },
+    {
+      "alias": "hepatitis e igg e igm",
+      "item_id": "16a3e0d3-075f-5308-9f40-3e9b806d0a8c",
+      "canonical_name": "Anticuerpos contra hepatitis E IgG e IgM",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra hepatitis E con isotipos IgG e IgM; se conservan juntos como serología. No se infiere antígeno, PCR ni carga viral. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "HEPATITIS E IGG E IGM"
+      }
+    },
+    {
+      "alias": "hormona paratiroidea parathormona pth",
+      "item_id": "f1c69c4b-0d42-5f29-a888-18016c2b5a0d",
+      "canonical_name": "Hormona paratiroidea (PTH)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra hormona paratiroidea (parathormona, PTH). No se infiere molécula intacta, fragmento ni muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "HORMONA PARATIROIDEA -PARATHORMONA PTH-"
+      }
+    },
+    {
+      "alias": "inhibidor de c1 esterasa",
+      "item_id": "269ef05d-69ed-5291-92fa-3c5cdba52d32",
+      "canonical_name": "Inhibidor de C1 esterasa",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra inhibidor de C1 esterasa sin precisar cuantitativo (antígeno) o funcional; el concepto conserva esa falta de precisión. SEMIN usa el mismo nombre y pide suero y plasma con citrato; no se registra una sola muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "INHIBIDOR DE C1 ESTERASA"
+      }
+    },
+    {
+      "alias": "inhibidor de c1 esterasa",
+      "item_id": "269ef05d-69ed-5291-92fa-3c5cdba52d32",
+      "canonical_name": "Inhibidor de C1 esterasa",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra inhibidor de C1 esterasa sin precisar cuantitativo (antígeno) o funcional; el concepto conserva esa falta de precisión. SEMIN usa el mismo nombre y pide suero y plasma con citrato; no se registra una sola muestra. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+      "expected_rows": 1,
+      "raw_guard": {
+        "path": [
+          "provider_display_name"
+        ],
+        "value": "Inhibidor de C1 Esterasa"
+      }
+    }
+  ]
+}

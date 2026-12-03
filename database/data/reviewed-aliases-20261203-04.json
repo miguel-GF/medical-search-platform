@@ -1,0 +1,282 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:04",
+  "research_date": "2026-12-03",
+  "scope": "Parte 4 de 5: 9 órdenes de laboratorio Salud Digna Puebla (8 sedes cada una) con identidad explícita en el título. Conceptos nuevos; muestra sólo cuando el título la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "9571d27b19312d2a8f79e62495bc931a09a5f51b9a8c3de5f4f95236730023ca",
+  "research_snapshot_sha256": "ae78d5db288eab815a97adb18556b76e03744308d3b829b7b661a4e487c187cb",
+  "definition_sha256": "7d2bdfb8a12bace5dd9ae38484fc58334d208cf409034442ebd91c3958c22b53",
+  "new_concepts": [
+    {
+      "item_id": "7111a678-9573-526c-b728-e3aed4b38e57",
+      "canonical_name": "Inmunofijación de proteínas en sangre",
+      "component": "Protein immunofixation",
+      "specimen_code": "blood",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara inmunofijación de proteínas en sangre. Distinta del concepto existente en orina; no se cambia «sangre» por suero. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "6292d11f-3df6-5146-84bb-f33724b44320",
+      "canonical_name": "Isoenzimas de creatina cinasa (CK)",
+      "component": "Creatine kinase isoenzymes",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra isoenzimas de CPK (creatina cinasa). Distinto de CK total y de CK-MB aislada, que ya tienen concepto. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "0a4ce742-72c0-55c6-9dbd-c5f411d73087",
+      "canonical_name": "Examen directo con KOH para onicomicosis",
+      "component": "Fungal elements, KOH preparation",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara KOH con la indicación onicomicosis (uñas). Distinto del cultivo de hongos y del cultivo de uñas. No se infiere tinción adicional. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "02b14aa8-be0d-5801-b1f7-775b2c5c0e5d",
+      "canonical_name": "Liberación de interferón gamma para tuberculosis (IGRA)",
+      "component": "Mycobacterium tuberculosis stimulated gamma interferon release",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra el ensayo de liberación de interferón gamma para tuberculosis (IGRA). No se fusiona con QuantiFERON TB Gold, que Salud Digna ofrece como producto distinto, ni con PPD. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "c54d84b8-83e3-58de-a240-cf6590d196b6",
+      "canonical_name": "Metanefrinas totales en orina de 24 horas",
+      "component": "Metanephrines, total",
+      "specimen_code": "urine",
+      "time_aspect": "24H",
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara metanefrinas totales, orina y 24 horas. Distinto de los perfiles de metanefrinas fraccionadas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "40a7aab7-b3a9-55e1-85ac-b10b38299730",
+      "canonical_name": "Microalbuminuria",
+      "component": "Albumin",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra microalbuminuria (albúmina en orina en rango bajo). No se infiere orina ocasional ni de 24 horas, ni relación albúmina/creatinina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "El término implica orina pero el título no declara tipo de recolección. No inferir orina ocasional ni de 24 horas."
+    },
+    {
+      "item_id": "98ab3b03-8d4e-5388-b93b-b64b9e0e846a",
+      "canonical_name": "Nicotina en suero",
+      "component": "Nicotine",
+      "specimen_code": "serum",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara nicotina en suero. Distinto de cotinina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "cda5ed23-85cb-5499-b1a0-0792ff04a4c9",
+      "canonical_name": "Carga viral de VIH por PCR",
+      "component": "HIV RNA, quantitative",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara RNA de VIH, carga viral cuantitativa por PCR; sigue el nombre de las cargas virales existentes. No se infiere tipo VIH-1/VIH-2. Distinto de anticuerpos y Western Blot. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "9c54f800-09d2-52be-8e46-98f35d61e751",
+      "canonical_name": "Proteína S-100",
+      "component": "S100 protein",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra proteína S-100 (marcador tumoral/neurológico). No tiene relación con la proteína S de la coagulación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "inmunofijacion de proteinas en sangre",
+      "item_id": "7111a678-9573-526c-b728-e3aed4b38e57",
+      "canonical_name": "Inmunofijación de proteínas en sangre",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara inmunofijación de proteínas en sangre. Distinta del concepto existente en orina; no se cambia «sangre» por suero. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "INMUNOFIJACION DE PROTEINAS EN SANGRE"
+      },
+      "source_attributes": {
+        "specimen_code": "blood"
+      }
+    },
+    {
+      "alias": "isoenzimas de cpk",
+      "item_id": "6292d11f-3df6-5146-84bb-f33724b44320",
+      "canonical_name": "Isoenzimas de creatina cinasa (CK)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra isoenzimas de CPK (creatina cinasa). Distinto de CK total y de CK-MB aislada, que ya tienen concepto. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ISOENZIMAS DE CPK"
+      }
+    },
+    {
+      "alias": "koh onicomicosis",
+      "item_id": "0a4ce742-72c0-55c6-9dbd-c5f411d73087",
+      "canonical_name": "Examen directo con KOH para onicomicosis",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara KOH con la indicación onicomicosis (uñas). Distinto del cultivo de hongos y del cultivo de uñas. No se infiere tinción adicional. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "KOH -ONICOMICOSIS-"
+      }
+    },
+    {
+      "alias": "liberacion de interferon gamma tuberculosis",
+      "item_id": "02b14aa8-be0d-5801-b1f7-775b2c5c0e5d",
+      "canonical_name": "Liberación de interferón gamma para tuberculosis (IGRA)",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra el ensayo de liberación de interferón gamma para tuberculosis (IGRA). No se fusiona con QuantiFERON TB Gold, que Salud Digna ofrece como producto distinto, ni con PPD. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": " LIBERACIÓN DE INTERFERÓN GAMMA (TUBERCULOSIS)"
+      }
+    },
+    {
+      "alias": "metanefrinas totales en orina de 24 horas",
+      "item_id": "c54d84b8-83e3-58de-a240-cf6590d196b6",
+      "canonical_name": "Metanefrinas totales en orina de 24 horas",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara metanefrinas totales, orina y 24 horas. Distinto de los perfiles de metanefrinas fraccionadas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "METANEFRINAS TOTALES EN ORINA DE 24 HORAS"
+      },
+      "source_attributes": {
+        "specimen_code": "urine"
+      }
+    },
+    {
+      "alias": "microalbuminuria",
+      "item_id": "40a7aab7-b3a9-55e1-85ac-b10b38299730",
+      "canonical_name": "Microalbuminuria",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra microalbuminuria (albúmina en orina en rango bajo). No se infiere orina ocasional ni de 24 horas, ni relación albúmina/creatinina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "MICROALBUMINURIA"
+      }
+    },
+    {
+      "alias": "nicotina en suero",
+      "item_id": "98ab3b03-8d4e-5388-b93b-b64b9e0e846a",
+      "canonical_name": "Nicotina en suero",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara nicotina en suero. Distinto de cotinina. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "NICOTINA EN SUERO"
+      },
+      "source_attributes": {
+        "specimen_code": "serum"
+      }
+    },
+    {
+      "alias": "pcr para vih rna carga viral cuantitativa",
+      "item_id": "cda5ed23-85cb-5499-b1a0-0792ff04a4c9",
+      "canonical_name": "Carga viral de VIH por PCR",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara RNA de VIH, carga viral cuantitativa por PCR; sigue el nombre de las cargas virales existentes. No se infiere tipo VIH-1/VIH-2. Distinto de anticuerpos y Western Blot. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "PCR PARA VIH -RNA- CARGA VIRAL -CUANTITATIVA-"
+      }
+    },
+    {
+      "alias": "proteina s 100",
+      "item_id": "9c54f800-09d2-52be-8e46-98f35d61e751",
+      "canonical_name": "Proteína S-100",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra proteína S-100 (marcador tumoral/neurológico). No tiene relación con la proteína S de la coagulación. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "Proteina S 100"
+      }
+    }
+  ]
+}

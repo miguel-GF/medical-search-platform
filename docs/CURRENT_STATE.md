@@ -1,6 +1,8 @@
 # Estado y prioridades de Pruevia
 
-**2-dic: cuatro lotes aplicados y verificados** (D-031 convención clínica, D-032 TGO, diez órdenes Salud Digna): 100 registros; 11 conceptos nuevos. Términos de uso en `/terminos` comprometidos en Git, publicación pendiente de sesión Cloudflare. Sin ofertas ni precios. [Dictamen](DICTAMEN_CLINICO_TRIAGE_20261201.md).
+**3-dic: cinco lotes más (`reviewed-aliases-20261203-01…05`)**: 39 conceptos nuevos de Salud Digna (+ Antitrombina III e inhibidor C1 de SEMIN, prueba de embarazo de Labxonaca); 315 registros. Pendientes: 641 estudios / 3,355 registros. «Eosinófilos en moco nasal» espera el tipo de muestra `nasal_mucus` (no existe en producción); «sangre oculta en heces» ya es alias de hemoglobina humana en heces y requiere revisión. Prueba de la landing del aviso de privacidad alineada con el aviso vigente.
+
+**2-dic: cuatro lotes aplicados y verificados** (D-031 convención clínica, D-032 TGO, diez órdenes Salud Digna): 100 registros; 11 conceptos nuevos. Términos de uso publicados en `/terminos` (3-dic, pendiente revisión del abogado). Sin ofertas ni precios. [Dictamen](DICTAMEN_CLINICO_TRIAGE_20261201.md).
 
 **30-nov: triage corregido.** El triage ya no presenta como sugerencia un
 candidato que añade un calificador ausente en la etiqueta (fracción, isotipo,

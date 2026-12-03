@@ -80,14 +80,16 @@ test('integral privacy notice covers pilot data, purposes, Play transfer and ARC
   const notice = await readFile(new URL('../app/pages/privacidad.vue', import.meta.url), 'utf8');
   for (const required of [
     'Responsable y contacto',
-    'Datos que recopilaremos',
-    'Finalidades necesarias',
-    'Google Play y terceros',
+    'Búsquedas y órdenes en la aplicación',
+    'Fotografías y lectura de órdenes',
+    'Convocatoria Android y proveedores',
+    'Servicios externos y datos técnicos',
     'Cómo ejercer tus derechos',
     'Cambios al aviso',
   ]) assert.match(notice, new RegExp(required));
-  assert.match(notice, /Pueden revelar información de salud/);
-  assert.match(notice, /Este formulario de testers no solicita datos de salud/);
+  assert.match(notice, /puede revelar información de salud/);
+  assert.match(notice, /Google aplicará sus propios términos/);
+  assert.match(notice, /No envíes recetas, diagnósticos, resultados ni imágenes médicas por formularios de testers/);
 });
 
 test('closed pilot still renders a disabled recruitment form', async () => {

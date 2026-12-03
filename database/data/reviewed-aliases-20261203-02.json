@@ -1,0 +1,282 @@
+{
+  "review_id": "pruevia:evidence-review:20261203:02",
+  "research_date": "2026-12-03",
+  "scope": "Parte 2 de 5: 9 órdenes de laboratorio Salud Digna Puebla (8 sedes cada una) con identidad explícita en el título. Conceptos nuevos; muestra sólo cuando el título la declara.",
+  "reviewed_by": "Codex, investigación delegada por el operador",
+  "human_review": false,
+  "authorization": "D-021/D-022: investigar fuentes primarias y decidir identidades claras; conservar ambigüedad clínica.",
+  "research_report_sha256": "9571d27b19312d2a8f79e62495bc931a09a5f51b9a8c3de5f4f95236730023ca",
+  "research_snapshot_sha256": "d9c4b5eb66cc5e521050f1ea1e3c2830f3e947f51bc3092a47381af471d68a11",
+  "definition_sha256": "551f883d174ed7df98140ad97f5923e4fc36cc1d6a85c564cc8d1f45c66fa2b8",
+  "new_concepts": [
+    {
+      "item_id": "303af95f-5d82-5236-abb9-fd29b400c1d5",
+      "canonical_name": "Cadenas ligeras en orina",
+      "component": "Immunoglobulin light chains",
+      "specimen_code": "urine",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra cadenas ligeras y orina. No se infiere libres, kappa/lambda, Bence Jones, tiempo de recolección ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "aaf62980-2098-5132-8adb-7a3b104c83e3",
+      "canonical_name": "Cadenas ligeras libres kappa y lambda en suero",
+      "component": "Free kappa and lambda light chains",
+      "specimen_code": "serum",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cadenas ligeras libres kappa y lambda en suero; se conservan ambas en un pedido. No se infiere técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "8521e427-5a42-561d-a4a8-ea211d750733",
+      "canonical_name": "Cariotipo convencional",
+      "component": "Karyotype, conventional",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra cariotipo convencional. No se infiere tejido (sangre periférica, médula, líquido amniótico) ni número de metafases. Distinto del cariotipo de alta resolución. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "84b05fa7-8c2f-5c55-8031-59aa5415f606",
+      "canonical_name": "Cariotipo de alta resolución",
+      "component": "Karyotype, high resolution",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra cariotipo de alta resolución. No se infiere tejido ni número de bandas. Distinto del convencional. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "8128885c-581f-53ef-9ab8-6bf4025a045d",
+      "canonical_name": "Catecolaminas totales en plasma",
+      "component": "Catecholamines, total",
+      "specimen_code": "plasma",
+      "time_aspect": null,
+      "identity_scope": "specimen_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara catecolaminas totales en plasma. No se infieren fracciones (adrenalina, noradrenalina, dopamina). Distinto de metanefrinas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos."
+    },
+    {
+      "item_id": "8d16b82b-fa48-5e69-8576-c788d795e9c1",
+      "canonical_name": "Células LE",
+      "component": "LE cells",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra la búsqueda de células LE (lupus eritematoso). No se sustituye por anticuerpos antinucleares ni anti-DNA. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "b0105863-2846-5461-ae7a-98cc94494539",
+      "canonical_name": "Cofactor de ristocetina",
+      "component": "Ristocetin cofactor",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra cofactor de ristocetina (actividad del factor von Willebrand). Distinto del antígeno de von Willebrand y del factor VIII; no se fusiona con «factor de von Willebrand» sin calificador. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "dc0898e2-0cce-5bdf-826e-3337877b4580",
+      "canonical_name": "Colinesterasa",
+      "component": "Cholinesterase",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra colinesterasa sin precisar sérica (pseudocolinesterasa) ni eritrocitaria (acetilcolinesterasa); el concepto conserva esa falta de precisión y no se fusiona con ninguna. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    },
+    {
+      "item_id": "f6ffd3be-35fd-5c77-8273-6390aeca1eb5",
+      "canonical_name": "Electroforesis de lipoproteínas",
+      "component": "Lipoprotein electrophoresis",
+      "specimen_code": null,
+      "time_aspect": null,
+      "identity_scope": "analyte_order",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra electroforesis de lipoproteínas. Distinta del perfil de lípidos y de la electroforesis de proteínas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "specimen_uncertainty": "La fuente no declara matriz o muestra. No inferir suero, plasma ni sangre."
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "cadenas ligeras en orina",
+      "item_id": "303af95f-5d82-5236-abb9-fd29b400c1d5",
+      "canonical_name": "Cadenas ligeras en orina",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra cadenas ligeras y orina. No se infiere libres, kappa/lambda, Bence Jones, tiempo de recolección ni técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CADENAS LIGERAS EN ORINA"
+      },
+      "source_attributes": {
+        "specimen_code": "urine"
+      }
+    },
+    {
+      "alias": "cadenas ligeras kappa lambda libres en suero",
+      "item_id": "aaf62980-2098-5132-8adb-7a3b104c83e3",
+      "canonical_name": "Cadenas ligeras libres kappa y lambda en suero",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara cadenas ligeras libres kappa y lambda en suero; se conservan ambas en un pedido. No se infiere técnica. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CADENAS LIGERAS KAPPA/LAMBDA LIBRES EN SUERO"
+      },
+      "source_attributes": {
+        "specimen_code": "serum"
+      }
+    },
+    {
+      "alias": "cariotipo convencional",
+      "item_id": "8521e427-5a42-561d-a4a8-ea211d750733",
+      "canonical_name": "Cariotipo convencional",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra cariotipo convencional. No se infiere tejido (sangre periférica, médula, líquido amniótico) ni número de metafases. Distinto del cariotipo de alta resolución. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CARIOTIPO CONVENCIONAL"
+      }
+    },
+    {
+      "alias": "cariotipo de alta resolucion",
+      "item_id": "84b05fa7-8c2f-5c55-8031-59aa5415f606",
+      "canonical_name": "Cariotipo de alta resolución",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra cariotipo de alta resolución. No se infiere tejido ni número de bandas. Distinto del convencional. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CARIOTIPO DE ALTA RESOLUCION"
+      }
+    },
+    {
+      "alias": "catecolaminas totales en plasma",
+      "item_id": "8128885c-581f-53ef-9ab8-6bf4025a045d",
+      "canonical_name": "Catecolaminas totales en plasma",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título declara catecolaminas totales en plasma. No se infieren fracciones (adrenalina, noradrenalina, dopamina). Distinto de metanefrinas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CATECOLAMINAS TOTALES EN PLASMA"
+      },
+      "source_attributes": {
+        "specimen_code": "plasma"
+      }
+    },
+    {
+      "alias": "celulas le",
+      "item_id": "8d16b82b-fa48-5e69-8576-c788d795e9c1",
+      "canonical_name": "Células LE",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra la búsqueda de células LE (lupus eritematoso). No se sustituye por anticuerpos antinucleares ni anti-DNA. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "CELULAS LE"
+      }
+    },
+    {
+      "alias": "cofactor de ristocetina",
+      "item_id": "b0105863-2846-5461-ae7a-98cc94494539",
+      "canonical_name": "Cofactor de ristocetina",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra cofactor de ristocetina (actividad del factor von Willebrand). Distinto del antígeno de von Willebrand y del factor VIII; no se fusiona con «factor de von Willebrand» sin calificador. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "COFACTOR DE RISTOCETINA"
+      }
+    },
+    {
+      "alias": "colinesterasa",
+      "item_id": "dc0898e2-0cce-5bdf-826e-3337877b4580",
+      "canonical_name": "Colinesterasa",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra colinesterasa sin precisar sérica (pseudocolinesterasa) ni eritrocitaria (acetilcolinesterasa); el concepto conserva esa falta de precisión y no se fusiona con ninguna. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "COLINESTERASA"
+      }
+    },
+    {
+      "alias": "electroforesis de lipoproteinas",
+      "item_id": "f6ffd3be-35fd-5c77-8273-6390aeca1eb5",
+      "canonical_name": "Electroforesis de lipoproteínas",
+      "service_type": "lab_test",
+      "alias_scope": "provider",
+      "evidence_url": "https://www.salud-digna.org/puebla",
+      "reason": "El título nombra electroforesis de lipoproteínas. Distinta del perfil de lípidos y de la electroforesis de proteínas. Sólo identidad de orden y atributos escritos; no equivalencia de resultados. Propiedad, método, escala, unidad y LOINC no aprobados salvo declaración literal registrada en el motivo. Original y preparación conservados, sin validar instrucciones farmacológicas. Sin ofertas, precio o disponibilidad nuevos.",
+      "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+      "expected_rows": 8,
+      "raw_guard": {
+        "path": [
+          "raw_study",
+          "Descripcion"
+        ],
+        "value": "ELECTROFORESIS DE LIPOPROTEINAS"
+      }
+    }
+  ]
+}
