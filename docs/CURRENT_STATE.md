@@ -1,5 +1,25 @@
 # Estado y prioridades de Pruevia
 
+**3-dic: imagen y propuestas de precio publicadas (D-033).** Migraciones
+`20261203120000_radiography_protocol_guard` y `20261121100000_provider_price_proposals`
+aplicadas y registradas (119 migraciones). API `pruevia-api` versión
+`c28cea73-eca5-428b-b0a5-727961aca340` (anterior `ae11d63f-7d98-4150-804b-9f26334f358c`)
+con `RADIOGRAPHY_PROTOCOL_GUARD_ENABLED=true` y las rutas de propuestas de precio;
+portal `pruevia-providers` `365b6b11-6efd-4376-a644-590d2510aa59` (anterior
+`445a8f32-…`; además corrige la CSP, que bloqueaba API/Supabase en `connect-src`);
+Admin `98c4c847-6429-486a-8a90-2ba1d07341e1` (anterior `453ed6a5-…`). Importados
+seis contratos de radiografía: 138 conceptos, 138 protocolos, 966 registros, sin
+ofertas. Evaluación previa con rollback: 787/787 búsquedas existentes idénticas,
+138/138 títulos exactos, 0 confusiones con calificadores añadidos; en vivo, elegir
+«rodilla AP» para «rodilla AP y lateral» devuelve 409. **925 conceptos activos,
+234 ofertas, 1,583 registros pendientes.** Recuperación: `recovery-ROLLBACK.sql`
+de `collectors/artifacts/imaging-integration-20261108/release-v4` (ocultar
+identidades y restaurar seis funciones) y `wrangler rollback` a las versiones
+anteriores. Pruebas que ya fallaban sin estos cambios: API 3 (ortografía y
+analítica), Patient 4 (analítica, bienvenida, agrupación). Siguen pendientes
+TC, RM, ultrasonido y 83 radiografías fuera del contrato (necesitan contratos
+propios), perfiles de laboratorio y Papanicolaou/VPH.
+
 **3-dic (ronda 2): dieciséis lotes más (`reviewed-aliases-20261203-06…21`)**: 140 órdenes de laboratorio de Salud Digna, SEMIN y otros cinco laboratorios (literales o alias de proveedor a conceptos existentes); 806 registros, sin ofertas. **Pendientes: 496 estudios / 2,549 registros**, de los cuales 394 estudios / 2,235 registros son imagen (rayos X, TC, RM, ultrasonido, densitometría) y esperan la aprobación D-006 del paquete de imagen; quedan 26 perfiles/químicas de laboratorio (composición pendiente) y 2 de Papanicolaou/VPH (categoría no laboratorio).
 
 **3-dic: cinco lotes más (`reviewed-aliases-20261203-01…05`)**: 39 conceptos nuevos de Salud Digna (+ Antitrombina III e inhibidor C1 de SEMIN, prueba de embarazo de Labxonaca); 315 registros. Pendientes: 641 estudios / 3,355 registros. «Eosinófilos en moco nasal» espera el tipo de muestra `nasal_mucus` (no existe en producción); «sangre oculta en heces» ya es alias de hemoglobina humana en heces y requiere revisión. Prueba de la landing del aviso de privacidad alineada con el aviso vigente.

@@ -1,4 +1,6 @@
 export interface Env {
+  /** Coordinated clinical release only; absent means disabled. */
+  RADIOGRAPHY_PROTOCOL_GUARD_ENABLED?: string;
   AGGREGATE_USAGE_ENABLED?: string;
   /** Public telemetry is independent of the notice reminder and defaults to disabled. */
   PUBLIC_ANALYTICS_ENABLED?: string;

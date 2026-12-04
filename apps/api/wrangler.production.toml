@@ -22,6 +22,8 @@ PROVIDER_DOCUMENTS_ENABLED = "false"
 NORMALIZATION_REPROCESS_ENABLED = "false"
 DENUE_COLLECTION_ENABLED = "false"
 PUBLIC_SEARCH_REVIEW_CAPTURE_ENABLED = "false"
+# D-006 aprobado 3-dic-2026: guarda de protocolos de radiografía.
+RADIOGRAPHY_PROTOCOL_GUARD_ENABLED = "true"
 SUPABASE_TIMEOUT_MS = "5000"
 ALLOWED_ORIGINS = "https://pruevia.com.mx,https://app.pruevia.com.mx,https://admin.pruevia.com.mx,https://proveedores.pruevia.com.mx"
 

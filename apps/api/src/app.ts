@@ -112,7 +112,7 @@ export function createHandler(dependencies: Dependencies) {
         return await resolveResponse(request, dependencies.rpc, env, origin, requestId);
       }
       if (url.pathname === '/api/v1/resolve-batch' && request.method === 'POST') {
-        return await resolveBatchResponse(request, dependencies.rpc, origin);
+        return await resolveBatchResponse(request, dependencies.rpc, env, origin);
       }
       if (url.pathname === '/api/v1/resolve-image' && request.method === 'POST') {
         return await resolveImageResponse(request, dependencies.rpc, env, origin, requestId);
@@ -316,6 +316,15 @@ async function searchResponse(request: Request, url: URL, rpc: RpcClient, env: E
     const selectedName = candidate ? safePublicText(candidate.display_name, 200) : null;
     if (!candidate || !selectedName) {
       return json({ error: { code: 'selection_not_available', message: 'Esta opción ya no aparece en la búsqueda. Revisa los resultados y vuelve a elegir.' } }, 409, origin);
+    }
+    if (domain === 'health_diagnostics' && env.RADIOGRAPHY_PROTOCOL_GUARD_ENABLED === 'true') {
+      const selection = await rpc.call<unknown>('api_validate_radiography_selection', {
+        p_query: query,
+        p_service_id: selectedId,
+      });
+      if (!isRecord(selection) || selection.selection_allowed !== true) {
+        return json({ error: { code: 'selection_requires_clarification', message: 'Esta opción no confirma todos los detalles de tu búsqueda. Revisa la orden o precisa el estudio.' } }, 409, origin);
+      }
     }
     const chosenRows = await rpc.call<SearchRow[]>('api_search', {
       p_query: selectedName,
@@ -859,14 +868,14 @@ function isUrlField(key: string): boolean {
     || normalized.endsWith('_uri');
 }
 
-async function resolveBatchResponse(request: Request, rpc: RpcClient, origin: string): Promise<Response> {
+async function resolveBatchResponse(request: Request, rpc: RpcClient, env: Env, origin: string): Promise<Response> {
   const input = await readJsonObject(request, 16_384, origin);
   if (input instanceof Response) return input;
   const parsed = parseBatchRequest(input);
   if (!parsed.ok) return json({ error: parsed.error }, 400, origin);
   const context = parsePackageContext(input, origin);
   if (context instanceof Response) return context;
-  return json(await resolvePackagePayload(parsed.value, context, rpc), 200, origin);
+  return json(await resolvePackagePayload(parsed.value, context, rpc, false, env.RADIOGRAPHY_PROTOCOL_GUARD_ENABLED === 'true'), 200, origin);
 }
 
 async function resolveImageResponse(request: Request, rpc: RpcClient, env: Env, origin: string, requestId?: string): Promise<Response> {
@@ -951,7 +960,7 @@ async function resolveImageResponse(request: Request, rpc: RpcClient, env: Env, 
       ocr: { engine: ocr.engine, model: ocr.model, text: ocr.text },
     }, 422, origin);
   }
-  const packageResult = await resolvePackagePayload(parsed.value, context, rpc, true);
+  const packageResult = await resolvePackagePayload(parsed.value, context, rpc, true, env.RADIOGRAPHY_PROTOCOL_GUARD_ENABLED === 'true');
   const lowConfidenceLines = (ocr.lines ?? [])
     .filter((line) => line.confidence !== null && line.confidence < 0.9)
     .map((line) => line.text);
@@ -1270,10 +1279,13 @@ async function resolvePackagePayload(
   context: PackageContext,
   rpc: RpcClient,
   fromOcr = false,
+  guardRadiography = false,
 ): Promise<PackageResolutionResponse> {
+  guardRadiography = guardRadiography && context.domain === 'health_diagnostics';
   const effective = await segmentFreeFormPackageText(parsed, context.domain, rpc);
-  const raw = await rpc.call<unknown>(fromOcr ? 'api_resolve_ocr_package' : 'api_resolve_package', {
+  const raw = await rpc.call<unknown>(guardRadiography ? 'api_resolve_radiography_package' : fromOcr ? 'api_resolve_ocr_package' : 'api_resolve_package', {
     p_items: effective.items,
+    ...(guardRadiography ? { p_original_items: effective.original_items ?? [], p_from_ocr: fromOcr } : {}),
     p_domain_code: context.domain,
     p_latitude: context.latitude,
     p_longitude: context.longitude,
@@ -1333,7 +1345,7 @@ async function segmentFreeFormPackageText(
     return parsed;
   }
   const segments = readCatalogSegments(response, parsed.original_text);
-  return segments === null ? parsed : { ...parsed, items: segments };
+  return segments === null ? parsed : { ...parsed, items: segments, original_items: [...segments] };
 }
 
 async function adminResponse(request: Request, url: URL, env: Env, rpc: RpcClient, origin: string, requestId: string, authenticateAdmin: (request: Request, env: Env) => Promise<AdminUser | null>): Promise<Response> {

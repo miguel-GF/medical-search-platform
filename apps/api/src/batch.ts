@@ -21,6 +21,8 @@ const OBJECTIVES: PackageObjective[] = ['all_in_one', 'lowest_cost', 'nearest', 
 
 export interface ParsedBatchRequest {
   items: string[];
+  /** Original lines retained before preparation and OCR correction. */
+  original_items?: string[];
   original_text: string;
   /** Whether items came from free-form text and may need catalog segmentation. */
   input_source: 'text' | 'items';
@@ -96,11 +98,13 @@ export function parseBatchRequest(input: Record<string, unknown>): BatchParseRes
     return { ok: false, error: { code: 'invalid_items', message: 'max_solutions must be an integer between 1 and 20' } };
   }
 
+  const originalItems = [...items];
   const prepared = extractPreparationQualifiers(items);
   return {
     ok: true,
     value: {
       items: prepared.items,
+      original_items: originalItems,
       original_text: originalText,
       input_source: hasItems ? 'items' : 'text',
       preparation_notes: prepared.notes,
