@@ -1,5 +1,7 @@
 # Estado y prioridades de Pruevia
 
+**4-dic: captura semanal de laboratorios chicos activa (D-034).** Ver [operación](OPERATIONS_GUIDE.md#captura-semanal-de-laboratorios-chicos); primera corrida: 107 registros de 6 fuentes; Clínica de Diagnóstico falla (dominio) y Riex en cuarentena. Se corrigió `render_ingest_artifact.py`, que sobrescribía la política de la fuente.
+
 **3-dic: composición declarada de 5 perfiles** (32 componentes; sólo donde la fuente lista el contenido; [detalle](proposals/20261203-literal-imaging/README.md#composición-de-perfiles-3-dic-panel_componentspy)).
 
 **3-dic: cero pendientes del crawler.** Imagen literal de Salud Digna (TC, RM,

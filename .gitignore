@@ -42,3 +42,4 @@ __pycache__/
 # Private legal review annexes can reproduce the responsible person's published
 # identity/address. Keep those local; share the generated PDF deliberately.
 docs/legal/privado/
+collectors/.venv/
