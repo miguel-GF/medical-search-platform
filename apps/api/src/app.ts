@@ -1545,7 +1545,7 @@ async function adminResponse(request: Request, url: URL, env: Env, rpc: RpcClien
     );
   }
   const adminLookups: Record<string, { rpc: string; limit: number }> = {
-    '/api/v1/admin/providers': { rpc: 'api_admin_providers', limit: 200 },
+    '/api/v1/admin/providers': { rpc: 'api_admin_providers', limit: 1000 },
     '/api/v1/admin/locations': { rpc: 'api_admin_locations', limit: 200 },
     '/api/v1/admin/offers': { rpc: 'api_admin_offers', limit: 200 },
     '/api/v1/admin/prices': { rpc: 'api_admin_prices', limit: 200 },
@@ -1559,6 +1559,25 @@ async function adminResponse(request: Request, url: URL, env: Env, rpc: RpcClien
   }
   if (request.method === 'GET' && url.pathname === '/api/v1/admin/alerts') {
     return json(sanitizePublicPayload(await rpc.call<AdminAlert[]>('api_admin_alerts', { p_status: url.searchParams.get('status'), p_limit: parseBoundedInt(url.searchParams.get('limit'), 100, 1, 200) }, { admin: true })), 200, origin);
+  }
+  const providerStatusMatch = url.pathname.match(/^\/api\/v1\/admin\/providers\/([^/]+)\/status$/i);
+  if (providerStatusMatch && request.method === 'POST') {
+    if (!isUuid(providerStatusMatch[1])) return json({ error: { code: 'invalid_id', message: 'provider id must be a UUID' } }, 400, origin);
+    const body = await readJsonObject(request, 16_384, origin);
+    if (body instanceof Response) return body;
+    if (!['active', 'suspended'].includes(String(body.status))) {
+      return json({ error: { code: 'invalid_body', message: 'status must be active or suspended' } }, 400, origin);
+    }
+    if (body.reason !== undefined && body.reason !== null && (typeof body.reason !== 'string' || body.reason.length > 1000)) {
+      return json({ error: { code: 'invalid_body', message: 'reason must be at most 1000 characters' } }, 400, origin);
+    }
+    return json(await rpc.call('api_admin_set_provider_status', {
+      p_provider_brand_id: providerStatusMatch[1],
+      p_status: body.status,
+      p_reason: typeof body.reason === 'string' ? body.reason : null,
+      p_reviewer_user_id: user.id,
+      p_request_id: operationRequestId,
+    }, { admin: true }), 200, origin);
   }
   const alertStatusMatch = url.pathname.match(/^\/api\/v1\/admin\/alerts\/([^/]+)\/status$/i);
   if (alertStatusMatch && request.method === 'POST') {

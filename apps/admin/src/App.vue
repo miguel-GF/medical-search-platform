@@ -144,7 +144,7 @@ const tableFilterConfig = computed(() => {
     case 'research': return { ...base, placeholder: '', showTime: false };
     case 'analytics': return { ...base, placeholder: '', showTime: false };
     case 'overview': return { ...base, placeholder: 'Buscar corrida por fuente o estado…', showTime: true, statusOptions: statusOptions([{ label: 'Completadas', value: 'succeeded' }, { label: 'Fallidas', value: 'failed' }, { label: 'Cuarentena', value: 'quarantined' }]) };
-    case 'providers': return { ...base, placeholder: 'Buscar proveedor…', showTime: false, statusOptions: statusOptions([{ label: 'Activos', value: 'active' }, { label: 'Inactivos', value: 'inactive' }]), secondaryLabel: 'Verificación', secondaryOptions: statusOptions([{ label: 'Verificados', value: 'verified' }, { label: 'Pendientes', value: 'pending' }]) };
+    case 'providers': return { ...base, placeholder: 'Buscar proveedor…', showTime: false, statusOptions: statusOptions([{ label: 'Activos', value: 'active' }, { label: 'Desactivados', value: 'suspended' }, { label: 'Inactivos', value: 'inactive' }]), secondaryLabel: 'Verificación', secondaryOptions: statusOptions([{ label: 'Verificados', value: 'verified' }, { label: 'Pendientes', value: 'pending' }]) };
     case 'locations': return { ...base, placeholder: 'Buscar sucursal, proveedor o ciudad…', showTime: false, statusOptions: statusOptions([{ label: 'Activas', value: 'active' }, { label: 'Inactivas', value: 'inactive' }]) };
     case 'offers': return { ...base, placeholder: 'Buscar servicio o proveedor…', showTime: true, statusOptions: statusOptions([{ label: 'Activas', value: 'active' }, { label: 'Inactivas', value: 'inactive' }]) };
     case 'prices': return { ...base, placeholder: 'Buscar servicio o proveedor…', showTime: true, secondaryLabel: 'Tipo de precio', secondaryOptions: statusOptions([{ label: 'Particular', value: 'cash' }, { label: 'Aseguradora', value: 'insured' }, { label: 'Paquete', value: 'package' }]) };
@@ -272,7 +272,7 @@ const dashboard = computed(() => dashboardData.value
 function statusLabel(value: string): string {
   const labels: Record<string, string> = {
     succeeded: 'Completada', failed: 'Fallida', quarantined: 'En cuarentena', partial: 'Parcial',
-    active: 'Activo', inactive: 'Inactivo', verified: 'Verificado', pending: 'Pendiente',
+    active: 'Activo', inactive: 'Inactivo', suspended: 'Desactivado', verified: 'Verificado', pending: 'Pendiente',
     ambiguous: 'Ambiguo', no_match: 'Sin cobertura', resolved: 'Resuelto', approved: 'Aprobado',
     acknowledged: 'Reconocido', ignored: 'Ignorado', open: 'Abierto', critical: 'Crítico',
     high: 'Alta', medium: 'Media', low: 'Baja', parsed: 'Procesado', valid: 'Válido',
@@ -837,6 +837,28 @@ async function markNoMatch() {
   finally { loading.value = false; }
 }
 
+async function toggleProvider(row: ProviderRow) {
+  const next = row.status === 'suspended' ? 'active' : 'suspended';
+  if (row.status !== 'active' && row.status !== 'suspended') return;
+  const question = next === 'suspended'
+    ? `¿Desactivar ${row.provider_name}? Dejará de aparecer en las búsquedas y la captura semanal lo saltará. Sus datos se conservan.`
+    : `¿Reactivar ${row.provider_name}? Volverá a aparecer en las búsquedas.`;
+  if (!window.confirm(question)) return;
+  const generation = authGeneration;
+  const userId = session.value?.user.id ?? null;
+  const key = `provider:${row.provider_id}:${next}`;
+  try {
+    await api.setProviderStatus(row.provider_id, next, undefined, mutationRequestId(key));
+    if (!isCurrentAuth(generation, userId)) return;
+    row.status = next;
+    clearMutationRequestId(key);
+    notice.value = next === 'suspended' ? `${row.provider_name} desactivado.` : `${row.provider_name} reactivado.`;
+  }
+  catch (cause) {
+    if (isCurrentAuth(generation, userId)) error.value = errorMessage(cause, 'No se pudo cambiar el estado del proveedor');
+  }
+}
+
 async function updateAlert(row: AlertRow, status: 'acknowledged' | 'resolved' | 'ignored') {
   const generation = authGeneration;
   const userId = session.value?.user.id ?? null;
@@ -1096,7 +1118,7 @@ onUnmounted(() => {
     <section v-if="tab === 'overview' && dashboard?.normalization_no_match && dashboard?.normalization_closed_no_match !== undefined" class="coverage-actions-panel panel"><div><p class="eyebrow">AUTOMATIZACIÓN SEGURA</p><h3>Reduce el trabajo repetitivo</h3><p class="panel-description">Primero analizamos coincidencias exactas y alias ya aprobados. Nada ambiguo se resuelve automáticamente.</p></div><div class="coverage-actions"><button class="secondary" type="button" :disabled="exactReprocessLoading" @click="previewExactReprocess"><UiIcon name="refresh" :size="16" />{{ exactReprocessLoading ? 'Analizando…' : 'Analizar coincidencias' }}</button><button v-if="exactReprocessResult?.eligible_total" class="primary" type="button" :disabled="exactReprocessLoading" @click="applyExactReprocess">Resolver {{ formatNumber(Math.min(exactReprocessResult.eligible_total, 200)) }} seguras</button><p v-if="exactReprocessResult" class="coverage-result">{{ exactReprocessResult.applied ? `Resueltas ${formatNumber(exactReprocessResult.processed)}` : `${formatNumber(exactReprocessResult.eligible_total)} coincidencias seguras disponibles` }} · {{ formatNumber(exactReprocessResult.remaining_eligible) }} restantes</p></div></section>
     <p v-if="tab === 'overview' && dashboard?.normalization_closed_no_match" class="closed-coverage-note"><UiIcon name="check" :size="16" /><span><strong>{{ formatNumber(dashboard.normalization_closed_no_match) }}</strong> registros ya están cerrados como “sin cobertura” y se conservan en la auditoría. No requieren revisión manual.</span></p>
     </template>
-    <main v-else-if="tab === 'providers'" class="panel"><div class="panel-title"><div><p class="eyebrow">RED MÉDICA</p><h2>Proveedores</h2><p class="panel-description">Organizaciones disponibles para los pacientes.</p></div><span class="record-count">{{ providers.length }} registros</span></div><div class="table-wrap"><table><thead><tr><th>Proveedor</th><th>Estado</th><th>Verificación</th><th>Sucursales</th><th>Servicios</th></tr></thead><tbody><tr v-for="row in providers" :key="row.provider_id"><td><strong>{{ row.provider_name }}</strong></td><td><span class="status" :class="row.status">{{ statusLabel(row.status) }}</span></td><td>{{ statusLabel(row.verification_status) }}</td><td>{{ row.locations_count }}</td><td>{{ row.active_offers_count }}</td></tr><tr v-if="!providers.length"><td colspan="5" class="empty">Sin proveedores.</td></tr></tbody></table></div></main>
+    <main v-else-if="tab === 'providers'" class="panel"><div class="panel-title"><div><p class="eyebrow">RED MÉDICA</p><h2>Proveedores</h2><p class="panel-description">Organizaciones disponibles para los pacientes.</p></div><span class="record-count">{{ providers.length }} registros</span></div><div class="table-wrap"><table><thead><tr><th>Proveedor</th><th>Estado</th><th>Verificación</th><th>Sucursales</th><th>Servicios</th><th>Visible</th></tr></thead><tbody><tr v-for="row in providers" :key="row.provider_id"><td><strong>{{ row.provider_name }}</strong></td><td><span class="status" :class="row.status">{{ statusLabel(row.status) }}</span></td><td>{{ statusLabel(row.verification_status) }}</td><td>{{ row.locations_count }}</td><td>{{ row.active_offers_count }}</td><td><label v-if="row.status === 'active' || row.status === 'suspended'" class="provider-switch"><input type="checkbox" role="switch" :checked="row.status === 'active'" :aria-label="`Visible: ${row.provider_name}`" @click.prevent="toggleProvider(row)" /><span>{{ row.status === 'active' ? 'Sí' : 'No' }}</span></label><span v-else>—</span></td></tr><tr v-if="!providers.length"><td colspan="6" class="empty">Sin proveedores.</td></tr></tbody></table></div></main>
     <main v-else-if="tab === 'locations'" class="panel"><div class="panel-title"><div><p class="eyebrow">COBERTURA GEOGRÁFICA</p><h2>Sucursales</h2><p class="panel-description">Ubicaciones donde se ofrecen los servicios.</p></div><span class="record-count">{{ locations.length }} registros</span></div><div class="table-wrap"><table><thead><tr><th>Proveedor</th><th>Sucursal</th><th>Dirección</th><th>Localidad</th><th>Estado</th><th>Coordenadas</th></tr></thead><tbody><tr v-for="row in locations" :key="row.location_id"><td><strong>{{ row.provider_name }}</strong></td><td>{{ row.location_name }}</td><td>{{ row.address ?? '—' }}</td><td>{{ row.locality ?? '—' }}</td><td><span class="status" :class="row.status">{{ statusLabel(row.status) }}</span></td><td>{{ row.latitude ?? '—' }}, {{ row.longitude ?? '—' }}</td></tr><tr v-if="!locations.length"><td colspan="6" class="empty">Sin sucursales.</td></tr></tbody></table></div></main>
     <main v-else-if="tab === 'offers'" class="panel"><div class="panel-title"><div><p class="eyebrow">CATÁLOGO PUBLICADO</p><h2>Servicios</h2><p class="panel-description">Oferta activa por proveedor.</p></div><span class="record-count">{{ offers.length }} registros</span></div><div class="table-wrap"><table><thead><tr><th>Proveedor</th><th>Servicio</th><th>Estado</th><th>Precios vigentes</th><th>Última observación</th></tr></thead><tbody><tr v-for="row in offers" :key="row.offer_id"><td><strong>{{ row.provider_name }}</strong></td><td>{{ row.service_name }}</td><td><span class="status" :class="row.status">{{ statusLabel(row.status) }}</span></td><td>{{ row.current_price_count }}</td><td>{{ formatDate(row.last_seen_at) }}</td></tr><tr v-if="!offers.length"><td colspan="5" class="empty">Sin servicios.</td></tr></tbody></table></div></main>
     <main v-else-if="tab === 'prices'" class="panel"><div class="panel-title"><div><p class="eyebrow">PRECIOS VIGENTES</p><h2>Precios</h2><p class="panel-description">Importes publicados y su última fuente de verificación.</p></div><span class="record-count">{{ prices.length }} registros</span></div><div class="table-wrap"><table><thead><tr><th>Proveedor</th><th>Servicio</th><th>Tipo</th><th>Importe</th><th>Última observación</th><th>Fuente</th></tr></thead><tbody><tr v-for="row in prices" :key="row.price_version_id"><td><strong>{{ row.provider_name }}</strong></td><td>{{ row.service_name }}</td><td>{{ statusLabel(row.price_type) }}</td><td><strong>{{ row.amount_minor / 100 }} {{ row.currency }}</strong></td><td>{{ formatDate(row.last_seen_at) }}</td><td><a v-if="row.source_url" :href="row.source_url" target="_blank" rel="noopener noreferrer">Abrir fuente</a><span v-else>—</span></td></tr><tr v-if="!prices.length"><td colspan="6" class="empty">Sin precios registrados.</td></tr></tbody></table></div></main>

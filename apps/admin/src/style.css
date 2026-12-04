@@ -300,3 +300,6 @@ pre { max-width: 430px; max-height: 240px; margin: 8px 0 0; overflow: auto; padd
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+.status.suspended { color: var(--color-danger, #b42318); background: var(--color-danger-soft, #fef3f2); }
+.provider-switch { display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer; }
+.provider-switch input { width: 2.2rem; height: 1.2rem; accent-color: var(--color-success); cursor: pointer; }

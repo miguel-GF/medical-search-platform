@@ -224,6 +224,7 @@ export interface AdminApi {
   addManualCandidate(id: string, input: { catalog_item_id: string; reason: string }, requestId?: string): Promise<{ candidate_id: string; catalog_item_id: string; created: boolean; method: string }>;
   reviewNormalization(id: string, input: { decision: 'approve_candidate' | 'no_match'; selected_candidate_id?: string; alias?: string; reason?: string }, requestId?: string): Promise<unknown>;
   updateAlertStatus(id: string, status: 'acknowledged' | 'resolved' | 'ignored', reason?: string, requestId?: string): Promise<unknown>;
+  setProviderStatus(id: string, status: 'active' | 'suspended', reason?: string, requestId?: string): Promise<unknown>;
   updateQualityIssueStatus(id: string, status: 'acknowledged' | 'resolved' | 'ignored', reason?: string, requestId?: string): Promise<unknown>;
   reprocessExactNormalizations(input?: { apply?: boolean; limit?: number }, requestId?: string): Promise<ExactReprocessResult>;
 }
@@ -346,7 +347,7 @@ export function createAdminApi(baseUrl: string, accessToken: () => Promise<strin
     normalizationDetail: (id, includePayload = false) => request<NormalizationDetail | null>(`/api/v1/admin/normalization/${encodeURIComponent(id)}${includePayload ? '?include_payload=true' : ''}`),
     rawRecords: () => request<RawRecord[]>('/api/v1/admin/raw-records?limit=25'),
     catalogItems: (query) => request<CatalogItem[]>(`/api/v1/admin/catalog-items?q=${encodeURIComponent(query)}&limit=25`),
-    providers: () => request<ProviderRow[]>('/api/v1/admin/providers?limit=200'),
+    providers: () => request<ProviderRow[]>('/api/v1/admin/providers?limit=1000'),
     locations: () => request<LocationRow[]>('/api/v1/admin/locations?limit=200'),
     offers: () => request<OfferRow[]>('/api/v1/admin/offers?limit=200'),
     prices: () => request<PriceRow[]>('/api/v1/admin/prices?limit=200'),
@@ -358,6 +359,7 @@ export function createAdminApi(baseUrl: string, accessToken: () => Promise<strin
     resolveNormalization: (id, input, requestId) => request(`/api/v1/admin/normalization/${encodeURIComponent(id)}/resolve`, { method: 'POST', body: JSON.stringify(input), headers: mutationHeaders(requestId) }),
     addManualCandidate: (id, input, requestId) => request(`/api/v1/admin/normalization/${encodeURIComponent(id)}/candidates`, { method: 'POST', body: JSON.stringify(input), headers: mutationHeaders(requestId) }),
     reviewNormalization: (id, input, requestId) => request(`/api/v1/admin/normalization/${encodeURIComponent(id)}/review`, { method: 'POST', body: JSON.stringify(input), headers: mutationHeaders(requestId) }),
+    setProviderStatus: (id, status, reason, requestId) => request(`/api/v1/admin/providers/${encodeURIComponent(id)}/status`, { method: 'POST', body: JSON.stringify({ status, reason }), headers: mutationHeaders(requestId) }),
     updateAlertStatus: (id, status, reason, requestId) => request(`/api/v1/admin/alerts/${encodeURIComponent(id)}/status`, { method: 'POST', body: JSON.stringify({ status, reason }), headers: mutationHeaders(requestId) }),
     updateQualityIssueStatus: (id, status, reason, requestId) => request(`/api/v1/admin/quality-issues/${encodeURIComponent(id)}/status`, { method: 'POST', body: JSON.stringify({ status, reason }), headers: mutationHeaders(requestId) }),
     reprocessExactNormalizations: (input = {}, requestId) => request<ExactReprocessResult>('/api/v1/admin/normalization/reprocess-exact', { method: 'POST', body: JSON.stringify({ apply: input.apply === true, limit: input.limit ?? 100 }), headers: mutationHeaders(requestId) }),

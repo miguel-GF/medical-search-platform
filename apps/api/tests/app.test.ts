@@ -1036,6 +1036,26 @@ describe('Pruevia API', () => {
       p_status: 'resolved',
       p_request_id: expect.any(String),
     }), { admin: true });
+
+    const provider = await handler(new Request('https://api.test/api/v1/admin/providers/00000000-0000-0000-0000-000000000025/status', {
+      method: 'POST',
+      headers: { authorization: 'Bearer user-token', 'content-type': 'application/json' },
+      body: JSON.stringify({ status: 'suspended', reason: 'Pidió salir' }),
+    }), env);
+    expect(provider.status).toBe(200);
+    expect(rpc.call).toHaveBeenCalledWith('api_admin_set_provider_status', expect.objectContaining({
+      p_provider_brand_id: '00000000-0000-0000-0000-000000000025',
+      p_status: 'suspended',
+      p_reason: 'Pidió salir',
+      p_request_id: expect.any(String),
+    }), { admin: true });
+
+    const badProvider = await handler(new Request('https://api.test/api/v1/admin/providers/00000000-0000-0000-0000-000000000025/status', {
+      method: 'POST',
+      headers: { authorization: 'Bearer user-token', 'content-type': 'application/json' },
+      body: JSON.stringify({ status: 'closed' }),
+    }), env);
+    expect(badProvider.status).toBe(400);
   });
 
   it('rejects invalid normalization cursors before invoking privileged RPCs', async () => {

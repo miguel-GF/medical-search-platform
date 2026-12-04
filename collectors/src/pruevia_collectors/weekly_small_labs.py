@@ -1,7 +1,7 @@
 """Weekly evidence capture for approved small-laboratory websites.
 
 Selects only generic provider sources whose persisted policy is ``approved``,
-that have a linked provider brand and an active endpoint. For each one it runs
+that have an active linked provider brand (Admin switch) and an active endpoint. For each one it runs
 the bounded generic crawler (robots.txt respected), re-checks the approval and
 publishes the succeeded artifact as ingest evidence (raw records and
 observations) through the Supabase Management API. It never writes catalog,
@@ -30,6 +30,8 @@ PREFIX = "Generic provider discovery — "
 SELECT = (
     "select s.id::text as id, s.name, se.url from ingest.sources s "
     "join ingest.source_endpoints se on se.source_id=s.id and se.status='active' "
+    # A provider switched off in Admin (status 'suspended') is never collected.
+    "join core.provider_brands b on b.id=s.provider_brand_id and b.status='active' "
     "where s.name like 'Generic provider discovery — %' and s.source_type='public_website' "
     "and s.status='active' and s.usage_policy_status='approved' and s.provider_brand_id is not null "
     "order by s.name"
