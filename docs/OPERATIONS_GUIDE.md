@@ -373,27 +373,39 @@ no usarlo sobre datos valiosos sin autorización y recuperación definida. No ej
 
 ## Captura semanal de laboratorios chicos
 
-Decisión del propietario (D-034, 3-dic-2026): recolección semanal **sólo** de fuentes
-genéricas de laboratorios chicos con `usage_policy_status='approved'`, marca enlazada y
-endpoint activo (hoy: Family Labs, Labopat, Laboratorio Asesores, Labxonaca, Lafer,
-Verkenlab, Riex y Clínica de Diagnóstico). Salud Digna, Ruiz, SEMIN y Chopo siguen en
-`review_required` y no se recolectan.
+(Desde el 4-dic-2026 incluye también laboratorios grandes y Dr. Simi.)
 
+Decisiones del propietario: D-034 (3-dic-2026, laboratorios chicos) y D-035 (4-dic-2026,
+laboratorios grandes y Dr. Simi). Se recolecta una fuente sólo si tiene
+`usage_policy_status='approved'`, endpoint activo y su marca está **activa** (el
+interruptor «Visible» de Admin → Proveedores).
+
+- Genéricas (laboratorios chicos): Family Labs, Labopat, Laboratorio Asesores, Labxonaca,
+  Lafer, Verkenlab, Riex y Clínica de Diagnóstico.
+- Dedicadas (`DEDICATED` en `weekly_small_labs.py`): Salud Digna (catálogo y
+  sucursales), Chopo (`--max-pages 80`), Ruiz, Linfolab, Dr. Simi (sucursales) y Dr. Simi
+  catálogo con precios por sucursal de Puebla (`cli_dr_simi_catalog`, API pública
+  `portal.ssdrsimi.com.mx/API_SSS/api`, sólo endpoints de catálogo). SEMIN queda fuera:
+  su `robots.txt` prohíbe la API de catálogo.
 - Ejecutor: `python -m pruevia_collectors.weekly_small_labs --artifact-root DIR`
-  (respeta `robots.txt`, vuelve a comprobar la aprobación antes de publicar y sólo
-  escribe evidencia en `ingest`; nunca catálogo, ofertas ni precios).
+  (`--only CLAVE` para una sola fuente; `--dry-run` no publica). Respeta `robots.txt`,
+  vuelve a comprobar la aprobación antes de publicar y sólo escribe evidencia en
+  `ingest`; nunca catálogo, ofertas ni precios.
 - GitHub Actions: [collector-small-labs-weekly.yml](../.github/workflows/collector-small-labs-weekly.yml),
-  domingos 02:17 (Ciudad de México). Requiere la variable de repositorio
-  `PRUEVIA_SMALL_LABS_WEEKLY_ENABLED=true` y el secreto `SUPABASE_ACCESS_TOKEN`
-  (token personal de Supabase, no la contraseña de la base).
+  domingos 02:17 (Ciudad de México), límite 240 min. Requiere la variable de
+  repositorio `PRUEVIA_SMALL_LABS_WEEKLY_ENABLED=true` y el secreto
+  `SUPABASE_ACCESS_TOKEN` (token personal de Supabase, no la contraseña de la base).
 - Respaldo local: tarea de Windows «Pruevia - laboratorios chicos (semanal)», lunes
   09:00, [scripts/run_small_labs_weekly.ps1](../scripts/run_small_labs_weekly.ps1) con
   `collectors/.venv` y `--skip-recent-days 5` (salta lo ya capturado por GitHub).
   Registros en `collectors/artifacts/weekly-small-labs/run-*.log`.
 - Una corrida `quarantined` o `failed` no se publica. Los títulos nuevos entran a la
   cola de normalización por el paso revisado habitual.
-- Para detener: variable en `false` / deshabilitar la tarea; para retirar una fuente,
-  devolver su política a `review_required` (el ejecutor la excluye).
+- Para retirar a un proveedor (p. ej. si responde al aviso pidiendo no aparecer):
+  Admin → Proveedores → apagar «Visible». Desaparece de búsqueda, resolución y
+  paquetes y la captura semanal lo salta; sus datos se conservan y al reactivarlo
+  vuelve igual. Cada cambio queda en `audit.events` (`provider_brand.status_changed`).
+- Para detener todo: variable en `false` / deshabilitar la tarea.
 
 ## Actividad mínima de Supabase
 

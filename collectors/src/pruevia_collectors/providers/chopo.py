@@ -337,7 +337,13 @@ class ChopoProductAdapter:
 def parse_chopo_page(page: ChopoPage) -> list[SourceRecord]:
     parser = ChopoListingParser(page_url=page.url)
     parser.feed(page.html)
-    return [chopo_item_to_record(item, page=page) for item in parser.finish()]
+    # Listing cards without a published price (e.g. "cotizar") are not offer
+    # evidence; skip them instead of failing the whole run.
+    return [
+        chopo_item_to_record(item, page=page)
+        for item in parser.finish()
+        if parse_price_text(str(item.get("price_text") or ""))
+    ]
 
 
 def parse_chopo_product(page: ChopoProductPage) -> SourceRecord:

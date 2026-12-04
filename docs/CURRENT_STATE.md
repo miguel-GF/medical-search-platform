@@ -1,5 +1,7 @@
 # Estado y prioridades de Pruevia
 
+**4-dic: captura semanal ampliada a laboratorios grandes y Dr. Simi (D-035) e interruptor de proveedor en Admin.** Primera publicación de evidencia: Ruiz 4,616, Chopo 1,537 (se omiten tarjetas sin precio), Dr. Simi catálogo 1,038 estudios con precio en Puebla (nuevo `cli_dr_simi_catalog`), Salud Digna 832 + 16 sucursales, Linfolab 6, Dr. Simi sucursales 1. SEMIN excluido por `robots.txt`. 15 fuentes aprobadas; sin ofertas nuevas. Aviso a laboratorios: [borrador](outreach/AVISO_LABORATORIOS_20261204.md).
+
 **4-dic: captura semanal de laboratorios chicos activa (D-034).** Ver [operación](OPERATIONS_GUIDE.md#captura-semanal-de-laboratorios-chicos); primera corrida: 107 registros de 6 fuentes; Clínica de Diagnóstico falla (dominio) y Riex en cuarentena. Se corrigió `render_ingest_artifact.py`, que sobrescribía la política de la fuente.
 
 **3-dic: composición declarada de 5 perfiles** (32 componentes; sólo donde la fuente lista el contenido; [detalle](proposals/20261203-literal-imaging/README.md#composición-de-perfiles-3-dic-panel_componentspy)).

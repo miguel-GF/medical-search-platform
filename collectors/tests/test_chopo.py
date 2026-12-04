@@ -33,6 +33,15 @@ def test_chopo_parser_extracts_names_skus_urls_and_prices():
     assert records[1].payload["prices"] == {"regular": 80099}
 
 
+def test_chopo_listing_skips_cards_without_published_price():
+    page = fixture_page()
+    unpriced = ChopoPage(1, page.url, page.html.replace("Precio $800.99", "Cotizar"))
+
+    records = parse_chopo_page(unpriced)
+
+    assert [record.external_record_id for record in records] == ["17002"]
+
+
 def test_chopo_price_parser_keeps_minor_units():
     assert parse_price_text("Precio $1,500.00 $975.5") == {"regular": 150000, "online": 97550}
     assert parse_price_text("Sin precio") == {}
