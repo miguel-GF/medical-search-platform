@@ -1,0 +1,12 @@
+{
+  "existing_checked": 925,
+  "existing_changed": 0,
+  "changed_examples": {},
+  "new_items": 251,
+  "positive_exact": 249,
+  "positive_failures": {
+    "Radiografía de ESCANOMETRIA (MEDICIÓN RADIOLÓGICA DE MIEMBROS INFERIORES)": "|no_match",
+    "Angiotomografía DE MIEMBROS INFERIORES CONTRASTADA": "|no_match"
+  },
+  "negative_wrongly_resolved": []
+}

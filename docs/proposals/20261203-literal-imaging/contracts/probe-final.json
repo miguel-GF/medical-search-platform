@@ -1,0 +1,9 @@
+{
+  "existing_checked": 1176,
+  "existing_changed": 0,
+  "changed_examples": {},
+  "new_items": 86,
+  "positive_exact": 86,
+  "positive_failures": {},
+  "negative_wrongly_resolved": []
+}

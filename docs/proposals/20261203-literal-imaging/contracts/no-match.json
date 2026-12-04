@@ -1,0 +1,65 @@
+[
+  {
+    "provider_brand_id": "50b83eca-9d70-5d36-a3b2-efd4cd5553d7",
+    "normalized_input": "tomografia",
+    "raw_text": "Tomografia",
+    "expected_rows": 1,
+    "reason": "Encabezado de categoría, no un estudio: no declara región ni contraste."
+  },
+  {
+    "provider_brand_id": "50b83eca-9d70-5d36-a3b2-efd4cd5553d7",
+    "normalized_input": "quimica sanguinea",
+    "raw_text": "Química sanguínea",
+    "expected_rows": 1,
+    "reason": "Nombre genérico sin número ni lista de elementos; no identifica un pedido."
+  },
+  {
+    "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+    "normalized_input": "resonancia",
+    "raw_text": "Resonancia",
+    "expected_rows": 1,
+    "reason": "Encabezado de categoría, no un estudio."
+  },
+  {
+    "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+    "normalized_input": "tomografia",
+    "raw_text": "Tomografía",
+    "expected_rows": 1,
+    "reason": "Encabezado de categoría, no un estudio."
+  },
+  {
+    "provider_brand_id": "539dc30f-63a6-52d8-8ba4-8bd3e5deadab",
+    "normalized_input": "ultrasonido",
+    "raw_text": "Ultrasonido",
+    "expected_rows": 1,
+    "reason": "Encabezado de categoría, no un estudio."
+  },
+  {
+    "provider_brand_id": "9a4520c4-4597-58d9-b8d8-38364b57284a",
+    "normalized_input": "resonancia",
+    "raw_text": "RESONANCIA",
+    "expected_rows": 1,
+    "reason": "Encabezado de categoría, no un estudio."
+  },
+  {
+    "provider_brand_id": "9a4520c4-4597-58d9-b8d8-38364b57284a",
+    "normalized_input": "tomografia",
+    "raw_text": "TOMOGRAFIA",
+    "expected_rows": 1,
+    "reason": "Encabezado de categoría, no un estudio."
+  },
+  {
+    "provider_brand_id": "9a4520c4-4597-58d9-b8d8-38364b57284a",
+    "normalized_input": "ultrasonido",
+    "raw_text": "ULTRASONIDO",
+    "expected_rows": 1,
+    "reason": "Encabezado de categoría, no un estudio."
+  },
+  {
+    "provider_brand_id": "f86e479a-548d-5ef9-a689-ee7cf8b78a05",
+    "normalized_input": "sars cov 2 covid 19",
+    "raw_text": "SARS-COV-2 (COVID-19)",
+    "expected_rows": 6,
+    "reason": "Título sin técnica (PCR, antígeno o anticuerpos); no identifica un pedido sin la ficha del laboratorio."
+  }
+]

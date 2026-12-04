@@ -1,5 +1,14 @@
 # Estado y prioridades de Pruevia
 
+**3-dic: cero pendientes del crawler.** Imagen literal de Salud Digna (TC, RM,
+ultrasonido, densitometría, 83 radiografías sin protocolo, ECG, nutrición: 1,289
+registros) y pendientes finales de laboratorio, perfiles, patología e imagen de otros
+proveedores (280) aplicados con evaluación previa con rollback; 14 registros que eran
+encabezados de categoría o nombres genéricos sin técnica cerrados como `no_match` con
+motivo mediante `api_admin_review_normalization`. **1,262 conceptos activos, 234
+ofertas, 0 pendientes.** Perfiles quedan como pedidos nominales sin composición.
+[Contratos, pruebas y recuperación](proposals/20261203-literal-imaging/README.md).
+
 **3-dic: imagen y propuestas de precio publicadas (D-033).** Migraciones
 `20261203120000_radiography_protocol_guard` y `20261121100000_provider_price_proposals`
 aplicadas y registradas (119 migraciones). API `pruevia-api` versión
