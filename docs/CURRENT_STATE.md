@@ -1,5 +1,7 @@
 # Estado y prioridades de Pruevia
 
+**3-dic: composición declarada de 5 perfiles** (32 componentes; sólo donde la fuente lista el contenido; [detalle](proposals/20261203-literal-imaging/README.md#composición-de-perfiles-3-dic-panel_componentspy)).
+
 **3-dic: cero pendientes del crawler.** Imagen literal de Salud Digna (TC, RM,
 ultrasonido, densitometría, 83 radiografías sin protocolo, ECG, nutrición: 1,289
 registros) y pendientes finales de laboratorio, perfiles, patología e imagen de otros
