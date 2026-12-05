@@ -499,7 +499,7 @@ def render(*, apply: bool = False, fixture: Path = FIXTURE) -> str:
     total = expected_rows(review)
     if not 1 <= len(rows) <= 40 or not 1 <= total <= 200:
         raise ValueError("Review must contain 1..40 aliases and 1..200 crawler rows")
-    if not re.fullmatch(r"pruevia:evidence-review:[0-9]{8}:[0-9]{2}", review["review_id"]):
+    if not re.fullmatch(r"pruevia:evidence-review:[0-9]{8}:[0-9]{2,3}", review["review_id"]):
         raise ValueError("A dated research review ID is required")
     if not review.get("reviewed_by") or not review.get("authorization") or not review.get("scope"):
         raise ValueError("Review attribution, authorization and scope are required")

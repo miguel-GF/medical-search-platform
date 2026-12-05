@@ -35,9 +35,17 @@ from render_ingest_artifact import render_chunks  # noqa: E402
 PROJECT_REF = "ymtcmfgwuzdqtsbuvzqf"
 PREFIX = "Generic provider discovery — "
 
+SALUD_DIGNA_PUEBLA_SLUGS = (
+    "puebla", "puebla-angelopolis", "puebla-azaleas", "puebla-azcarate", "puebla-capu", "puebla-el-porvenir",
+    "puebla-municipio-libre", "puebla-san-sebastian", "puebla-xilotzingo", "san-andres-cholula",
+    "san-martin-texmelucan", "san-pedro-cholula", "tehuacan",
+)
+
 # source_key -> (module, arguments). Keys match the collectors' SourceSpec.
 DEDICATED: dict[str, tuple[str, tuple[str, ...]]] = {
-    "salud_digna_puebla": ("pruevia_collectors.cli_salud_digna", ()),
+    # Salud Digna returns prices per clinic: collect all 13 Puebla clinics.
+    "salud_digna_puebla": ("pruevia_collectors.cli_salud_digna", tuple(
+        arg for slug in SALUD_DIGNA_PUEBLA_SLUGS for arg in ("--location-slug", slug))),
     "salud_digna_puebla_locations": ("pruevia_collectors.cli_salud_digna_locations", ()),
     "chopo_puebla": ("pruevia_collectors.cli_chopo", ("--max-pages", "80")),
     "ruiz_puebla": ("pruevia_collectors.cli_ruiz", ()),

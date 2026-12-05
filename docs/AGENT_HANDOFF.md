@@ -123,10 +123,9 @@ collector → artefacto local → evidencia publicada (raw_records/observations)
 
 ## Pendientes conocidos
 
-- **Revisión clínica de los 6,601 títulos** del 4-dic. Prioridad: los más buscados
-  y los de Dr. Simi y Chopo, que tienen pocas ofertas.
-- **Salud Digna**: la captura del 4-dic sólo trajo una sucursal (Municipio Libre).
-  Ampliarla a sus 13 sucursales para tener precio en todas.
+- **Revisión de los títulos pendientes** (delegada por el propietario: el agente investiga
+  y resuelve). Contratos listos en `collectors/artifacts/literal-large-labs-20261205/`;
+  pasos en [CURRENT_STATE](CURRENT_STATE.md) (5-dic) y [la propuesta](proposals/20261205-large-labs-literal/).
 - **Dr. Simi**: 6 estudios con precio distinto por sucursal y 3 con dos registros
   de precio diferente quedaron sin oferta. Requieren ofertas por sucursal, y Dr. Simi
   sólo tiene 3 sucursales registradas.
