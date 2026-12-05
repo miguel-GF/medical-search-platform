@@ -61,6 +61,15 @@ PROVIDERS = {
         "slug": "salud-digna",
         "website_url": "https://www.salud-digna.org",
     },
+    # Dr. Simi publishes one price per unit; the collector sets prices.regular
+    # only when every Puebla unit charges the same, so a market scope is exact.
+    "dr_simi_catalog_puebla": {
+        "provider_key": "dr_simi",
+        "brand_key": "dr_simi",
+        "brand_name": "Análisis Clínicos del Dr. Simi",
+        "slug": "analisis-clinicos-dr-simi",
+        "website_url": "https://www.ssdrsimi.com.mx",
+    },
 }
 
 PRICE_TYPES = {

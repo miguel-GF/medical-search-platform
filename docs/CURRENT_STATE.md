@@ -1,5 +1,9 @@
 # Estado y prioridades de Pruevia
 
+**Agentes nuevos: empezar por la [guía de arranque](AGENT_HANDOFF.md).**
+
+**4-dic (noche): ofertas exactas publicadas (D-036).** 1,399 títulos de Ruiz (236), Chopo (170), Salud Digna (sucursal 332, 810) y Dr. Simi (183) coinciden exactamente con conceptos aprobados: **1,404 ofertas activas** (antes 234), con precio y enlace. Se excluyen los títulos sin precio y los duplicados con precio distinto; se desactivaron 4 ofertas de Salud Digna creadas en un primer intento con precio ambiguo. Verificado en vivo: «leptina» devuelve Chopo, Ruiz, Dr. Simi y Salud Digna. **6,601 títulos sin coincidencia exacta** quedan pendientes en la cola de revisión clínica (Ruiz 4,366, Chopo 1,367, Dr. Simi 855, Salud Digna 13). Script reutilizable: `database/scripts/publish_exact_provider_offers.py`; recibos en `collectors/artifacts/exact-offers-20261204/`.
+
 **4-dic: captura semanal ampliada a laboratorios grandes y Dr. Simi (D-035) e interruptor de proveedor en Admin.** Primera publicación de evidencia: Ruiz 4,616, Chopo 1,537 (se omiten tarjetas sin precio), Dr. Simi catálogo 1,038 estudios con precio en Puebla (nuevo `cli_dr_simi_catalog`), Salud Digna 832 + 16 sucursales, Linfolab 6, Dr. Simi sucursales 1. SEMIN excluido por `robots.txt`. 15 fuentes aprobadas; sin ofertas nuevas. Aviso a laboratorios: [borrador](outreach/AVISO_LABORATORIOS_20261204.md).
 
 **4-dic: captura semanal de laboratorios chicos activa (D-034).** Ver [operación](OPERATIONS_GUIDE.md#captura-semanal-de-laboratorios-chicos); primera corrida: 107 registros de 6 fuentes; Clínica de Diagnóstico falla (dominio) y Riex en cuarentena. Se corrigió `render_ingest_artifact.py`, que sobrescribía la política de la fuente.

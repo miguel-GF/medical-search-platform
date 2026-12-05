@@ -117,6 +117,8 @@ La conversación original no es lectura obligatoria para incorporarse.
 
 ## Qué leer según la tarea
 
+Primera vez en el proyecto: [guía de arranque para agentes](AGENT_HANDOFF.md).
+
 | Voy a… | Referencia inicial | Profundizar sólo si corresponde |
 | --- | --- | --- |
 | Cambiar colores, filtros o pantallas | [Guía UI](WORK_GUIDE.md#cambiar-admin-paciente-o-temas) | [Paciente](../apps/patient/README.md), componentes y tokens enlazados. |

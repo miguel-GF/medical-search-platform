@@ -6,6 +6,8 @@ Pruevia convierte una búsqueda o una orden médica en estudios identificados y
 opciones comprobables para realizarlos. El foco vigente es lograr cobertura útil
 en Puebla y una operación administrativa mantenible.
 
+Si es tu primera tarea, empieza por la [guía de arranque para agentes](docs/AGENT_HANDOFF.md)
+(estado, cómo levantar y desplegar, dónde están los secretos y el camino de los datos).
 Antes de trabajar, lee [estado y prioridades](docs/CURRENT_STATE.md) y elige la
 ruta correspondiente en [el índice](docs/README.md). Consulta
 [producto y lógica](docs/PROJECT_GUIDE.md) al incorporarte o cambiar comportamiento.

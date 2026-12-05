@@ -399,8 +399,10 @@ interruptor «Visible» de Admin → Proveedores).
   09:00, [scripts/run_small_labs_weekly.ps1](../scripts/run_small_labs_weekly.ps1) con
   `collectors/.venv` y `--skip-recent-days 5` (salta lo ya capturado por GitHub).
   Registros en `collectors/artifacts/weekly-small-labs/run-*.log`.
-- Una corrida `quarantined` o `failed` no se publica. Los títulos nuevos entran a la
-  cola de normalización por el paso revisado habitual.
+- Una corrida `quarantined` o `failed` no se publica. Después de publicar la evidencia,
+  `database/scripts/publish_exact_provider_offers.py` crea ofertas sólo para títulos con
+  coincidencia exacta (D-036) y con `--queue-pending` manda el resto a la cola de revisión
+  clínica ([guía](AGENT_HANDOFF.md#camino-de-los-datos-de-la-captura-a-la-app)).
 - Para retirar a un proveedor (p. ej. si responde al aviso pidiendo no aparecer):
   Admin → Proveedores → apagar «Visible». Desaparece de búsqueda, resolución y
   paquetes y la captura semanal lo salta; sus datos se conservan y al reactivarlo
