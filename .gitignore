@@ -43,3 +43,6 @@ __pycache__/
 # identity/address. Keep those local; share the generated PDF deliberately.
 docs/legal/privado/
 collectors/.venv/
+
+# Logs locales
+error.log
