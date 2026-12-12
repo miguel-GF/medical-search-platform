@@ -118,6 +118,7 @@ La conversación original no es lectura obligatoria para incorporarse.
 ## Qué leer según la tarea
 
 Primera vez en el proyecto: [guía de arranque para agentes](AGENT_HANDOFF.md).
+Todo en un solo lugar (levantar, variables de entorno, servicios y accesos): [operación completa](OPERACION_COMPLETA.md).
 
 | Voy a… | Referencia inicial | Profundizar sólo si corresponde |
 | --- | --- | --- |
