@@ -41,7 +41,9 @@ select extensions.ok(
   'api_search exposes link capability'
 );
 select extensions.ok(
-  position('distinct on (s.offer_id, s.provider_location_id' in pg_get_functiondef(
+  -- 20261211120000 reads offers per candidate in one set-based pass; the
+  -- deduplication key still keeps each concrete branch as its own row.
+  position('distinct on (p.item_id, p.offer_id, p.provider_location_id, p.price_type, p.price_key)' in pg_get_functiondef(
     'public.api_resolve_search_v4(text,text,double precision,double precision,uuid,integer)'::regprocedure
   )) > 0,
   'resolver preserves rows that identify a concrete branch'

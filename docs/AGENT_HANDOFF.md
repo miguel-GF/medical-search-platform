@@ -18,7 +18,7 @@ Vigente al **4-dic-2026**; actualízala cuando cambie algo de lo que describe.
   | `pruevia-landing` | pruevia.com.mx | `apps/landing/wrangler.production.toml` |
 
   `apps/api/wrangler.toml` (`pruevia-api-dev`) **no** es el de producción.
-- **Base**: Supabase, proyecto `ymtcmfgwuzdqtsbuvzqf` (el único autorizado; 120 migraciones).
+- **Base**: Supabase, proyecto `ymtcmfgwuzdqtsbuvzqf` (el único autorizado; 121 migraciones).
 - **Catálogo**: 1,262 conceptos activos; **1,404 ofertas activas** con precio de
   Ruiz, Chopo, Salud Digna (sucursal Municipio Libre) y Dr. Simi, más las 234 previas.
 - **Cola de revisión clínica**: 6,601 títulos nuevos del 4-dic sin coincidencia
